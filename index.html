@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Lexicon">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Lexicon</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f6f6f4;
+    --surface-2: #efefec;
+    --ink: #1c1d21;
+    --muted: #6a6d74;
+    --line: #e6e6e2;
+    --serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    --radius: 18px;
+    --radius-sm: 12px;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: var(--sans);
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  /* Single column (iPhone, iPhone Duo folded or unfolded in portrait):
+     .side is flattened so the status row sits above the board. */
+  .app { max-width: 720px; margin: 0 auto; padding: 10px 16px 40px; display: flex; flex-direction: column; }
+  .side { display: contents; }
+  .top { order: 0; }
+  .status { order: 1; }
+  .play { order: 2; }
+  .done { order: 3; }
+  .section-title { order: 4; }
+  .clues { order: 5; }
+  .board-card { width: max-content; max-width: 100%; margin: 0 auto; }
+
+  /* Wide, landscape screens: iPhone Duo unfolded in landscape, iPad.
+     Board stays pinned on the left while definitions scroll on the right. */
+  @media (min-width: 760px) and (min-aspect-ratio: 5/4) {
+    .app {
+      max-width: 1180px;
+      padding: 6px 24px 32px;
+      display: grid;
+      grid-template-columns: auto minmax(300px, 1fr);
+      grid-template-areas: "top top" "play side";
+      column-gap: 28px;
+      align-items: start;
+    }
+    .top { grid-area: top; padding-bottom: 8px; }
+    .play { grid-area: play; position: sticky; top: calc(env(safe-area-inset-top) + 10px); }
+    .side { grid-area: side; display: block; }
+    .side .done { margin-top: 0; margin-bottom: 4px; }
+    .section-title { margin-top: 18px; }
+  }
+
+  /* Header */
+  .top { display: flex; align-items: center; justify-content: space-between; padding: 10px 0 14px; }
+  .brand { font-family: var(--serif); font-size: 30px; font-weight: 600; letter-spacing: 0.01em; margin: 0; }
+  .brand em { font-style: italic; font-weight: 400; color: var(--muted); }
+  .icon-row { display: flex; gap: 8px; }
+  .icon-btn {
+    width: 42px; height: 42px; border-radius: 50%;
+    border: 0; background: var(--surface);
+    display: grid; place-items: center;
+    transition: background .15s;
+  }
+  .icon-btn:active { background: var(--surface-2); }
+  .icon-btn svg { width: 20px; height: 20px; stroke: var(--ink); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Status bar under header */
+  .status { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  .pill-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--surface); border-radius: 999px;
+    padding: 7px 14px; font-size: 14px; color: var(--muted);
+  }
+  .pill-label b { color: var(--ink); font-weight: 600; }
+  .btn {
+    border: 0; border-radius: 999px; padding: 10px 18px; min-height: 42px;
+    font-size: 15px; font-weight: 600; background: var(--ink); color: #fff;
+    transition: opacity .15s;
+  }
+  .btn:active { opacity: .8; }
+  .btn.ghost { background: var(--surface); color: var(--ink); }
+
+  /* Board */
+  .board-card { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; box-shadow: 0 1px 2px rgba(20,20,30,.04), 0 8px 24px rgba(20,20,30,.05); }
+  .board { position: relative; margin: 0 auto; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  .board svg { position: absolute; inset: 0; overflow: visible; }
+  .board svg line { transition: opacity .3s ease; }
+  .letters { position: absolute; inset: 0; display: grid; }
+  .letters span { display: flex; align-items: center; justify-content: center; font-weight: 600; color: var(--ink); transition: color .3s ease; pointer-events: none; }
+  .letters span.on { color: #fff; }
+
+  /* Clues */
+  .section-title { font-family: var(--serif); font-size: 20px; font-weight: 600; margin: 26px 0 10px; }
+  .clues { list-style: none; margin: 0; padding: 0; background: var(--surface); border-radius: var(--radius); overflow: hidden; }
+  .clues li { display: flex; gap: 14px; padding: 14px 16px; align-items: flex-start; }
+  .clues li + li { border-top: 1px solid var(--line); }
+  .clues .len { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 13px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .clues .def { font-size: 16px; line-height: 1.45; }
+  .clues .word { display: inline-block; color: var(--ink); background: #fff; border-radius: 8px; padding: 3px 10px; font-weight: 600; letter-spacing: .03em; font-size: 16px; transition: background .3s, color .3s; }
+  .clues li.found .word { color: #fff; }
+  .clues li { align-items: center; }
+  .clues li.found { cursor: pointer; }
+  .clues li.found::after { content: "Definition"; margin-left: auto; font-size: 13px; color: var(--muted); }
+
+  /* Definition popup */
+  .modal { position: fixed; inset: 0; z-index: 15; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(20,20,28,.32); opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .modal.open { opacity: 1; pointer-events: auto; }
+  .modal-card { width: 100%; max-width: 380px; background: #fff; border-radius: 24px; padding: 26px 24px 20px; box-shadow: 0 20px 60px rgba(20,20,30,.22); transform: scale(.96); transition: transform .2s; }
+  .modal.open .modal-card { transform: none; }
+  .modal-card .word { display: inline-block; color: #fff; border-radius: 10px; padding: 4px 14px; font-weight: 600; font-size: 22px; letter-spacing: .03em; }
+  .modal-card p { font-family: var(--serif); font-size: 20px; line-height: 1.45; margin: 16px 0 22px; }
+  .modal-card .btn { width: 100%; }
+
+  .done { margin-top: 16px; background: var(--surface); border-radius: var(--radius); padding: 22px 18px; text-align: center; display: none; }
+  .done.show { display: block; }
+  .done h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; margin: 0 0 6px; }
+  .done p { margin: 0 0 16px; color: var(--muted); }
+
+  /* Sheets */
+  .scrim { position: fixed; inset: 0; background: rgba(20,20,28,.28); opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 10; }
+  .scrim.open { opacity: 1; pointer-events: auto; }
+  .sheet {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 11;
+    max-width: 600px; margin: 0 auto;
+    height: calc(100% - env(safe-area-inset-top) - 24px);
+    background: var(--bg); border-radius: 24px 24px 0 0;
+    box-shadow: 0 -10px 40px rgba(20,20,30,.12);
+    transform: translateY(105%); transition: transform .32s cubic-bezier(.2,.8,.2,1);
+    display: flex; flex-direction: column;
+  }
+  .sheet.open { transform: translateY(0); }
+  .sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 18px 18px 10px; }
+  .sheet-head h2 { font-family: var(--serif); font-size: 24px; font-weight: 600; margin: 0; }
+  .sheet-body { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 6px 18px calc(28px + env(safe-area-inset-bottom)); }
+  .grabber { width: 38px; height: 5px; border-radius: 3px; background: var(--surface-2); margin: 8px auto 0; }
+
+  .group-label { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 22px 4px 8px; }
+  .group { background: var(--surface); border-radius: var(--radius); overflow: hidden; }
+  .group > * + * { border-top: 1px solid var(--line); }
+  .hint { font-size: 13px; color: var(--muted); margin: 8px 4px 0; line-height: 1.4; }
+
+  .segmented { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; background: var(--surface); padding: 4px; border-radius: 14px; }
+  .segmented button { border: 0; background: transparent; border-radius: 10px; padding: 10px 4px; font-size: 15px; font-weight: 500; color: var(--muted); }
+  .segmented button small { display: block; font-size: 12px; font-weight: 400; margin-top: 2px; }
+  .segmented button[aria-pressed="true"] { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(20,20,30,.1); }
+
+  .scheme { display: flex; align-items: center; gap: 12px; width: 100%; border: 0; background: transparent; padding: 14px 16px; text-align: left; }
+  .scheme .name { flex: 1; font-size: 16px; }
+  .swatches { display: flex; gap: 4px; }
+  .swatches i { width: 18px; height: 18px; border-radius: 6px; display: block; }
+  .check { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid #c9cac6; display: grid; place-items: center; flex: none; }
+  .scheme[aria-checked="true"] .check { background: var(--ink); border-color: var(--ink); }
+  .scheme[aria-checked="true"] .check::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #fff; }
+
+  .field { display: block; padding: 10px 16px; }
+  .field span { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+  .field input, .field textarea, .search {
+    width: 100%; border: 0; background: transparent; font: inherit; font-size: 16px; color: var(--ink); padding: 2px 0; outline: none; resize: none;
+  }
+  .form-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+  .msg { font-size: 14px; color: var(--muted); }
+  .msg.err { color: #8a2d34; }
+
+  .entry { display: flex; gap: 12px; align-items: flex-start; padding: 13px 16px; }
+  .entry .txt { flex: 1; min-width: 0; }
+  .entry b { font-size: 16px; display: block; margin-bottom: 2px; }
+  .entry p { margin: 0; font-size: 15px; color: var(--muted); line-height: 1.4; }
+  .entry .date { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .link-btn { border: 0; background: transparent; color: #8a2d34; font-size: 14px; font-weight: 500; padding: 4px 0; flex: none; }
+  .empty { padding: 22px 16px; color: var(--muted); text-align: center; font-size: 15px; }
+
+  .search-wrap { background: var(--surface); border-radius: 14px; padding: 10px 14px; display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+  .search-wrap svg { width: 18px; height: 18px; stroke: var(--muted); fill: none; stroke-width: 1.8; stroke-linecap: round; flex: none; }
+  .learn-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .count { font-size: 15px; color: var(--muted); }
+
+  .toast {
+    position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 20;
+    transform: translate(-50%, 20px); opacity: 0; transition: all .25s;
+    background: var(--ink); color: #fff; padding: 11px 18px; border-radius: 999px; font-size: 14px; pointer-events: none; white-space: nowrap;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <h1 class="brand">Lexicon</h1>
+    <div class="icon-row">
+      <button class="icon-btn" id="openLearned" aria-label="Learned words">
+        <svg viewBox="0 0 24 24"><path d="M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10.5"/></svg>
+      </button>
+      <button class="icon-btn" id="openSettings" aria-label="Settings">
+        <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="play">
+    <div class="board-card">
+      <div class="board" id="board">
+        <svg id="pills" aria-hidden="true"><g id="foundLayer"></g><line id="selLine" stroke-linecap="round"/></svg>
+        <div class="letters" id="letters" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="side">
+    <div class="status">
+      <span class="pill-label" id="status"></span>
+      <button class="btn ghost" id="newPuzzle">New puzzle</button>
+    </div>
+
+    <div class="done" id="done">
+      <h2>Well found.</h2>
+      <p id="doneText">Every word is in your learned list.</p>
+      <button class="btn" id="doneNew">Next puzzle</button>
+    </div>
+
+    <h2 class="section-title">Words</h2>
+    <ul class="clues" id="clues"></ul>
+  </div>
+</div>
+
+<!-- Settings sheet -->
+<div class="scrim" id="scrim"></div>
+<section class="sheet" id="settingsSheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+  <div class="grabber"></div>
+  <div class="sheet-head"><h2 id="settingsTitle">Settings</h2><button class="btn ghost" data-close>Done</button></div>
+  <div class="sheet-body">
+    <div class="group-label">Difficulty</div>
+    <div class="segmented" id="levelSeg"></div>
+    <p class="hint">Applies to your next puzzle. Harder grids hold more and longer words.</p>
+
+    <div class="group-label">Highlight color</div>
+    <div class="group" id="schemeList" role="radiogroup" aria-label="Highlight color"></div>
+
+    <div class="group-label">Add your own word</div>
+    <form class="group" id="addForm" autocomplete="off">
+      <label class="field"><span>Word</span><input id="newWord" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="14" placeholder="e.g. sesquipedalian"></label>
+      <label class="field"><span>Definition</span><textarea id="newDef" rows="2" placeholder="What it means"></textarea></label>
+    </form>
+    <div class="form-actions"><span class="msg" id="addMsg">Letters only, 4 to 14. Words over 10 letters appear only on Medium or Hard; over 12, only on Hard.</span><button class="btn" id="addBtn" form="addForm" type="submit">Add</button></div>
+
+    <div class="group-label">My words</div>
+    <div class="group" id="customList"></div>
+
+    <p class="hint" id="aboutText"></p>
+  </div>
+</section>
+
+<!-- Learned sheet -->
+<section class="sheet" id="learnedSheet" role="dialog" aria-modal="true" aria-labelledby="learnedTitle">
+  <div class="grabber"></div>
+  <div class="sheet-head"><h2 id="learnedTitle">Learned words</h2><button class="btn ghost" data-close>Done</button></div>
+  <div class="sheet-body">
+    <div class="learn-bar"><span class="count" id="learnedCount"></span><button class="btn" id="exportBtn">Export</button></div>
+    <div class="search-wrap" style="margin-top:14px">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+      <input class="search" id="learnedSearch" type="search" placeholder="Search words or definitions" autocapitalize="none" autocorrect="off">
+    </div>
+    <div class="group" id="learnedList" style="margin-top:14px"></div>
+  </div>
+</section>
+
+<div class="modal" id="defModal" role="dialog" aria-modal="true" aria-labelledby="defWord">
+  <div class="modal-card">
+    <span class="word" id="defWord"></span>
+    <p id="defText"></p>
+    <button class="btn" id="defClose">Got it</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

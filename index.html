@@ -75,6 +75,18 @@
     .clues li { gap: 18px; }
   }
 
+  /* Independent scrolling: the page is locked to the screen and only the word list scrolls,
+     so the board always stays visible. JS turns this on (html.fit) when there is room for it. */
+  html.fit { height: 100%; height: 100dvh; overflow: hidden; overscroll-behavior: none; }
+  html.fit body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+  html.fit .app { height: 100%; padding-bottom: 12px; }
+  html.fit .top, html.fit .status, html.fit .play, html.fit .done, html.fit .section-title { flex: none; }
+  html.fit .clues { flex: 0 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+  @media (min-width: 760px) and (min-aspect-ratio: 5/4) {
+    html.fit .play { position: static; }
+    html.fit .side { display: flex; flex-direction: column; height: 100%; }
+  }
+
   /* Header */
   .top { display: flex; align-items: center; justify-content: space-between; padding: 10px 0 14px; }
   .brand { font-family: var(--serif); font-size: 30px; font-weight: 600; letter-spacing: 0.01em; margin: 0; }
@@ -135,6 +147,7 @@
   .modal-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .modal-card .tag { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #4f3b5c; background: #efeaf2; border-radius: 999px; padding: 5px 10px; }
   .modal-card .tag[hidden] { display: none; }
+  .modal-card .tag.mine { color: #2f5d5a; background: #e3efec; }
   .modal-card .word { display: inline-block; color: #fff; border-radius: 10px; padding: 4px 14px; font-weight: 600; font-size: 22px; letter-spacing: .03em; }
   .modal-card p { font-family: var(--serif); font-size: 20px; line-height: 1.45; margin: 16px 0 22px; }
   .modal-card .btn { width: 100%; }
@@ -295,7 +308,7 @@
   <div class="modal-card">
     <div class="modal-top"><span class="word" id="defWord"></span><span class="tag" id="defTag" hidden>Rare literary</span></div>
     <p id="defText"></p>
-    <button class="btn" id="defClose">Got it</button>
+    <button class="btn" id="defClose">Learned</button>
   </div>
 </div>
 
@@ -303,6 +316,7 @@
 
 <script src="words.js"></script>
 <script src="words-rare.js"></script>
+<script src="words-mine.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

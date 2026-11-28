@@ -28,7 +28,15 @@
   // GRE words plus rare literary words, mixed into one pool. Rare words are tagged for the popup label.
   const GRE_WORDS = parseWords(window.LEXICON_WORDS || '');
   const RARE_WORDS = parseWords(window.LEXICON_RARE || '').map(w => Object.assign(w, { rare: true }));
-  const BUILTIN = GRE_WORDS.concat(RARE_WORDS.filter(r => !GRE_WORDS.some(g => g.word === r.word)));
+  // "My words" come from the owner's own reading. They win over the other lists when a word is in both.
+  const MINE_WORDS = parseWords(window.LEXICON_MINE || '').map(w => Object.assign(w, { mine: true }));
+  const BUILTIN = (() => {
+    const map = new Map();
+    RARE_WORDS.forEach(w => map.set(w.word, w));
+    GRE_WORDS.forEach(w => map.set(w.word, w));
+    MINE_WORDS.forEach(w => map.set(w.word, w));
+    return [...map.values()];
+  })();
   let settings = Object.assign({ level: 'medium', scheme: 'smoke' }, store.get('settings', {}));
   if (!LEVELS[settings.level]) settings.level = 'medium';
   if (!SCHEMES[settings.scheme]) settings.scheme = 'smoke';
@@ -96,7 +104,7 @@
         const W = w.word.toUpperCase();
         if (placed.some(p => p.word.includes(W) || W.includes(p.word))) continue;
         const pos = tryPlace(grid, W, size);
-        if (pos) placed.push(Object.assign({ word: W, def: w.def, rare: !!w.rare }, pos));
+        if (pos) placed.push(Object.assign({ word: W, def: w.def, rare: !!w.rare, mine: !!w.mine }, pos));
       }
       if (!best || placed.length > best.placed.length) best = { grid, placed };
       if (placed.length >= L.count) break;
@@ -104,7 +112,7 @@
     const grid = best.grid.map(row => row.map(ch => ch || FILL[rand(FILL.length)]).join(''));
     return {
       level: levelKey, size, grid,
-      words: shuffle(best.placed).map(p => ({ word: p.word, def: p.def, rare: p.rare, found: false, path: null, ci: -1 })),
+      words: shuffle(best.placed).map(p => ({ word: p.word, def: p.def, rare: p.rare, mine: p.mine, found: false, path: null, ci: -1 })),
     };
   }
 
@@ -156,16 +164,41 @@
     } else {
       avail = Math.min(vw - 32 - 18, 640);
     }
-    cell = Math.max(18, Math.min(64, Math.floor(avail / size)));
-    const W = cell * size;
-    board.style.width = W + 'px';
-    board.style.height = W + 'px';
-    letters.style.gridTemplateColumns = `repeat(${size}, ${cell}px)`;
-    letters.style.gridTemplateRows = `repeat(${size}, ${cell}px)`;
-    letters.style.fontSize = Math.round(cell * 0.5) + 'px';
-    svg.setAttribute('width', W);
-    svg.setAttribute('height', W);
-    svg.setAttribute('viewBox', `0 0 ${W} ${W}`);
+    const root = document.documentElement;
+    const apply = c => {
+      cell = c;
+      const W = cell * size;
+      board.style.width = W + 'px';
+      board.style.height = W + 'px';
+      letters.style.gridTemplateColumns = `repeat(${size}, ${cell}px)`;
+      letters.style.gridTemplateRows = `repeat(${size}, ${cell}px)`;
+      letters.style.fontSize = Math.round(cell * 0.5) + 'px';
+      svg.setAttribute('width', W);
+      svg.setAttribute('height', W);
+      svg.setAttribute('viewBox', `0 0 ${W} ${W}`);
+    };
+    const ideal = Math.max(18, Math.min(64, Math.floor(avail / size)));
+
+    // Try independent scrolling: lock the page and let only the word list scroll.
+    // If the list would be too short to use, shrink the board a little (portrait only).
+    // If letters would drop below 22 points, fall back to normal page scrolling.
+    const MIN_LIST = WIDE.matches ? 130 : 160, MIN_CELL = 22;
+    const clues = $('clues'), done = $('done');
+    const listRoom = () => clues.getBoundingClientRect().height;
+    const needsScroll = () => clues.scrollHeight > clues.clientHeight + 1;
+    root.classList.add('fit');
+    apply(ideal);
+    let room = listRoom();
+    if (needsScroll() && room < MIN_LIST) {
+      const smaller = Math.floor((ideal * size - (MIN_LIST - room)) / size);
+      // Never shrink the board just because the finished-puzzle card appeared.
+      if (!WIDE.matches && smaller >= MIN_CELL && !done.classList.contains('show')) {
+        apply(smaller);
+      } else {
+        root.classList.remove('fit');
+        apply(ideal);
+      }
+    }
     drawFound();
     drawSel();
   }
@@ -305,6 +338,7 @@
     renderStatus();
     if (puzzle.words.every(w => w.found)) {
       $('doneText').textContent = `All ${puzzle.words.length} words are now in your learned list.`;
+      layout(); // re-check room now that the finished card takes space
     }
     setTimeout(() => showDef(hit), 250);
   }
@@ -315,7 +349,10 @@
     $('defWord').textContent = w.word.toLowerCase();
     $('defWord').style.background = rgba(colorFor(w.ci), ALPHA);
     $('defText').textContent = w.def;
-    $('defTag').hidden = !w.rare;
+    const tag = $('defTag');
+    tag.hidden = !(w.rare || w.mine);
+    tag.textContent = w.mine ? 'My word' : 'Rare literary';
+    tag.classList.toggle('mine', !!w.mine);
     defModal.classList.add('open');
     $('defClose').focus({ preventScroll: true });
   }
@@ -406,7 +443,7 @@
         cl.appendChild(row);
       });
     }
-    $('aboutText').textContent = `${GRE_WORDS.length} GRE words and ${RARE_WORDS.length} rare literary words, mixed. ${custom.length} of your own. Your progress is stored on this device only.`;
+    $('aboutText').textContent = `${BUILTIN.length} words, mixed: ${MINE_WORDS.length} from your reading, plus GRE and rare literary words. ${custom.length} of your own. Your progress is stored on this device only.`;
   }
 
   $('addForm').addEventListener('submit', e => {
@@ -481,8 +518,8 @@
     toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
   }
 
-  $('newPuzzle').addEventListener('click', newPuzzle);
-  $('doneNew').addEventListener('click', newPuzzle);
+  $('newPuzzle').addEventListener('click', () => { newPuzzle(); checkForUpdate(); });
+  $('doneNew').addEventListener('click', () => { newPuzzle(); checkForUpdate(); });
   let resizeTimer;
   // Folding, unfolding, and rotating all change the viewport; re-fit the board each time.
   const relayout = () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(layout, 80); };
@@ -496,7 +533,21 @@
   // ---------- Start ----------
   if (validPuzzle(puzzle)) renderAll(); else newPuzzle();
 
+  // ---------- Updates ----------
+  // New puzzle checks for a newer version. If one exists, the new service worker installs,
+  // takes control, and the page reloads into it. The new puzzle is already saved, so it carries over.
+  let swReg = null;
+  function checkForUpdate() { if (swReg) swReg.update().catch(() => {}); }
+  try { if (sessionStorage.getItem('lexicon.updated')) { sessionStorage.removeItem('lexicon.updated'); setTimeout(() => toast('Lexicon updated'), 400); } } catch (e) {}
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || reloading) return; // first install: nothing to refresh
+      reloading = true;
+      try { sessionStorage.setItem('lexicon.updated', '1'); } catch (e) {}
+      location.reload();
+    });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => { swReg = r; }).catch(() => {});
   }
 })();

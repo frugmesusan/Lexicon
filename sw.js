@@ -1,9 +1,10 @@
 // Lexicon offline cache. Bump the version when you change files.
-const CACHE = 'lexicon-v8';
-const ASSETS = ['./', './index.html', './app.js', './words.js', './words-rare.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
+const CACHE = 'lexicon-v11';
+const ASSETS = ['./', './index.html', './app.js', './words.js', './words-rare.js', './words-mine.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  // cache: 'reload' skips the browser's HTTP cache so a new version gets fresh files.
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {

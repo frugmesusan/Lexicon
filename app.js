@@ -10,9 +10,9 @@
     ember:    { name: 'Ember',         colors: ['#5C2A2E', '#6B3235', '#5A2F3F', '#4D2B2B', '#6A3A2E'] },
   };
   const LEVELS = {
-    easy:   { label: 'Easy',   size: 10, count: 6 },
-    medium: { label: 'Medium', size: 12, count: 8 },
-    hard:   { label: 'Hard',   size: 14, count: 10 },
+    easy:   { label: 'Easy',   size: 10, count: 9 },
+    medium: { label: 'Medium', size: 12, count: 12 },
+    hard:   { label: 'Hard',   size: 14, count: 15 },
   };
   const ALPHA = 0.86; // translucency of found-word highlights
   const DIRS = [[0, 1], [1, 0], [1, 1], [-1, 1], [0, -1], [-1, 0], [-1, -1], [1, -1]];

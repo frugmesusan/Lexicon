@@ -143,15 +143,17 @@
     const vw = app.clientWidth, vh = window.innerHeight;
     let avail;
     if (WIDE.matches) {
-      // Two columns: board fills the height below the header, leaving room for the definitions column.
-      const headerH = document.querySelector('.top').getBoundingClientRect().height;
-      const byHeight = vh - headerH - 40 - 18;
-      const byWidth = vw - 48 - 28 - 300 - 18;
+      // Board takes the full height; width is whatever the word column leaves.
+      const cs = getComputedStyle(document.body);
+      const safe = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+      const sideW = document.querySelector('.side').getBoundingClientRect().width;
+      const byHeight = vh - safe - 12 - 24 - 18;
+      const byWidth = vw - 48 - 28 - sideW - 18;
       avail = Math.min(byHeight, byWidth);
     } else {
       avail = Math.min(vw - 32 - 18, 640);
     }
-    cell = Math.max(18, Math.min(58, Math.floor(avail / size)));
+    cell = Math.max(18, Math.min(64, Math.floor(avail / size)));
     const W = cell * size;
     board.style.width = W + 'px';
     board.style.height = W + 'px';
@@ -229,9 +231,9 @@
 
   function renderAll() {
     buildLetters();
-    layout();
     renderClues();
     renderStatus();
+    layout();
   }
 
   function newPuzzle() {

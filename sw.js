@@ -1,5 +1,5 @@
 // Lexicon offline cache. Bump the version when you change files.
-const CACHE = 'lexicon-v4';
+const CACHE = 'lexicon-v6';
 const ASSETS = ['./', './index.html', './app.js', './words.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

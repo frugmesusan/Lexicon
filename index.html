@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light only">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#dce3ea">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -15,11 +15,15 @@
 <style>
   :root {
     --bg: #ffffff;
+    --page: #dce3ea;       /* light smoky blue page background */
     --surface: #f6f6f4;
     --surface-2: #efefec;
     --ink: #1c1d21;
     --muted: #6a6d74;
     --line: #e6e6e2;
+    --board: #f2f2f0;      /* soothing light gray board */
+    --list: #e6e6e3;       /* darker gray word list */
+    --list-line: #d6d6d2;
     --serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
     --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
     --radius: 18px;
@@ -27,7 +31,7 @@
     color-scheme: light;
   }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  html, body { margin: 0; background: var(--page); color: var(--ink); }
   body {
     font-family: var(--sans);
     -webkit-text-size-adjust: 100%;
@@ -51,20 +55,24 @@
   /* Wide, landscape screens: iPhone Duo unfolded in landscape, iPad.
      Board stays pinned on the left while definitions scroll on the right. */
   @media (min-width: 760px) and (min-aspect-ratio: 5/4) {
+    /* Board on the left at full height; a narrow column on the right sized to the longest word.
+       The pair is centered so the layout stays balanced. */
     .app {
-      max-width: 1180px;
-      padding: 6px 24px 32px;
-      display: grid;
-      grid-template-columns: auto minmax(300px, 1fr);
-      grid-template-areas: "top top" "play side";
-      column-gap: 28px;
-      align-items: start;
+      max-width: none;
+      padding: 12px 24px 24px;
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 28px;
     }
-    .top { grid-area: top; padding-bottom: 8px; }
-    .play { grid-area: play; position: sticky; top: calc(env(safe-area-inset-top) + 10px); }
-    .side { grid-area: side; display: block; }
-    .side .done { margin-top: 0; margin-bottom: 4px; }
+    .play { order: 0; position: sticky; top: calc(env(safe-area-inset-top) + 12px); }
+    .side { order: 1; display: block; width: max-content; min-width: 250px; max-width: 340px; }
+    .top { padding: 0 0 14px; gap: 16px; }
+    .status { flex-direction: column; align-items: stretch; gap: 8px; margin-bottom: 0; }
+    .status .pill-label { justify-content: center; }
+    .done { contain: inline-size; margin: 14px 0 0; padding: 18px 16px; }
     .section-title { margin-top: 18px; }
+    .clues li { gap: 18px; }
   }
 
   /* Header */
@@ -98,7 +106,7 @@
   .btn.ghost { background: var(--surface); color: var(--ink); }
 
   /* Board */
-  .board-card { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; box-shadow: 0 1px 2px rgba(20,20,30,.04), 0 8px 24px rgba(20,20,30,.05); }
+  .board-card { background: var(--board); border: 1px solid #e9e9e6; border-radius: var(--radius); padding: 8px; box-shadow: 0 1px 2px rgba(20,20,30,.04), 0 8px 24px rgba(20,20,30,.05); }
   .board { position: relative; margin: 0 auto; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
   .board svg { position: absolute; inset: 0; overflow: visible; }
   .board svg line { transition: opacity .3s ease; }
@@ -108,16 +116,16 @@
 
   /* Clues */
   .section-title { font-family: var(--serif); font-size: 20px; font-weight: 600; margin: 26px 0 10px; }
-  .clues { list-style: none; margin: 0; padding: 0; background: var(--surface); border-radius: var(--radius); overflow: hidden; }
+  .clues { list-style: none; margin: 0; padding: 0; background: var(--list); border-radius: var(--radius); overflow: hidden; }
   .clues li { display: flex; gap: 14px; padding: 14px 16px; align-items: flex-start; }
-  .clues li + li { border-top: 1px solid var(--line); }
+  .clues li + li { border-top: 1px solid var(--list-line); }
   .clues .len { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 13px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
   .clues .def { font-size: 16px; line-height: 1.45; }
   .clues .word { display: inline-block; color: var(--ink); background: #fff; border-radius: 8px; padding: 3px 10px; font-weight: 600; letter-spacing: .03em; font-size: 16px; transition: background .3s, color .3s; }
   .clues li.found .word { color: #fff; }
   .clues li { align-items: center; }
   .clues li.found { cursor: pointer; }
-  .clues li.found::after { content: "Definition"; margin-left: auto; font-size: 13px; color: var(--muted); }
+  .clues li.found::after { content: "Definition"; margin-left: auto; font-size: 13px; color: #55585e; }
 
   /* Definition popup */
   .modal { position: fixed; inset: 0; z-index: 15; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(20,20,28,.32); opacity: 0; pointer-events: none; transition: opacity .2s; }
@@ -201,18 +209,6 @@
 </head>
 <body>
 <div class="app">
-  <header class="top">
-    <h1 class="brand">Lexicon</h1>
-    <div class="icon-row">
-      <button class="icon-btn" id="openLearned" aria-label="Learned words">
-        <svg viewBox="0 0 24 24"><path d="M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10.5"/></svg>
-      </button>
-      <button class="icon-btn" id="openSettings" aria-label="Settings">
-        <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
-      </button>
-    </div>
-  </header>
-
   <div class="play">
     <div class="board-card">
       <div class="board" id="board">
@@ -223,6 +219,18 @@
   </div>
 
   <div class="side">
+    <header class="top">
+      <h1 class="brand">Lexicon</h1>
+      <div class="icon-row">
+        <button class="icon-btn" id="openLearned" aria-label="Learned words">
+          <svg viewBox="0 0 24 24"><path d="M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10.5"/></svg>
+        </button>
+        <button class="icon-btn" id="openSettings" aria-label="Settings">
+          <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+        </button>
+      </div>
+    </header>
+
     <div class="status">
       <span class="pill-label" id="status"></span>
       <button class="btn ghost" id="newPuzzle">New puzzle</button>

@@ -25,7 +25,10 @@
     set(k, v) { try { localStorage.setItem('lexicon.' + k, JSON.stringify(v)); } catch (e) {} },
   };
 
-  const BUILTIN = parseWords(window.LEXICON_WORDS || '');
+  // GRE words plus rare literary words, mixed into one pool. Rare words are tagged for the popup label.
+  const GRE_WORDS = parseWords(window.LEXICON_WORDS || '');
+  const RARE_WORDS = parseWords(window.LEXICON_RARE || '').map(w => Object.assign(w, { rare: true }));
+  const BUILTIN = GRE_WORDS.concat(RARE_WORDS.filter(r => !GRE_WORDS.some(g => g.word === r.word)));
   let settings = Object.assign({ level: 'medium', scheme: 'smoke' }, store.get('settings', {}));
   if (!LEVELS[settings.level]) settings.level = 'medium';
   if (!SCHEMES[settings.scheme]) settings.scheme = 'smoke';
@@ -93,7 +96,7 @@
         const W = w.word.toUpperCase();
         if (placed.some(p => p.word.includes(W) || W.includes(p.word))) continue;
         const pos = tryPlace(grid, W, size);
-        if (pos) placed.push(Object.assign({ word: W, def: w.def }, pos));
+        if (pos) placed.push(Object.assign({ word: W, def: w.def, rare: !!w.rare }, pos));
       }
       if (!best || placed.length > best.placed.length) best = { grid, placed };
       if (placed.length >= L.count) break;
@@ -101,7 +104,7 @@
     const grid = best.grid.map(row => row.map(ch => ch || FILL[rand(FILL.length)]).join(''));
     return {
       level: levelKey, size, grid,
-      words: shuffle(best.placed).map(p => ({ word: p.word, def: p.def, found: false, path: null, ci: -1 })),
+      words: shuffle(best.placed).map(p => ({ word: p.word, def: p.def, rare: p.rare, found: false, path: null, ci: -1 })),
     };
   }
 
@@ -312,6 +315,7 @@
     $('defWord').textContent = w.word.toLowerCase();
     $('defWord').style.background = rgba(colorFor(w.ci), ALPHA);
     $('defText').textContent = w.def;
+    $('defTag').hidden = !w.rare;
     defModal.classList.add('open');
     $('defClose').focus({ preventScroll: true });
   }
@@ -402,7 +406,7 @@
         cl.appendChild(row);
       });
     }
-    $('aboutText').textContent = `${BUILTIN.length} built-in words, ${custom.length} of your own. Your progress is stored on this device only.`;
+    $('aboutText').textContent = `${GRE_WORDS.length} GRE words and ${RARE_WORDS.length} rare literary words, mixed. ${custom.length} of your own. Your progress is stored on this device only.`;
   }
 
   $('addForm').addEventListener('submit', e => {

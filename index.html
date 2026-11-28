@@ -132,6 +132,9 @@
   .modal.open { opacity: 1; pointer-events: auto; }
   .modal-card { width: 100%; max-width: 380px; background: #fff; border-radius: 24px; padding: 26px 24px 20px; box-shadow: 0 20px 60px rgba(20,20,30,.22); transform: scale(.96); transition: transform .2s; }
   .modal.open .modal-card { transform: none; }
+  .modal-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .modal-card .tag { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #4f3b5c; background: #efeaf2; border-radius: 999px; padding: 5px 10px; }
+  .modal-card .tag[hidden] { display: none; }
   .modal-card .word { display: inline-block; color: #fff; border-radius: 10px; padding: 4px 14px; font-weight: 600; font-size: 22px; letter-spacing: .03em; }
   .modal-card p { font-family: var(--serif); font-size: 20px; line-height: 1.45; margin: 16px 0 22px; }
   .modal-card .btn { width: 100%; }
@@ -290,7 +293,7 @@
 
 <div class="modal" id="defModal" role="dialog" aria-modal="true" aria-labelledby="defWord">
   <div class="modal-card">
-    <span class="word" id="defWord"></span>
+    <div class="modal-top"><span class="word" id="defWord"></span><span class="tag" id="defTag" hidden>Rare literary</span></div>
     <p id="defText"></p>
     <button class="btn" id="defClose">Got it</button>
   </div>
@@ -299,6 +302,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="words.js"></script>
+<script src="words-rare.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

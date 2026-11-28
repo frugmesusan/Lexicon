@@ -68,10 +68,18 @@
   function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
   // ---------- Puzzle generation ----------
+  // Diagonals are favored and start positions are drawn only from spots where the word fits.
+  // Without this, long diagonal words rarely fit and puzzles come out mostly across and down.
+  const DIAG_SHARE = 0.6; // about half of placed words end up diagonal
+  const STRAIGHT = DIRS.filter(d => !(d[0] && d[1])), DIAGONAL = DIRS.filter(d => d[0] && d[1]);
+  const startRange = (d, len, size) => d > 0 ? [0, size - len] : d < 0 ? [len - 1, size - 1] : [0, size - 1];
   function tryPlace(grid, W, size) {
     for (let t = 0; t < 250; t++) {
-      const [dr, dc] = DIRS[rand(8)];
-      const r0 = rand(size), c0 = rand(size);
+      const set = Math.random() < DIAG_SHARE ? DIAGONAL : STRAIGHT;
+      const [dr, dc] = set[rand(set.length)];
+      const [rLo, rHi] = startRange(dr, W.length, size), [cLo, cHi] = startRange(dc, W.length, size);
+      if (rHi < rLo || cHi < cLo) continue;
+      const r0 = rLo + rand(rHi - rLo + 1), c0 = cLo + rand(cHi - cLo + 1);
       const r1 = r0 + dr * (W.length - 1), c1 = c0 + dc * (W.length - 1);
       if (r1 < 0 || r1 >= size || c1 < 0 || c1 >= size) continue;
       let ok = true;

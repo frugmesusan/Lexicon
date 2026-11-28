@@ -183,6 +183,7 @@ panegyric|a speech or text of elaborate praise
 parvenu|a person who has suddenly risen to wealth or power
 parvenus|people who have suddenly risen to wealth or power
 pellucid|translucently clear; easy to understand
+peonage|a system in which debtors are forced to work for creditors until the debt is paid
 peregrinations|long, wandering journeys
 peremptory|insisting on immediate obedience; brusque
 perfidious|deceitful and untrustworthy

@@ -561,10 +561,16 @@
   /* ---------- trends ---------- */
   function svg(tag, attrs) {
     const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
-    for (const k of Object.keys(attrs || {})) el.setAttribute(k, attrs[k]);
+    for (const k of Object.keys(attrs || {})) if (attrs[k] != null) el.setAttribute(k, attrs[k]);
     for (let i = 2; i < arguments.length; i++) if (arguments[i]) el.append(arguments[i]);
     return el;
   }
+  function vegIcon(name, cls) {
+    const el = svg('svg', { class: 'veg' + (cls ? ' ' + cls : ''), viewBox: '0 0 64 64', 'aria-hidden': 'true', focusable: 'false' });
+    el.append(svg('use', { href: '#veg-' + name }));
+    return el;
+  }
+  const MEAL_VEG = { breakfast: 'corn', lunch: 'tomato', dinner: 'carrot', snack1: 'pea', snack2: 'radish' };
   function chart(data, goal) {
     const W = 360, H = 150, L = 30, R = 6, T = 8, B = 20;
     const max = Math.max(goal || 0, ...data.map(d => d.total), 10);
@@ -576,17 +582,19 @@
     const avg = logged.length ? Math.round(logged.reduce((s, d) => s + d.total, 0) / logged.length) : 0;
     const el = svg('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'chart', role: 'img',
       'aria-label': 'Daily carbs for the last 30 days. ' + (logged.length ? 'Highest ' + best.total + ' grams on ' + fmtShort(best.day) + '. Average of ' + logged.length + ' logged days: ' + avg + ' grams.' : 'No days logged yet.') });
+    const defs = svg('defs'), pat = svg('pattern', { id: 'bar-hatch', width: '3.2', height: '3.2', patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' });
+    pat.append(svg('rect', { width: '1.3', height: '3.2', fill: '#3f4a54' })); defs.append(pat); el.append(defs);
     [0, top / 2, top].forEach(v => {
-      el.append(svg('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: '#a9b0b7', 'stroke-width': '0.6' }));
+      el.append(svg('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: '#8d887d', 'stroke-width': '0.6', 'stroke-dasharray': v === 0 ? null : '1 2' }));
       const t = svg('text', { x: L - 4, y: y(v) + 3, 'text-anchor': 'end' }); t.textContent = String(Math.round(v)); el.append(t);
     });
     data.forEach((d, i) => {
       if (!d.total) return;
-      const r = svg('rect', { x: L + i * slot + (slot - bw) / 2, y: y(d.total), width: bw, height: Math.max(1, y(0) - y(d.total)), fill: '#55626e' });
+      const r = svg('rect', { x: L + i * slot + (slot - bw) / 2, y: y(d.total), width: bw, height: Math.max(1, y(0) - y(d.total)), fill: 'url(#bar-hatch)', stroke: '#3f4a54', 'stroke-width': '0.8' });
       const tt = svg('title'); tt.textContent = fmtShort(d.day) + ': ' + d.total + ' g'; r.append(tt); el.append(r);
     });
     if (goal) {
-      el.append(svg('line', { x1: L, x2: W - R, y1: y(goal), y2: y(goal), stroke: '#8c2f2a', 'stroke-width': '1', 'stroke-dasharray': '4 3' }));
+      el.append(svg('line', { x1: L, x2: W - R, y1: y(goal), y2: y(goal), stroke: '#8c2f2a', 'stroke-width': '1.2', 'stroke-dasharray': '4 3' }));
       const gt = svg('text', { x: W - R, y: y(goal) - 2, 'text-anchor': 'end' }); gt.textContent = 'goal ' + goal; el.append(gt);
     }
     [[0, 'start'], [Math.floor(data.length / 2), 'middle'], [data.length - 1, 'end']].forEach(p => {
@@ -635,7 +643,7 @@
     const v = C.dayView(state.entries, viewDay);
     const goal = state.settings.goal;
     const totalCard = h('section', { class: 'card total-card', 'aria-label': 'Day total' },
-      h('div', { class: 'label', text: 'Total carbs' }),
+      h('div', { class: 'head' }, vegIcon('onion', 'sm'), h('div', { class: 'label', text: 'Total carbs' }), vegIcon('onion', 'sm')),
       h('div', { class: 'big' }, String(v.total), h('small', { text: ' g' })));
     if (goal) {
       const over = v.total > goal;
@@ -649,10 +657,11 @@
     for (const m of C.MEALS) {
       const mv = v.meals[m.id];
       const sec = h('section', { class: 'card', 'aria-labelledby': 'm-' + m.id },
-        h('div', { class: 'meal-head' }, h('h2', { id: 'm-' + m.id, class: 'mt', text: m.label }), h('div', { class: 'mg', text: mv.total + ' g' })));
+        h('div', { class: 'meal-head' }, vegIcon(MEAL_VEG[m.id]), h('h2', { id: 'm-' + m.id, class: 'mt', text: m.label }), h('div', { class: 'mg', text: mv.total + ' g' })));
       if (mv.entries.length) {
         sec.append(h('ul', { class: 'entries' }, ...mv.entries.map(e => h('li', null, h('button', { class: 'entry', type: 'button', 'aria-label': 'Edit ' + e.name, onclick: () => screenAmount({ day: e.day, meal: e.meal }, { id: e.source + ':' + e.name, name: e.name, source: e.source, carbsPerTsp: e.carbsPerTsp, estimate: e.estimate }, e) },
           h('div', null, h('div', { class: 'en' }, e.name, e.estimate ? h('span', { class: 'tag', text: 'estimate' }) : null, e.edited ? h('span', { class: 'tag', text: 'edited' }) : null), h('div', { class: 'ea', text: amountText(e.amount, e.unit) })),
+          h('span', { class: 'leader', 'aria-hidden': 'true' }),
           h('div', { class: 'eg', text: C.grams(e.carbs) + ' g' }))))));
       } else sec.append(h('p', { class: 'empty', text: 'Nothing logged.' }));
       sec.append(h('div', { class: 'meal-actions' },
@@ -662,6 +671,7 @@
     }
 
     app.append(trendsCard());
+    app.append(h('div', { class: 'frieze', 'aria-hidden': 'true' }, ...['carrot', 'tomato', 'corn', 'pea', 'radish', 'onion'].map(n => vegIcon(n))));
     app.append(h('p', { class: 'footnote', text: 'Carbs only, in whole grams. Entries older than 30 days are removed.' }));
   }
 

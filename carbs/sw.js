@@ -1,6 +1,7 @@
 // Carb Tracker offline cache. Bump the version when you change files.
-const CACHE = 'carbs-v2';
-const ASSETS = ['./', './index.html', './styles.css', './logic.js', './app.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
+const CACHE = 'carbs-v3';
+const ASSETS = ['./', './index.html', './styles.css', './logic.js', './app.js', './manifest.webmanifest', './icon-180.png', './icon-512.png',
+  './fonts/bodoni-moda-latin-500-normal.woff2', './fonts/bodoni-moda-latin-500-italic.woff2', './fonts/bodoni-moda-latin-700-normal.woff2', './fonts/bodoni-moda-latin-700-italic.woff2', './fonts/josefin-sans-latin-400-normal.woff2', './fonts/josefin-sans-latin-600-normal.woff2', './fonts/josefin-sans-latin-700-normal.woff2', './fonts/libre-caslon-text-latin-400-normal.woff2', './fonts/libre-caslon-text-latin-400-italic.woff2', './fonts/libre-caslon-text-latin-700-normal.woff2'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));

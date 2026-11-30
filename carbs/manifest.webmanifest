@@ -1,0 +1,14 @@
+{
+  "name": "Carb Tracker",
+  "short_name": "Carbs",
+  "description": "A simple daily carb log by meal.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#c5cbd1",
+  "theme_color": "#3d434a",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

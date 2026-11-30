@@ -94,6 +94,9 @@
       return await res.json();
     } finally { clearTimeout(timer); }
   }
+  const cache = { usda: new Map(), off: new Map(), detail: new Map() };
+  let lastQuery = '';
+  async function memo(map, key, fn) { if (map.has(key)) return map.get(key); const v = await fn(); map.set(key, v); return v; }
   const usdaKey = () => state.settings.usdaKey || 'DEMO_KEY';
   const usingDemo = () => !state.settings.usdaKey;
   function lookupError(err, who) {
@@ -102,6 +105,7 @@
       ? 'USDA has paused the shared demo key for now because it has low limits. Wait a while, or add your own free key in Settings.'
       : 'USDA has paused your key for now. Wait a while and try again.';
     if (who === 'USDA' && err && (err.status === 403 || err.status === 401)) return 'USDA rejected the key. Check it in Settings.';
+    if (who === 'Open Food Facts') return 'Open Food Facts did not answer. It may be busy or limiting requests, so try again in a minute.';
     return 'Could not reach ' + who + '. Check your connection.';
   }
   async function searchUSDA(q, signal) {
@@ -130,7 +134,7 @@
       if (!r) throw new Error('nodata');
       return { id: 'off:' + (c.product.code || c.name), name: c.name, brand: c.brand, source: 'Open Food Facts', carbsPerTsp: r.carbsPerTsp, estimate: r.estimate };
     }
-    const d = await fetchJson(USDA_BASE + '/food/' + encodeURIComponent(c.fdcId) + '?api_key=' + encodeURIComponent(usdaKey()), signal);
+    const d = await memo(cache.detail, String(c.fdcId), () => fetchJson(USDA_BASE + '/food/' + encodeURIComponent(c.fdcId) + '?api_key=' + encodeURIComponent(usdaKey()), signal));
     const r = C.foodFromUsdaDetail(d);
     if (!r) throw new Error('nodata');
     return { id: 'usda:' + c.fdcId, name: c.name, brand: c.brand, source: 'USDA ' + (c.type || ''), carbsPerTsp: r.carbsPerTsp, estimate: r.estimate };
@@ -180,7 +184,9 @@
       const local = uniq(state.favorites.concat(state.recents, state.customFoods)).filter(f => f.name.toLowerCase().includes(lq));
       if (local.length) results.append(h('div', { class: 'group-title', text: 'My foods and recents' }), foodList(local));
       status.className = 'status'; status.textContent = 'Searching USDA and Open Food Facts...';
-      const [u, o] = await Promise.allSettled([searchUSDA(q, sig), searchOFF(q, sig)]);
+      lastQuery = q;
+      const key = q.toLowerCase() + '|' + usdaKey();
+      const [u, o] = await Promise.allSettled([memo(cache.usda, key, () => searchUSDA(q, sig)), memo(cache.off, q.toLowerCase(), () => searchOFF(q, sig))]);
       if (my !== token || sig.aborted) return;
       status.textContent = '';
       function group(title, res, who) {
@@ -213,6 +219,7 @@
     form.addEventListener('submit', e => { e.preventDefault(); doSearch(); });
     showQuick();
     setDialog('Add food', h('div', null, head, form, status, results), input);
+    if (ctx.restore && lastQuery) { input.value = lastQuery; doSearch(); }
   }
 
   /* ---------- amount screen (new or edit) ---------- */
@@ -302,7 +309,7 @@
       h('div', { class: 'field' }, h('label', { for: 'day', text: 'Day' }), dateInput),
       msg,
       h('div', { class: 'actions' },
-        !editing ? h('button', { class: 'btn alt', type: 'button', text: 'Back', onclick: () => screenSearch({ day, meal }) }) : null,
+        !editing ? h('button', { class: 'btn alt', type: 'button', text: 'Back', onclick: () => screenSearch({ day, meal, restore: true }) }) : null,
         editing ? h('button', { class: 'btn danger', type: 'button', text: 'Delete', onclick: () => deleteEntry(entry) }) : null,
         h('button', { class: 'btn grow', type: 'button', text: editing ? 'Save changes' : 'Save', onclick: save }))
     );

@@ -1,5 +1,5 @@
 // Carb Tracker offline cache. Bump the version when you change files.
-const CACHE = 'carbs-v1';
+const CACHE = 'carbs-v2';
 const ASSETS = ['./', './index.html', './styles.css', './logic.js', './app.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

@@ -10,14 +10,19 @@ Jigsaw puzzles of classic paintings. Everything runs on your phone. The painting
 
 ## Playing
 
-- Choose how many pieces (12, 24, 48, 80 or 120), then tap a painting, or tap Surprise me. The grid is fitted to each painting, so the count is close, not exact.
+- Choose a level (Medium 200 pieces, Hard 400, Expert 600), then tap a painting, or tap Surprise me. The grid is fitted to each painting, so the count is close, not exact.
 - Pieces start in two trays, above and below the empty board.
 - Drag a piece with one finger. Let go near its spot and it clicks into place.
+- Put two pieces that belong together next to each other anywhere on the table and they stick. Move the chunk as one, add more pieces to it, and drop it near its place on the board to lock the whole chunk.
+- Hold a piece near the edge of the screen and the table scrolls, so you can carry it across a big puzzle.
 - Drag empty space to move the table. Pinch to zoom.
-- Bottom bar: see the whole table, zoom to the board, show edge pieces, show a faint picture on the board, tidy the loose pieces (edge pieces first).
+- Bottom bar: see the whole table, zoom to the board, show edge pieces, show a faint picture on the board, sort the loose pieces (edge pieces first; chunks stay where they are).
 - The eye button shows the painting. The menu has About this painting, Tidy and Start over.
 - Your puzzle saves as you go. Open the app and tap Continue.
 
 ## Add more paintings
 
-On GitHub open the repo, then Actions, then "Fetch paintings for the Coloring Book", then Run workflow. Enter a larger count and type `jigsaw` as the target. The job downloads public-domain paintings from the Art Institute of Chicago into `jigsaw/paintings` and keeps the ones already there.
+On GitHub open the repo, then Actions, then "Fetch paintings for the Jigsaw", then Run workflow.
+
+- To find new paintings, enter a larger count and leave the target as `jigsaw`. New paintings are added to `jigsaw/paintings`.
+- To download the larger copies used for the 400 and 600 piece puzzles, set the target to `jigsaw-hires`. They go in `jigsaw/paintings/hi`.

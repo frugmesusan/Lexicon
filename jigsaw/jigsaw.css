@@ -81,9 +81,10 @@ a { color: var(--accent); }
 #ghost { position: absolute; left: 0; top: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .2s; }
 #world.showghost #ghost { opacity: .22; }
 #world.complete #ghost { opacity: 0; }
-canvas.piece { position: absolute; left: 0; top: 0; pointer-events: none; will-change: transform; }
-canvas.piece.slide { transition: transform .22s ease-out; }
-canvas.piece.drag { filter: drop-shadow(0 6px 6px rgba(0,0,0,.35)); }
+.grp { position: absolute; left: 0; top: 0; width: 0; height: 0; will-change: transform; }
+.grp.slide { transition: transform .22s ease-out; }
+canvas.piece { position: absolute; pointer-events: none; }
+.grp.drag canvas.piece { filter: drop-shadow(0 6px 6px rgba(0,0,0,.35)); }
 #world.edges canvas.piece:not(.edge):not(.locked) { opacity: .25; }
 .cont { flex-direction: row; margin-bottom: 18px; }
 .cont .card-open { width: 42%; aspect-ratio: 4/3; flex: none; }
@@ -95,3 +96,7 @@ canvas.piece.drag { filter: drop-shadow(0 6px 6px rgba(0,0,0,.35)); }
 .card-open img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; }
 .cont .card-open { width: 42%; }
 .card-open { position: relative; overflow: hidden; }
+
+.seg button small { display: block; font-size: .75rem; opacity: .75; line-height: 1.1; }
+.seg button { min-width: 84px; line-height: 1.2; padding-top: 4px; padding-bottom: 4px; }
+.how { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }

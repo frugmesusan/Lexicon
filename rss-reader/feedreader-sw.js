@@ -1,6 +1,6 @@
 // Caches the app shell so it opens offline. Feed and article data lives in IndexedDB, not here.
-const CACHE = 'feed-reader-06bde148';
-const SHELL = ['./', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'feed-reader-72070514';
+const SHELL = ['./', 'index.html', 'feedreader.js', 'feedreader.css', 'feedreader.webmanifest', 'feedreader-icon-180.png', 'feedreader-icon-192.png', 'feedreader-icon-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

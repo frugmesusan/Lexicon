@@ -5,6 +5,9 @@ on:
       count:
         description: How many paintings to keep in total
         default: '12'
+      target:
+        description: Which app (coloring-book or jigsaw)
+        default: 'coloring-book'
 permissions:
   contents: write
 jobs:
@@ -15,14 +18,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node tools/fetch-paintings.mjs
+      - run: |
+          if [ "$TARGET" = "jigsaw" ]; then
+            OUT=jigsaw/paintings WIDTHS=843 PER=2 node tools/fetch-paintings.mjs
+          else
+            OUT=coloring-book/paintings node tools/fetch-paintings.mjs
+          fi
         env:
           WANT: ${{ inputs.count }}
+          TARGET: ${{ inputs.target }}
       - name: Save to the repo
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add coloring-book/paintings
+          git add coloring-book/paintings jigsaw/paintings
           git diff --cached --quiet && echo "Nothing new" && exit 0
-          git commit -m "Coloring Book: save paintings"
+          git commit -m "Save paintings"
           git push

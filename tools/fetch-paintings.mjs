@@ -3,7 +3,9 @@
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 
 const API = 'https://api.artic.edu/api/v1';
-const OUT = 'coloring-book/paintings';
+const OUT = process.env.OUT || 'coloring-book/paintings';
+const WIDTHS = (process.env.WIDTHS || '1686,843').split(',').map(Number);
+const PER = Number(process.env.PER || 1);
 const WANT = Number(process.env.WANT || 12);
 const HEAD = { 'User-Agent': 'LexiconColoringBook/1.0 (personal use; github.com/frugmesusan/Lexicon)', 'AIC-User-Agent': 'LexiconColoringBook (github.com/frugmesusan/Lexicon)' };
 const QUERIES = ['Claude Monet', 'Vincent van Gogh', 'Pierre-Auguste Renoir', 'Paul Cezanne', 'Edgar Degas', 'Georges Seurat', 'Paul Gauguin', 'Henri Rousseau', 'J. M. W. Turner', 'John Constable', 'Gustave Caillebotte', 'Camille Pissarro', 'Berthe Morisot', 'Edouard Manet', 'Winslow Homer', 'Mary Cassatt', 'Henri de Toulouse-Lautrec', 'Alfred Sisley'];
@@ -28,10 +30,11 @@ const ok = (a, used) => a && a.is_public_domain === true && a.artwork_type_title
 let manifest = [];
 try { manifest = JSON.parse(await readFile(`${OUT}/manifest.json`, 'utf8')); } catch { /* first run */ }
 const used = new Set(manifest.map((m) => m.id));
-const artists = new Set(manifest.map((m) => m.artist));
+const artistCount = new Map();
+for (const m of manifest) artistCount.set(m.artist, (artistCount.get(m.artist) || 0) + 1);
 await mkdir(OUT, { recursive: true });
 
-for (const q of QUERIES) {
+for (const q of PER > 1 ? [...QUERIES, ...QUERIES] : QUERIES) {
   if (manifest.length >= WANT) break;
   let json;
   try {
@@ -40,10 +43,10 @@ for (const q of QUERIES) {
   } catch (e) { console.log('search failed', q, e.message); continue; }
   const iiif = (json.config && json.config.iiif_url) || 'https://www.artic.edu/iiif/2';
   const last = q.split(' ').pop().toLowerCase();
-  const pick = (json.data || []).find((a) => ok(a, used) && !artists.has(a.artist_title) && (a.artist_title || '').toLowerCase().includes(last));
+  const pick = (json.data || []).find((a) => ok(a, used) && (artistCount.get(a.artist_title) || 0) < PER && (a.artist_title || '').toLowerCase().includes(last));
   if (!pick) { console.log('no match for', q); continue; }
   let buf;
-  for (const w of [1686, 843]) {
+  for (const w of WIDTHS) {
     try { buf = Buffer.from(await (await get(`${iiif}/${pick.image_id}/full/${w},/0/default.jpg`)).arrayBuffer()); break; }
     catch (e) { console.log('image', pick.id, w, e.message); }
   }
@@ -51,7 +54,7 @@ for (const q of QUERIES) {
   const file = `${pick.id}.jpg`;
   await writeFile(`${OUT}/${file}`, buf);
   manifest.push({ id: pick.id, title: pick.title || 'Untitled', artist: pick.artist_title || 'Unknown artist', date: pick.date_display || '', file });
-  used.add(pick.id); artists.add(pick.artist_title);
+  used.add(pick.id); artistCount.set(pick.artist_title, (artistCount.get(pick.artist_title) || 0) + 1);
   console.log('saved', file, '-', pick.title, '-', pick.artist_title, `(${Math.round(buf.length / 1024)} KB)`);
   await sleep(1200);
 }

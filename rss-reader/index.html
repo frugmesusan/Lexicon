@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="auto" data-font="serif">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; connect-src https:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Feeds">
+<title>Feed Reader</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-view="library" data-wide="0">
+
+  <aside id="library" aria-label="Feeds">
+    <header class="bar">
+      <h1>Feeds</h1>
+      <div class="hbtns">
+        <button class="icon" id="btn-refresh" aria-label="Refresh all feeds" data-ic="refresh"></button>
+        <button class="icon" id="btn-add" aria-label="Add a feed" data-ic="plus"></button>
+        <button class="icon" id="btn-lib-menu" aria-label="More options" data-ic="more"></button>
+      </div>
+    </header>
+    <div id="status" role="status" aria-live="polite" hidden></div>
+    <nav id="lib-list" aria-label="Feed list"></nav>
+  </aside>
+  <div id="backdrop"></div>
+
+  <section id="list" aria-label="Articles">
+    <header class="bar">
+      <button class="text-btn" id="btn-list-back" data-ic="back" aria-label="Feeds"><span>Feeds</span></button>
+      <div class="titles"><h2 id="list-title">All articles</h2><p id="list-sub" class="muted small"></p></div>
+      <div class="hbtns">
+        <button class="pill" id="btn-unread" aria-pressed="true"><span>Unread</span></button>
+        <button class="icon" id="btn-search" aria-label="Search articles" data-ic="search"></button>
+        <button class="icon" id="btn-list-menu" aria-label="More options" data-ic="more"></button>
+      </div>
+    </header>
+    <div id="search-bar" hidden><label for="search" class="sr">Search titles and summaries</label><input id="search" type="search" placeholder="Search titles and summaries" autocapitalize="none" autocorrect="off"></div>
+    <div id="items"></div>
+  </section>
+
+  <main id="reader" aria-label="Article">
+    <header class="bar">
+      <button class="text-btn" id="btn-reader-back" data-ic="back"><span>Articles</span></button>
+      <div class="pager">
+        <button class="icon" id="btn-prev" aria-label="Previous article" data-ic="up"></button>
+        <span id="pos" aria-live="polite"></span>
+        <button class="icon" id="btn-next" aria-label="Next article" data-ic="down"></button>
+      </div>
+    </header>
+    <div id="article-scroll"><article id="article"></article></div>
+    <footer id="toolbar" class="off">
+      <button id="tb-full" aria-pressed="false" data-ic="fulltext"><span class="lbl">Full text</span></button>
+      <button id="tb-star" aria-pressed="false" data-ic="star"><span class="lbl">Star</span></button>
+      <button id="tb-later" aria-pressed="false" data-ic="bookmark"><span class="lbl">Later</span></button>
+      <button id="tb-text" data-ic="text"><span class="lbl">Text</span></button>
+      <a id="tb-orig" class="tbtn" href="#" target="_blank" rel="noopener noreferrer" data-ic="external"><span class="lbl">Original</span></a>
+      <button id="tb-more" data-ic="more"><span class="lbl">More</span></button>
+    </footer>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

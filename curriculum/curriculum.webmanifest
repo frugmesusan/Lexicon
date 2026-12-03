@@ -1,0 +1,16 @@
+{
+  "name": "Study Plan",
+  "short_name": "Study Plan",
+  "description": "Study Plan puzzles of classic paintings.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f1e7",
+  "theme_color": "#f6f1e7",
+  "icons": [
+    { "src": "curriculum-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "curriculum-icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "curriculum-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

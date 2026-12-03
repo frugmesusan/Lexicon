@@ -1,5 +1,5 @@
 // Caches the app and its paintings so puzzles open offline. Saved puzzles are in localStorage, not here.
-const CACHE = 'jigsaw-4488f00d';
+const CACHE = 'jigsaw-c295980b';
 const SHELL = ['./', 'index.html', 'jigsaw.js', 'jigsaw.css', 'jigsaw.webmanifest', 'jigsaw-icon-180.png', 'jigsaw-icon-192.png', 'jigsaw-icon-512.png', 'paintings/manifest.json'];
 
 self.addEventListener('install', (e) => {

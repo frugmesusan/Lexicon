@@ -1,0 +1,28 @@
+name: Fetch paintings for the Coloring Book
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: How many paintings to keep in total
+        default: '12'
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/fetch-paintings.mjs
+        env:
+          WANT: ${{ inputs.count }}
+      - name: Save to the repo
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add coloring-book/paintings
+          git diff --cached --quiet && echo "Nothing new" && exit 0
+          git commit -m "Coloring Book: save paintings"
+          git push

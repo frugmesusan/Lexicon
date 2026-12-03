@@ -1,5 +1,5 @@
 // Caches the app shell so it opens offline. Pages you color are stored in IndexedDB, not here.
-const CACHE = 'coloring-book-73fe759a';
+const CACHE = 'coloring-book-ccd4cef2';
 const SHELL = ['./', 'index.html', 'coloringbook.js', 'coloringbook-worker.js', 'coloringbook.css', 'coloringbook.webmanifest', 'coloringbook-icon-180.png', 'coloringbook-icon-192.png', 'coloringbook-icon-512.png'];
 
 self.addEventListener('install', (e) => {

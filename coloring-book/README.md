@@ -10,7 +10,7 @@ Color classic paintings as line art. Each page is made on your phone from a publ
 
 ## Coloring
 
-- Tap New painting. The app finds a painting, downloads it, and turns it into a line drawing of shapes. This takes a few seconds and needs an internet connection.
+- Tap New painting. The app picks a painting saved in this repo and turns it into a line drawing of shapes. This takes a few seconds.
 - Pick a color from the 64 crayons, then tap a shape to fill it. On the outer display, tap the color name at the bottom left to open the crayon box. On the inner display the crayon box stays on screen.
 - Tap the eraser, then a shape, to clear it. Undo and redo are in the bottom bar.
 - Pinch to zoom. Drag with one finger to move around. Tap Fit to see the whole page.

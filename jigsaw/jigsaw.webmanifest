@@ -1,0 +1,16 @@
+{
+  "name": "Jigsaw",
+  "short_name": "Jigsaw",
+  "description": "Jigsaw puzzles of classic paintings.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f1e7",
+  "theme_color": "#f6f1e7",
+  "icons": [
+    { "src": "jigsaw-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "jigsaw-icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "jigsaw-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

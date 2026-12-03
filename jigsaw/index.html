@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#f6f1e7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jigsaw">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="jigsaw.webmanifest">
+<link rel="apple-touch-icon" href="jigsaw-icon-180.png">
+<link rel="icon" href="jigsaw-icon-192.png">
+<link rel="stylesheet" href="jigsaw.css">
+<title>Jigsaw</title>
+</head>
+<body>
+<main id="app">
+  <section id="home">
+    <header class="bar"><h1>Jigsaw</h1></header>
+    <div class="home-scroll">
+      <div id="continue" hidden></div>
+      <h2 class="sect">New puzzle</h2>
+      <div class="home-top">
+        <fieldset class="seg" id="counts"><legend>Number of pieces</legend>
+          <button data-n="12" aria-pressed="false">12</button><button data-n="24" aria-pressed="true">24</button><button data-n="48" aria-pressed="false">48</button><button data-n="80" aria-pressed="false">80</button><button data-n="120" aria-pressed="false">120</button>
+        </fieldset>
+        <button class="primary big" id="surprise" hidden>Surprise me</button>
+      </div>
+      <p class="muted small" id="done-note"></p>
+      <p class="muted small">Pieces, about. The grid is fitted to each painting.</p>
+      <div class="cards" id="gallery"></div>
+    </div>
+  </section>
+
+  <section id="puzzle" hidden>
+    <header class="bar">
+      <button class="icon" id="btn-home" aria-label="Back to the paintings" data-ic="home"></button>
+      <div class="titles"><h2 id="p-title"></h2><p class="muted small" id="p-sub"></p></div>
+      <button class="icon" id="btn-peek" aria-label="Show the painting" data-ic="eye"></button>
+      <button class="icon" id="btn-more" aria-label="More" data-ic="more"></button>
+    </header>
+    <div id="stage" role="application" aria-label="Jigsaw table. Drag a piece to move it. Drag empty space to move the table. Pinch to zoom.">
+      <div id="world"></div>
+    </div>
+    <nav id="tools" aria-label="Tools">
+      <button class="icon" id="btn-fit" aria-label="See the whole table" data-ic="fit"></button>
+      <button class="icon" id="btn-board" aria-label="Zoom to the board" data-ic="board"></button>
+      <button class="icon" id="btn-edges" aria-label="Show edge pieces" aria-pressed="false" data-ic="edges"></button>
+      <button class="icon" id="btn-ghost" aria-label="Show a faint picture on the board" aria-pressed="false" data-ic="ghost"></button>
+      <button class="icon" id="btn-tidy" aria-label="Tidy the loose pieces" data-ic="tidy"></button>
+    </nav>
+  </section>
+
+  <div id="busy" hidden role="alert"><div class="busy-box"><span class="spin" aria-hidden="true"></span><p id="busy-msg">Working...</p><button id="busy-cancel">Cancel</button></div></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</main>
+<script src="jigsaw.js"></script>
+</body>
+</html>

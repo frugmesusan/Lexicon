@@ -41,4 +41,4 @@ Simple, Medium, or Detailed sets how many shapes the next page has. Simple is ab
 
 - Paintings come from the Art Institute of Chicago's public API, limited to public-domain paintings.
 - Pages you are coloring work offline. Starting a new painting needs a connection.
-- Every file in this folder starts with `coloringbook` (except `index.html`), and the offline cache is named `coloring-book-<build>`, so nothing collides with Lexicon, carbs, or the Feed Reader.
+- Every file in this folder starts with `coloringbook` (except `index.html`), and the offline cache is named `coloring-book-<build>`, so nothing collides with Lexicon or carbs.

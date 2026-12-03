@@ -88,3 +88,5 @@ a { color: var(--accent); }
 #toast.show { opacity: 1; transform: translateX(-50%); }
 @media (prefers-reduced-motion: reduce) { #toast { transition: none; } }
 .pal .grid { gap: 3px; }
+.trace { margin: 8px 0 0; padding-left: 18px; font-size: .78rem; color: var(--muted); word-break: break-all; }
+details summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }

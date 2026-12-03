@@ -1,5 +1,5 @@
 // Lexicon offline cache. Bump the version when you change files.
-const CACHE = 'lexicon-v13';
+const CACHE = 'lexicon-v14';
 const ASSETS = ['./', './index.html', './app.js', './words.js', './words-rare.js', './words-mine.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -9,7 +9,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('lexicon-') && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

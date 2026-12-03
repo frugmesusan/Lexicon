@@ -1,13 +1,13 @@
-name: Fetch paintings for the Coloring Book
+name: Fetch paintings for the Jigsaw
 on:
   workflow_dispatch:
     inputs:
       count:
         description: How many paintings to keep in total
-        default: '12'
+        default: '24'
       target:
-        description: Which app (coloring-book or jigsaw)
-        default: 'coloring-book'
+        description: jigsaw (find new paintings) or jigsaw-hires (download large copies of the saved paintings)
+        default: 'jigsaw'
 permissions:
   contents: write
 jobs:
@@ -19,10 +19,10 @@ jobs:
         with:
           node-version: 20
       - run: |
-          if [ "$TARGET" = "jigsaw" ]; then
-            OUT=jigsaw/paintings WIDTHS=843 PER=2 node tools/fetch-paintings.mjs
+          if [ "$TARGET" = "jigsaw-hires" ]; then
+            OUT=jigsaw/paintings HIRES=1 WIDTHS=2400,1686 node tools/fetch-paintings.mjs
           else
-            OUT=coloring-book/paintings node tools/fetch-paintings.mjs
+            OUT=jigsaw/paintings WIDTHS=843 PER=2 node tools/fetch-paintings.mjs
           fi
         env:
           WANT: ${{ inputs.count }}
@@ -31,7 +31,8 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add coloring-book/paintings jigsaw/paintings
+          git add jigsaw/paintings
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "Save paintings"
+          git pull --rebase -q origin main || true
           git push

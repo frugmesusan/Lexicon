@@ -1,13 +1,14 @@
 // Runs on GitHub (see .github/workflows/fetch-paintings.yml). Saves public-domain paintings from the
-// Art Institute of Chicago into coloring-book/paintings/ so the app never needs to reach the museum.
+// Art Institute of Chicago into jigsaw/paintings/ so the app never needs to reach the museum.
+// HIRES=1 instead downloads a large copy of every painting already in the manifest into OUT/hi/.
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 
 const API = 'https://api.artic.edu/api/v1';
-const OUT = process.env.OUT || 'coloring-book/paintings';
+const OUT = process.env.OUT || 'jigsaw/paintings';
 const WIDTHS = (process.env.WIDTHS || '1686,843').split(',').map(Number);
 const PER = Number(process.env.PER || 1);
 const WANT = Number(process.env.WANT || 12);
-const HEAD = { 'User-Agent': 'LexiconColoringBook/1.0 (personal use; github.com/frugmesusan/Lexicon)', 'AIC-User-Agent': 'LexiconColoringBook (github.com/frugmesusan/Lexicon)' };
+const HEAD = { 'User-Agent': 'LexiconJigsaw/1.0 (personal use; github.com/frugmesusan/Lexicon)', 'AIC-User-Agent': 'LexiconJigsaw (github.com/frugmesusan/Lexicon)' };
 const QUERIES = ['Claude Monet', 'Vincent van Gogh', 'Pierre-Auguste Renoir', 'Paul Cezanne', 'Edgar Degas', 'Georges Seurat', 'Paul Gauguin', 'Henri Rousseau', 'J. M. W. Turner', 'John Constable', 'Gustave Caillebotte', 'Camille Pissarro', 'Berthe Morisot', 'Edouard Manet', 'Winslow Homer', 'Mary Cassatt', 'Henri de Toulouse-Lautrec', 'Alfred Sisley'];
 const FIELDS = 'id,title,artist_title,date_display,image_id,artwork_type_title,is_public_domain,thumbnail';
 
@@ -26,6 +27,32 @@ async function get(url, tries = 3) {
 }
 const ok = (a, used) => a && a.is_public_domain === true && a.artwork_type_title === 'Painting' && a.image_id && !used.has(a.id) &&
   (!a.thumbnail || !a.thumbnail.width || (a.thumbnail.width / a.thumbnail.height > 0.55 && a.thumbnail.width / a.thumbnail.height < 2.0));
+
+if (process.env.HIRES) {
+  const list = JSON.parse(await readFile(`${OUT}/manifest.json`, 'utf8'));
+  await mkdir(`${OUT}/hi`, { recursive: true });
+  const { access } = await import('node:fs/promises');
+  let n = 0;
+  for (const m of list) {
+    const dest = `${OUT}/hi/${m.file}`;
+    try { await access(dest); continue; } catch { /* not there yet */ }
+    try {
+      const meta = await (await get(`${API}/artworks/${m.id}?fields=image_id`)).json();
+      const iid = meta.data && meta.data.image_id, iiif = (meta.config && meta.config.iiif_url) || 'https://www.artic.edu/iiif/2';
+      if (!iid) { console.log('no image id', m.id); continue; }
+      let buf;
+      for (const w of WIDTHS) {
+        try { buf = Buffer.from(await (await get(`${iiif}/${iid}/full/${w},/0/default.jpg`)).arrayBuffer()); if (buf.length > 20000) break; } catch (e) { console.log('image', m.id, w, e.message); }
+      }
+      if (!buf) continue;
+      await writeFile(dest, buf); n++;
+      console.log('hires', m.file, `(${Math.round(buf.length / 1024)} KB)`);
+    } catch (e) { console.log('failed', m.id, e.message); }
+    await sleep(1000);
+  }
+  console.log('hires saved', n);
+  process.exit(0);
+}
 
 let manifest = [];
 try { manifest = JSON.parse(await readFile(`${OUT}/manifest.json`, 'utf8')); } catch { /* first run */ }

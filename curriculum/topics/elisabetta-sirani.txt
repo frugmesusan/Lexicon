@@ -1,0 +1,397 @@
+TOPIC: Elisabetta Sirani: A Painter in Baroque Bologna
+ID: elisabetta-sirani
+REV: 1
+IMAGE: wiki:Elisabetta Sirani
+ABOUT: Elisabetta Sirani (1638 to 1665) ran a successful painting workshop in Bologna from her teens, made more than 200 paintings before she died at 27, and opened a school for women painters. This course covers her training, her heroines, her studio, her public painting demonstration and her sudden death, and shows how to read a historical painting and its sources.
+OUTLINE:
+1 | Overview | Who was Elisabetta Sirani
+2 | Foundations | The workshop, the account book and the patrons
+3 | Going deeper | Heroines: Timoclea, Portia and the others
+4 | Going deeper | Devotional pictures, the school for women and painting in public
+5 | Looking back | A sudden death, a great funeral and a revival
+
+=== LESSON 1 | Overview | Who was Elisabetta Sirani | 20
+IMAGE: wiki:Elisabetta Sirani
+TEXT:
+## The basic facts
+Elisabetta Sirani was born in Bologna on January 8, 1638. She died there in August 1665, at the age of 27. Wikipedia's infobox gives the date as August 28. She was the first of four children of Margherita and Giovanni Andrea Sirani.
+
+Wikipedia reports that she made over 200 paintings, 15 etchings and hundreds of drawings. An Artnet article on a new biography says she recorded 205 works in her own ledger, and that her total was greater, because she painted some works that she left out of the record. Many of her paintings are signed.
+
+## Her father and Reni
+Her father, Giovanni Andrea Sirani (1610 to 1670, according to Indiana University's art museum), was a painter of the Bolognese School and a favorite assistant of **Guido Reni**. Reni was a leading painter in Bologna who died in 1642, when Elisabetta was four. Wikipedia says her style is close to Reni's, though she used more dramatic light and shade and brighter color. Reni also appears in Guercino's story: after Reni died, Guercino took over his role as the city's leading painter of sacred subjects.
+
+She was later buried in the same tomb as Reni.
+
+## A city that accepted women artists
+Wikipedia says her studio was highly successful partly because of the progressive atmosphere of Bologna, where women artists were accepted and celebrated. A museum catalog for a 2023 exhibition in New York says that to ignore Elisabetta Sirani's gender overlooks what a phenomenon she was, even in the comparatively liberal environment of Bologna.
+
+## Why she is worth studying
+- She ran a family business as a teenager and supported the household.
+- She made a large body of work in only about ten years.
+- She painted subjects that were unusual, especially heroic women from history, the Bible and ancient writers.
+- She taught other women to paint.
+- She left a detailed written record of her own work.
+
+> Key idea: Sirani is a rare case in which a seventeenth-century artist's own account of her career survives. Her ledger lets historians check her output against the pictures.
+
+## Three terms
+- **Bolognese School:** the painters of Bologna who followed the Carracci and their pupils, including Reni.
+- **Workshop:** a studio where a master and assistants make pictures together, often under the master's name.
+- **Ledger:** a book that records who ordered what, and at what price.
+
+## What to expect
+The next four lessons follow her working life in order: how she came to lead the workshop, what she painted, how she taught and defended her authorship, and how her short life ended and was remembered.
+
+[image: wiki:Bologna | Bologna]
+QUIZ:
+Q: When was Elisabetta Sirani born?
+- 1555
+- 1591
+* January 8, 1638
+- 1665
+WHY: Wikipedia gives her birth date as January 8, 1638, in Bologna.
+Q: How old was she when she died?
+- 19
+* 27
+- 45
+- 64
+WHY: She died in August 1665 at age 27.
+Q: Whom was her father's teacher?
+- Guercino
+- Annibale Carracci
+* Guido Reni
+- Caravaggio
+WHY: Wikipedia says Reni was her father's teacher.
+Q: Where is she buried?
+- Rome
+* In the same tomb as Guido Reni in San Domenico, Bologna
+- Cento
+- Paris
+WHY: Wikipedia says she was buried in the same tomb as Reni.
+Q: Roughly how many paintings did she make?
+- About 20
+- About 50
+* Over 200
+- Over 2,000
+WHY: Wikipedia says over 200 paintings, 15 etchings and hundreds of drawings.
+HOMEWORK:
+- In your notebook, draw a timeline from 1638 to 1665 and mark her birth, Reni's death in 1642 and her death. Leave space to add dates from later lessons.
+- Choose one Sirani painting on a museum website. Write five sentences describing what you can see, without any outside information.
+- Write a paragraph on what it might have been like to run a family workshop at 16 or 17.
+SOURCES:
+- Wikipedia, Elisabetta Sirani | https://en.wikipedia.org/wiki/Elisabetta_Sirani
+- Artnet News, Elisabetta Sirani Painted in Public | https://news.artnet.com/art-world/elisabetta-sirani-bolognese-painter-2319366
+- Indiana University Eskenazi Museum of Art, Elisabetta Sirani | https://artmuseum.indiana.edu/space-of-their-own/artists/80
+- Robert Simon Fine Art, Maestra of Baroque Bologna | https://issuu.com/robertsimon57/docs/rsfa_elisabetta_sirani_maestra_issuu
+
+=== LESSON 2 | Foundations | The workshop, the account book and the patrons | 20
+IMAGE: wiki:Bologna
+TEXT:
+## Training at home
+Elisabetta trained in her father's studio. The art biographer Carlo Cesare Malvasia, a friend of the Sirani family, claimed credit for persuading Giovanni Andrea to train her as a painter, but Wikipedia says that claim was likely self-aggrandizing. This is a useful reminder that a biographer's account of his own role can be inflated.
+
+By 1654, Wikipedia says, her father was incapacitated by gout and she then ran the family workshop. She was 16 at the time. By then she was the main earner of the household, supporting the family through teaching fees and portrait commissions.
+
+## The first major commission
+Her first major public commission came on February 28, 1657, when she was 19, from Daniele Granchi, prior of the Certosa di Bologna, a Carthusian monastery. In 1658 she painted *The Baptism of Christ* for the Certosa. A **public commission** means a work for a church or institution that many people would see, as opposed to a private picture for a home.
+
+## The ledger
+Elisabetta kept a work diary called the *Nota delle pitture fatte da me Elisabetta Sirani* ("List of the paintings made by me"). The National Gallery of Victoria dates it 1655 to 1665 and says it was published by Malvasia in his book on Bolognese painters, the *Felsina Pittrice* of 1678. The Uffizi in Florence calls the diary an extremely important primary source, since, it says, no female artist of the time left anything like it. The Uffizi adds that she described each commission carefully, including the subject and the patron.
+
+> Key idea: A **primary source** is a record made at the time by the person involved. A **secondary source** is a later account by someone else. Sirani's ledger is a primary source. Malvasia's biography is a secondary source, written by a person who knew the family and wanted to praise her.
+
+## A caution on the ledger
+Artnet says that Sirani painted some works that she did not enter in the ledger, because she left some works out of the record, so her total output may exceed the 205 she recorded. The National Gallery of Victoria says that 1664 was her year of largest output, with 30 works, at the height of her fame.
+
+## The patrons
+Wikipedia says her patrons ranged from cardinals to kings, princes and dukes, though she also worked for private collectors in Bologna. One example: Simone Tassi, a Bolognese cloth merchant, commissioned *Portia Wounding Her Thigh*. Wikipedia calls him a fabric merchant, and another source says silk merchant. The Uffizi reports that she painted in front of Cosimo III de' Medici, one of the visitors to her studio.
+
+## The studio as a social place
+Google Arts and Culture, in a note on a self-portrait in Liverpool, says she often entertained nobles in her studio with conversation, dinner and song, together with her sisters Anna Maria and Barbara, who also painted. A studio that visitors could watch was a form of advertising as well as a workplace.
+
+## Drawings and prints
+The National Gallery of Victoria says she often made finished drawings after her own paintings, sometimes to prepare prints made by studio assistants such as Lorenzo Loli. Wikipedia says she made 15 etchings. The Uffizi shows an etching in which she reworked her father's *Immaculate Conception*.
+
+## What to notice
+Ask of any early modern artist: who ordered the work, where would it hang, who would see it and who wrote down what we know?
+
+[image: wiki:Certosa di Bologna | Certosa di Bologna]
+QUIZ:
+Q: By 1654, what had happened to her father?
+- He moved to Rome
+* He was incapacitated by gout and she ran the workshop
+- He died
+- He became a monk
+WHY: Wikipedia says she then ran the family workshop.
+Q: What was her first major public commission for?
+- The Vatican
+- A noble's palace in Florence
+* The Certosa di Bologna
+- Piacenza Cathedral
+WHY: Daniele Granchi, prior of the Certosa, commissioned her on February 28, 1657.
+Q: What is the Nota delle pitture?
+- A book of poems
+* Her own diary of the paintings she made
+- A portrait of Malvasia
+- A map of Bologna
+WHY: It is her work diary, later published by Malvasia.
+Q: Which of these is a primary source?
+- Malvasia's published biography
+* Sirani's own ledger
+- A 2023 museum catalog
+- A Wikipedia article
+WHY: A primary source is a record made at the time by the person involved.
+Q: In which year did she make the most works, according to the National Gallery of Victoria?
+- 1655
+- 1657
+* 1664
+- 1665
+WHY: The Gallery says 1664 was her year of largest output, with 30 works.
+HOMEWORK:
+- Keep your own one-week "ledger" in your notebook: each day list what you made, for whom and how long it took. Then write one paragraph on what a record like this teaches that memory does not.
+- Write down one primary source and one secondary source you have used in this course. Explain the difference in two sentences.
+- Look up The Baptism of Christ (1658) for the Certosa. Write five sentences about it.
+SOURCES:
+- Wikipedia, Elisabetta Sirani | https://en.wikipedia.org/wiki/Elisabetta_Sirani
+- National Gallery of Victoria, A Most Famous Painter | https://www.ngv.vic.gov.au/essay/a-most-famous-painter/
+- Uffizi, Maestra Elisabetta Sirani | https://uffizi.it/en/news/maestra-elisabetta-sirani-virtuosa-del-pennello
+- Uffizi, Painting and Drawing like a Great Master | https://uffizi.it/en/online-exhibitions/painting-and-drawing-like-a-great-master-the-talent-of-elisabetta-sirani-bologna-1638-1655
+- Artnet News, Elisabetta Sirani Painted in Public | https://news.artnet.com/art-world/elisabetta-sirani-bolognese-painter-2319366
+- Google Arts and Culture, Self-Portrait by Elisabetta Sirani | https://artsandculture.google.com/asset/self-portrait/BgE1ImeUYcOENA
+
+=== LESSON 3 | Going deeper | Heroines: Timoclea, Portia and the others | 20
+IMAGE: wiki:Portia (wife of Brutus)
+TEXT:
+## Women at the center of the story
+In the 1600s, many paintings of ancient stories put men in the foreground and women in the background. Sirani often did the reverse. Her subjects include Judith, Portia, Timoclea and Cleopatra. An Aware Women Artists page says her repertoire places such heroines at the heart of unconventional iconographies. *Iconography* means the set of images and symbols used to show a subject.
+
+## Timoclea
+*Timoclea Kills the Captain of Alexander the Great* is dated 1659 and is in the Museo e Real Bosco di Capodimonte in Naples. It shows the story of Timoclea of Thebes. When Alexander the Great's army took Thebes, one of his captains wronged her, and she led him to a well and pushed him in. Artnet notes that this part of the story had never been painted before Sirani. The picture shows the instant of the push, with Timoclea acting with determination. A student essay says Timoclea is mid-push and without visible doubt.
+
+## Portia Wounding Her Thigh
+*Portia Wounding Her Thigh* (1664) is a story from the Greek writer Plutarch. Portia, the wife of Brutus, learned of the plot against Julius Caesar and wanted to prove she could keep a secret. She cut her thigh with a small knife, enduring the pain. Smarthistory describes how the blade, normally used for nails, points down, how blood runs down her thigh and how, in spite of that, Portia appears calm.
+
+Smarthistory notes that the fashionable wallpaper and velvet chair indicate a seventeenth-century Italian setting, not ancient Rome. Wikipedia says the painting was commissioned by Simone Tassi, and it contrasts Sirani's version with Guido Reni's, in which Portia kills herself. The Eskenazi Museum at Indiana University lists the painting as oil on canvas, 101 by 138 centimeters, in the collection of the Fondazione Cassa di Risparmio in Bologna. A version also appeared at Sotheby's in New York in 2008, according to the Sotheby's catalog; this lesson does not try to settle how the two are related.
+
+> Key idea: When a painter takes an old story and changes the setting, the costumes or the moment, ask why. Sirani's Portia sits in a room a Bolognese buyer would recognize, which makes her courage feel close at hand.
+
+## What else she painted
+Wikipedia's list of works includes:
+- *Allegory of Music* (1659).
+- *Allegory of Justice, Charity, and Prudence* (1664).
+- *St. Joseph with the Infant Jesus* (about 1662).
+- *Finding of Moses* (by 1665).
+- A portrait of Vincenzo Ferdinando Ranuzzi as Amor (1663).
+- A self-portrait, *Allegory of Painting* (1658), now in the Pushkin Museum in Moscow.
+
+## How to read a heroine picture
+1. **Which instant?** The decision, the act or the aftermath?
+2. **Who looks at whom?** Where does the main figure look?
+3. **What objects tell the story?** The knife, the well, the sword.
+4. **What is the setting?** Ancient or contemporary?
+5. **Who ordered it?** What did the buyer want to show about his house?
+
+## Comparing with other painters
+Wikipedia's text says her striking images of heroines, such as Portia, are comparable to the work of Artemisia Gentileschi, another Baroque woman painter known for strong female subjects.
+
+[image: wiki:Timoclea | Timoclea]
+QUIZ:
+Q: Where is Timoclea Kills the Captain of Alexander the Great?
+- The Louvre
+* The Museo e Real Bosco di Capodimonte, Naples
+- The Prado
+- The Uffizi
+WHY: Google Arts and Culture lists the Capodimonte museum.
+Q: Which ancient writer tells the story of Portia?
+- Ovid
+- Virgil
+* Plutarch
+- Homer
+WHY: Smarthistory says the painting depicts a story told in Plutarch's Parallel Lives.
+Q: What did Portia do to prove she could be trusted?
+- She wrote a letter
+* She cut her own thigh with a small knife
+- She swore an oath in a temple
+- She left Rome
+WHY: Portia cuts her thigh to prove her trustworthiness to Brutus.
+Q: What detail shows the painting is set in the 1600s, not ancient Rome?
+- A castle
+* Fashionable wallpaper and a velvet chair
+- A cannon
+- A printed book
+WHY: Smarthistory notes these furnishings indicate a seventeenth-century Italian setting.
+Q: Who commissioned Portia Wounding Her Thigh, according to Wikipedia?
+- Cardinal Serra
+- Cosimo III
+* Simone Tassi
+- Guido Reni
+WHY: Wikipedia says Simone Tassi, a Bolognese fabric merchant, commissioned it.
+HOMEWORK:
+- Find Sirani's Portia on a museum or encyclopedia site. Draw a quick diagram of the room and mark the knife, the wall and the chair. Write what each tells you.
+- Choose another story of a brave woman from any book you know. In your notebook, sketch the single moment you would paint, and explain why.
+- Write a paragraph on why a buyer might hang a picture of a brave woman in his house.
+SOURCES:
+- Wikipedia, Elisabetta Sirani | https://en.wikipedia.org/wiki/Elisabetta_Sirani
+- Smarthistory, Sirani, Portia Wounding Her Thigh | https://smarthistory.org/?p=68845
+- Artnet News, Elisabetta Sirani Painted in Public | https://news.artnet.com/art-world/elisabetta-sirani-bolognese-painter-2319366
+- Google Arts and Culture, Timoclea | https://artsandculture.google.com/asset/timoclea-uccide-il-capitano-di-alessandro-magno-elisabetta-strani/qwG-amqcPj7cWg
+- Indiana University Eskenazi Museum of Art, Elisabetta Sirani | https://artmuseum.indiana.edu/space-of-their-own/artists/80
+- Sotheby's, Portia Wounding her Thigh, lot 44 | https://sothebys.com/en/auctions/ecatalogue/2008/important-old-master-paintings-including-european-works-of-art-n08404/lot.44.html
+- Aware Women Artists, Elisabetta Sirani | https://awarewomenartists.com/en/artiste/elisabetta-sirani/
+- Chapman University student compendium, Hardened Heroines and Timoclea of Thebes | https://scalar.chapman.edu/scalar/ah-401-fall-2020-compendium/footnote-29
+
+=== LESSON 4 | Going deeper | Devotional pictures, the school for women and painting in public | 20
+IMAGE: wiki:Virgin and Child
+TEXT:
+## Pictures for private devotion
+Wikipedia says that from about 1660 Sirani focused on small devotional images, especially the Virgin and Child and the Holy Family, which were enormously popular with private collectors. Her *Virgin and Child* (1663) is in the National Museum of Women in the Arts in Washington, D.C. It was chosen for a 1994 U.S. Postal Service Christmas stamp, which Wikipedia says was the first work by a woman artist in that series. Another work, *The Madonna and Child with a Swallow*, is in the National Gallery of Victoria in Melbourne, and *The Infant Saint John the Baptist in the Wilderness* (1664) is in the National Galleries of Scotland.
+
+A **devotional picture** is made for prayer in a home or a chapel. Small ones were easy to display and to sell.
+
+## The school for women
+Wikipedia calls her school the first painting school for women in Europe outside a convent. It trained her sisters Barbara and Anna Maria and at least twelve other young women. Pupils named include Veronica Fontana, Caterina Pepoli, Maria Elena Panzacchi, Camelia Lanteri, Lucretia Forni, Veronica Franchi and Lucrezia Scarfaglia. Wikipedia describes the painter Ginevra Cantofoli as her rival.
+
+At a time when most training happened in male workshops, a school that taught women to draw and paint gave them a way to earn a living.
+
+> Key idea: Sirani did not only succeed on her own. She made a place where other women could learn the same trade.
+
+## Painting in public
+Sirani painted so quickly that rumors spread. Wikipedia says that many doubted she painted all the works herself. To answer such charges, she invited her accusers on May 13, 1664, to watch her paint a portrait in one sitting. The Uffizi says she let clients watch her paint in her studio, which it calls an obvious strategy of self-promotion. The Uffizi also says that she painted one of the children suckled by Charity in front of Cosimo III de' Medici.
+
+This is a good case study in how an artist handles a challenge. She did not argue. She showed her work in front of witnesses, and the demonstration became part of her fame.
+
+## Self-portraits
+Google Arts and Culture says she produced about fifteen painted self-portraits and several drawings. The Liverpool self-portrait, from about 1664, is described there as wistful and possibly a study for a lost painting or a print. The National Museum of Women in the Arts lists a self-portrait of about 1660 in which she holds a palette and brush.
+
+A self-portrait by a woman painter showed her tools. It said: this is my profession.
+
+## What to notice in a devotional picture
+- **Scale:** How small is it? What does that suggest about where it hung?
+- **Eye contact:** Do the figures look at you or at each other?
+- **Warmth:** How does she handle skin, cloth and hair?
+- **Symbols:** What small objects, like the swallow, add meaning?
+
+[image: wiki:Virgin and Child | Virgin and Child]
+QUIZ:
+Q: What kind of picture did she focus on from about 1660?
+- Huge ceilings
+* Small devotional images such as the Virgin and Child
+- Landscapes
+- Maps
+WHY: Wikipedia says she focused on devotional images popular with private collectors.
+Q: What was special about her school, according to Wikipedia?
+- It was in Rome
+* It was the first painting school for women in Europe outside a convent
+- It taught only men
+- It was funded by the pope
+WHY: Wikipedia calls it the first of its kind outside a convent.
+Q: What did she do on May 13, 1664?
+- She left Bologna
+* She painted a portrait in one sitting for her doubters to watch
+- She married
+- She sold her workshop
+WHY: Wikipedia says she invited accusers to watch her paint a portrait in one sitting.
+Q: Who were her two sisters who also painted?
+- Veronica and Caterina
+* Barbara and Anna Maria
+- Lucretia and Camelia
+- Ginevra and Maria Elena
+WHY: Wikipedia names Barbara and Anna Maria.
+Q: Why does the lesson call painting in public a good strategy?
+- It was required by law
+* It answered doubts about her authorship by showing the work in front of witnesses
+- It saved paint
+- It hid her work
+WHY: The Uffizi calls it an obvious strategy of self-promotion that dispelled rumors.
+HOMEWORK:
+- Take 20 minutes to draw a small devotional-size picture (about the size of your hand) of a mother and child, a pet, or a household object. Write one sentence on what small scale does to a picture.
+- Look at Sirani's Virgin and Child at the National Museum of Women in the Arts and write five sentences about it.
+- Write a paragraph on what it would be like to paint with visitors watching, and what you would do if someone doubted your work.
+SOURCES:
+- Wikipedia, Elisabetta Sirani | https://en.wikipedia.org/wiki/Elisabetta_Sirani
+- Uffizi, Maestra Elisabetta Sirani | https://uffizi.it/en/news/maestra-elisabetta-sirani-virtuosa-del-pennello
+- Uffizi, Painting and Drawing like a Great Master | https://uffizi.it/en/online-exhibitions/painting-and-drawing-like-a-great-master-the-talent-of-elisabetta-sirani-bologna-1638-1655
+- Google Arts and Culture, Self-Portrait by Elisabetta Sirani | https://artsandculture.google.com/asset/self-portrait/BgE1ImeUYcOENA
+- Indiana University Eskenazi Museum of Art, Elisabetta Sirani | https://space.artmuseum.indiana.edu/artists/80
+- National Museum of Women in the Arts, Elisabetta Sirani | https://nmwa.org/artists/elisabetta-sirani/
+
+=== LESSON 5 | Looking back | A sudden death, a great funeral and a revival | 20
+IMAGE: wiki:Basilica of San Domenico, Bologna
+TEXT:
+## August 1665
+Sirani died suddenly in August 1665. Wikipedia says that her maidservant, Lucia Tolomelli, was charged with poisoning her and put on trial. The servant had asked to leave the family's service only days before the death. Her father withdrew the charges soon after the trial.
+
+## What caused her death?
+This is a good example of how a historical question has several answers:
+- **Malvasia** blamed lovesickness.
+- **The poisoning charge** was made at the time and later withdrawn.
+- **Wikipedia** says the likely cause was peritonitis from a ruptured peptic ulcer, possibly worsened by stress.
+- **Google Arts and Culture** says she probably died of a bleeding stomach ulcer brought on by overwork.
+
+Modern writers favor an ulcer. Nobody knows for certain, and none of the sources used here reports a diagnosis from the time. A careful historian writes that the cause is uncertain and gives the leading explanation.
+
+> Key idea: When a death has several explanations, record each with its source, mark which one is most likely and say why, and avoid presenting a guess as a fact.
+
+## The funeral
+Artnet says there was intense and widespread public mourning in Bologna after her death. Wikipedia says she had an elaborate public funeral, with a large catafalque (a decorated platform for a coffin) bearing a life-sized sculpture of her, plus orations and music. She was buried in the Basilica of San Domenico in Bologna, in the same tomb as Guido Reni.
+
+## Her afterlife
+- **Malvasia's 1678 biography** in the *Felsina Pittrice* kept her name in print, along with the *Nota* of her paintings.
+- **Modern interest.** Artnet reports that the University of Melbourne scholar Adelina Modesti wrote a biography of her, published in 2023. Robert Simon Fine Art held an exhibition of her work in New York in September 2023, according to its catalog. The Uffizi held an exhibition on her drawings and prints.
+- **Names in her honor.** Wikipedia says a crater on Venus was named after her in 1994. It also says Judy Chicago's work *The Dinner Party* references her.
+- **A stamp.** Her *Virgin and Child* was on a 1994 U.S. Christmas stamp.
+
+## Putting it together
+You can now describe:
+- her training and how she came to run the workshop,
+- the ledger and the difference between primary and secondary sources,
+- her heroines and how to read a story picture,
+- her devotional pictures, her school and her public demonstration,
+- the debate about her death and how to handle it.
+
+## A final exercise
+Choose one Sirani picture. Look for ten uninterrupted minutes and write what you see. Then write three questions it raises. Pick one and find a source to answer it.
+
+[image: wiki:Basilica of San Domenico, Bologna | San Domenico, Bologna]
+QUIZ:
+Q: Who was charged with poisoning Sirani?
+- Her father
+* Her maidservant Lucia Tolomelli
+- Malvasia
+- A rival painter
+WHY: Wikipedia says the maidservant was charged and tried, and the charges were withdrawn.
+Q: What does Wikipedia say was the likely cause of death?
+- Lightning
+* Peritonitis from a ruptured peptic ulcer
+- A fall
+- Old age
+WHY: Wikipedia says the likely cause was peritonitis from a ruptured peptic ulcer, possibly worsened by stress.
+Q: Where is she buried?
+- The Pantheon
+* The Basilica of San Domenico, Bologna
+- The Certosa di Bologna
+- Cento
+WHY: She is in the same tomb as Reni.
+Q: What was on the catafalque at her funeral?
+- A silver cross
+* A life-sized sculpture of her
+- A palette
+- A portrait of Reni
+WHY: Wikipedia says the catafalque bore a life-sized sculpture of her.
+Q: What does the lesson advise when a death has several explanations?
+- Choose the most interesting one
+* Record each with its source, say which is most likely and why
+- Ignore the question
+- Ask a friend
+WHY: A careful historian does not present a guess as a fact.
+HOMEWORK:
+- Write a one-page summary of Sirani's life for a friend who has never heard of her. Use at least five facts from this course.
+- Complete the final exercise and write one page of notes from your own looking before you check anything.
+- Write a paragraph on why a ledger, a school and a public demonstration each helped her reputation last.
+SOURCES:
+- Wikipedia, Elisabetta Sirani | https://en.wikipedia.org/wiki/Elisabetta_Sirani
+- Artnet News, Elisabetta Sirani Painted in Public | https://news.artnet.com/art-world/elisabetta-sirani-bolognese-painter-2319366
+- Google Arts and Culture, Self-Portrait by Elisabetta Sirani | https://artsandculture.google.com/asset/self-portrait/BgE1ImeUYcOENA
+- Robert Simon Fine Art, Maestra of Baroque Bologna | https://issuu.com/robertsimon57/docs/rsfa_elisabetta_sirani_maestra_issuu
+- Uffizi, Painting and Drawing like a Great Master | https://uffizi.it/en/online-exhibitions/painting-and-drawing-like-a-great-master-the-talent-of-elisabetta-sirani-bologna-1638-1655

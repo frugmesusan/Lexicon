@@ -1,0 +1,400 @@
+TOPIC: Rosalba Carriera: Pastel Portraits of Rococo Venice
+ID: rosalba-carriera
+REV: 1
+IMAGE: wiki:Rosalba Carriera
+ABOUT: Rosalba Carriera (1673 to 1757) was a Venetian painter who started with tiny miniatures and became the most famous pastel portraitist in Europe. This course follows her from snuffbox lids in Venice to Paris, Vienna and Dresden, explains how pastel works, and shows how historians handle conflicting dates.
+OUTLINE:
+1 | Overview | A Venetian painter of miniatures
+2 | Foundations | What pastel is and how she used it
+3 | Going deeper | Paris, 1720 to 1721
+4 | Going deeper | Patrons, courts and the Dresden collection
+5 | Looking back | Loss of sight, late years and reputation
+
+=== LESSON 1 | Overview | A Venetian painter of miniatures | 20
+IMAGE: wiki:Rosalba Carriera
+TEXT:
+## The basic facts
+Rosalba Carriera was born in Venice on January 12, 1673, and died there on April 15, 1757, at the age of 84, according to Wikipedia. She is usually called a **Rococo** painter. *Rococo* is the name for the lighter, more decorative style of the early and middle 1700s, with soft colors, graceful curves and playful subjects.
+
+## Which birth year?
+Sources do not agree on her birth year. Wikipedia and the Frick Collection say 1673. The French Ministry of Culture and the Montreal Museum of Fine Arts say she was born in Chioggia in 1675. The Brooklyn Museum and the Royal Collection also give 1675. Birth records from this period are often unclear, and the difference of two years does not change the story. A good writer reports 1673 and notes that some museums use 1675.
+
+## Her family
+Wikipedia says her father Andrea Carriera was a lawyer and her mother Alba Foresti was an embroiderer and lacemaker. Rosalba was the eldest of three daughters, according to the Frick. Her sisters were Giovanna and Angela. Angela married the painter Antonio Pellegrini. The Frick says the details of her artistic training are not known and remain a topic of speculation.
+
+## Miniatures first
+Wikipedia says that Rosalba painted miniatures for snuffbox lids and as independent objects, and was among the first to use ivory instead of vellum as a support. A **miniature** is a very small painted portrait, often the size of a palm or smaller. Snuff, powdered tobacco, was carried in decorative boxes, and the lid made a place for a tiny picture. The National Gallery says she began by painting portrait miniatures on ivory, and by her twenties was attracting an international clientele for her pastel portraits.
+
+The National Gallery says her pastel portraits became as important a souvenir of a visit to Venice as Batoni's portraits were in Rome.
+
+> Key idea: Carriera's career began with tiny objects that people carried and gave as gifts. Her success shows how portraits worked as personal and social currency in the 1700s.
+
+## Why she matters
+- Wikipedia says she helped popularize pastel in eighteenth-century Europe.
+- It describes her as one of the most successful women artists of any era.
+- The Metropolitan Museum of Art says the widespread interest in pastel portraits throughout Europe was sparked in Paris in 1720 to 1721 by her visit.
+
+## What to expect
+The next lessons cover pastel and how to look at it, her journey to Paris, her royal patrons, and her last years.
+
+## Words to know
+- **Pastel:** a stick of powdered pigment bound with a little gum, used like a crayon.
+- **Ivory:** a hard, smooth white surface used for miniatures.
+- **Vellum:** fine calfskin used for writing and painting.
+- **Rococo:** a light, graceful style of the early and middle 1700s.
+
+[image: wiki:Venice | Venice]
+QUIZ:
+Q: In what city was Rosalba Carriera born and where did she die?
+- Paris, Paris
+* Venice, Venice
+- Rome, Rome
+- Vienna, Vienna
+WHY: Wikipedia says she was born and died in Venice.
+Q: What did she paint first, before pastels?
+- Ceiling frescoes
+* Miniatures for snuffbox lids
+- Landscapes
+- Altarpieces
+WHY: Wikipedia says she painted miniatures for snuffboxes and was among the first to use ivory as a support.
+Q: Why does the lesson say her birth year is uncertain?
+- No one has seen her portraits
+* Wikipedia and the Frick say 1673, while several museums say 1675
+- She had two birth certificates
+- She was born in 1700
+WHY: Sources disagree, and the lesson recommends reporting 1673 and noting the other date.
+Q: What did the Met say her 1720 to 1721 Paris visit sparked?
+- A war
+* Widespread European interest in pastel portraits
+- A new university
+- A change of capital
+WHY: The Met says her visit sparked pastel portrait interest across Europe.
+Q: What was Rosalba's father's profession, according to Wikipedia?
+- Painter
+- Embroiderer
+* Lawyer
+- Merchant
+WHY: Andrea Carriera was a lawyer.
+HOMEWORK:
+- In your notebook, write a timeline for 1673 to 1757. Mark the places you know about so far: Venice, Paris, Vienna and Dresden.
+- Draw a miniature in your notebook: a face about the size of a coin. Take ten minutes and write one sentence on what was hardest at that scale.
+- Write a paragraph on why a small portrait that a person could carry might be more valuable to its owner than a large one at home.
+SOURCES:
+- Wikipedia, Rosalba Carriera | https://en.wikipedia.org/wiki/Rosalba_Carriera
+- Frick Collection, Rosalba Carriera | https://frick.org/art/artists/rosalba
+- National Gallery, After Rosalba Carriera | https://nationalgallery.org.uk/paintings/NG3127
+- National Gallery, Portrait of a Man | https://nationalgallery.org.uk/paintings/NG3126
+- Metropolitan Museum of Art, The Rise of Pastel | https://www.metmuseum.org/ru/perspectives/the-rise-of-pastel-in-the-eighteenth-century
+- Royal Collection Trust, A Self-Portrait | https://col.rct.uk/collection/452375/a-self-portrait
+- Montreal Museum of Fine Arts, Portrait of Madame Lethieullier | https://www.mbam.qc.ca/en/works/63063/
+- Brooklyn Museum, Rosalba Carriera | https://www.brooklynmuseum.org/eascfa/dinner_party/heritage_floor/rosalba_carriera
+- French Ministry of Culture, Rosalba Carriera | https://www.culture.gouv.fr/en/switchToLanguage/263119/eng-GB
+
+=== LESSON 2 | Foundations | What pastel is and how she used it | 20
+IMAGE: wiki:Pastel
+TEXT:
+## What pastel is
+Pastel is powdered pigment pressed into a stick. A pastel artist draws and smudges with the sticks, so a pastel picture combines qualities of drawing and painting. Wikipedia says that before Carriera, pastel had been used mainly for informal drawings and preparatory sketches. It credits her with making pastel a medium for serious portraiture, and says her pastel technique helped establish the Rococo manner in France and England.
+
+## How she began
+The Indiana University art museum says she began to experiment with pastels around 1700 and completed her first known pastel portrait in 1703. Wikipedia says that her earliest known pastel, from 1700, was a portrait of the collector Anton Maria Zanetti, and that by 1703 she had completed her first pastel portraits. These two sources give different dates for the first pastel, which is an example of how small details of a long-ago career get reported differently.
+
+## How the Met explains the technique
+The Metropolitan Museum of Art's essay on pastel in the eighteenth century says the paper used was usually the same type made for wrapping objects. It was relatively strong and coarse, so it could be rubbed with pumice to give it a "tooth," a rough surface that holds the powder. Many artists also used wet techniques, such as mixing pastel powder with water or gum and applying it with a brush, or blending with a finger. The Met's example of blending with the finger is Carriera's *Young Woman with a Pearl Earring*.
+
+Wikipedia adds that she dragged white chalk across darker under-drawings to capture the texture of lace and satin, and that she bound colored chalk into sticks, which expanded the range of prepared pastel colors.
+
+> Key idea: Pastel has no drying time and no mixing on a palette. The artist builds color directly on the paper and can blend it with a finger. That is why pastel portraits can look so soft.
+
+## What to look for in a pastel portrait
+- **Skin:** Look for blended areas with no visible lines.
+- **Fabric:** Look for sharper strokes and highlights on lace and satin.
+- **Support:** Is it paper, blue paper, cardboard or canvas?
+- **Condition:** Pastel is delicate. The Montreal Museum of Fine Arts says its 1739 *Portrait of Madame Lethieullier*, in pastel on cardboard, can be shown only every few years because pastel is sensitive to light.
+
+## Examples with details
+- ***Portrait of a Man*** (1720s), National Gallery, London. Pastel on paper, 57.8 by 47 centimeters. The Gallery says the man looks out with a self-assured stare, probably a Venetian sitter since the portrait stayed in Venice until the late nineteenth century. It is the Gallery's only painting by Carriera.
+- ***Gustavus Hamilton, Second Viscount Boyne, in Masquerade Costume*** (1730 to 1731), Metropolitan Museum of Art. Pastel on paper laid down on canvas, 56.5 by 42.9 centimeters.
+- ***Personifications of Spring, Summer and Autumn*** (about 1730), Royal Collection. Pastel on blue paper, each about 60 by 50 centimeters.
+- ***Allegory of Poetry*** (about 1740), Karlsruhe, pastel on paper mounted on canvas, about 63 by 50 centimeters.
+
+Wikipedia says that the allegories were represented by beautiful, nymph-like women holding symbols that referenced the meaning of the piece.
+
+## Working at small scale
+Most of her pastels are about the size of a sheet of writing paper. That scale is natural for portraits made for a room, a desk or a gift.
+
+[image: wiki:Pastel | Pastel sticks]
+QUIZ:
+Q: What is pastel?
+- Oil paint on wood
+* Powdered pigment pressed into sticks and used like a crayon
+- A kind of etching
+- A fresco technique
+WHY: Pastel is powdered pigment bound into sticks.
+Q: What paper type did the Met say was usually used for pastels?
+- Silk
+* The coarse, strong paper made for wrapping objects
+- Gold leaf
+- Vellum
+WHY: The Met says it was well suited to rubbing with pumice for a tooth.
+Q: What is "tooth" in pastel?
+- A kind of brush
+* A rough surface that holds the powder
+- A name for blue paper
+- The frame
+WHY: Pumice rubbing gave the paper a weak bond to hold the pastel powder.
+Q: Why is pastel shown only every few years in some museums?
+- It is very expensive
+* It is sensitive to light
+- It is too heavy
+- It is not allowed
+WHY: The Montreal Museum says pastel is light-sensitive.
+Q: How did she show the texture of lace and satin, according to Wikipedia?
+- By etching
+* By dragging white chalk across darker under-drawings
+- By using gold paint
+- By using photographs
+WHY: Wikipedia describes this white chalk technique.
+HOMEWORK:
+- If you have chalk, soft pastels or even colored pencils, draw a smooth face or an egg using a blended shadow on gray paper. Take 20 minutes and write what you notice about blending.
+- Look at one Carriera pastel on a museum website. Write five sentences on how she shows skin and cloth differently.
+- Write a paragraph on why a painter might prefer a medium that has no drying time.
+SOURCES:
+- Wikipedia, Rosalba Carriera | https://en.wikipedia.org/wiki/Rosalba_Carriera
+- Metropolitan Museum of Art, The Rise of Pastel | https://www.metmuseum.org/ru/perspectives/the-rise-of-pastel-in-the-eighteenth-century
+- National Gallery, Portrait of a Man | https://nationalgallery.org.uk/paintings/NG3126
+- Metropolitan Museum of Art, Gustavus Hamilton | https://82nd-and-fifth.metmuseum.org/toah/works-of-art/2002.22
+- Indiana University Eskenazi Museum of Art, Rosalba Carriera | https://space.artmuseum.indiana.edu/artists/55
+- Montreal Museum of Fine Arts, Portrait of Madame Lethieullier | https://www.mbam.qc.ca/en/works/63063/
+
+=== LESSON 3 | Going deeper | Paris, 1720 to 1721 | 20
+IMAGE: wiki:Antoine Watteau
+TEXT:
+## An invitation
+The Frick Collection says that in 1720, at the invitation of the French banker and collector Pierre Crozat, Rosalba traveled to Paris. A catalog published by the Dresden state museums says that Crozat had met her in Venice in 1715 and was an eminent adviser to Philippe II, Duke of Orléans, the Regent of France. The same catalog says she accepted the invitation in March 1720, after much hesitation, and traveled with her mother, her sisters and her brother-in-law Antonio Pellegrini. They stayed at Crozat's house in Paris.
+
+## A sensation
+Wikipedia says her work was in great demand in Paris. The French Ministry of Culture says she became the most sought-after portraitist in the whole city, overwhelmed with commissions and besieged from morning to night by requests from the royal family, the aristocracy and an international clientele. In about eighteen months she made nearly forty portraits, including one of the young Dauphin, the future Louis XV, at the age of 10.
+
+Wikipedia says she painted Watteau and "all the royalty and nobility" from the king and the Regent downward. The Indiana University museum says her sister Giovanna helped her with the portraits she was commissioned to complete, and that the income went to support the family.
+
+> Key idea: A single visit to a capital city can change a style. The Met says that her stay in Paris sparked European interest in pastel portraits.
+
+## The Academy
+The French Ministry of Culture says that on October 26, 1720, Rosalba was elected to the Royal Academy of Painting and Sculpture in Paris on the proposal of the painter Antoine Coypel and others. No woman had been elected for forty years, and the ministry says that she was the only woman academician for the next thirty-seven years. Wikipedia says she was elected by acclamation. The Frick describes her as the first foreign-born woman artist to receive this honor.
+
+Her reception piece, the work an artist gave to the Academy, was *A Nymph of Apollo's Retinue*, now in the Louvre. The ministry says the *Mercure de France* praised her in February 1722 for finding an art of treating pastel in a new way.
+
+Earlier, on January 14, 1720, the Dresden catalog says she was admitted to the Accademia Clementina in Bologna. Wikipedia says she was made an Accademico di merito of the Accademia di San Luca in Rome in 1704, and the French Ministry of Culture says 1705, with a miniature portrait. This is another case where sources disagree about a date.
+
+## Her Paris diary
+Wikipedia says Carriera kept a diary of this period, published in 1793 by Antonio Zanetti, and the French Ministry of Culture says it records visits from many artists, including Watteau, Largillière, Rigaud and La Fosse. A **diary** is a primary source. It tells us who she met, but it also tells us what she chose to write down.
+
+## Watteau
+The Frick says she recorded in pastel the likenesses of many prominent members of French society, from King Louis XV to her fellow painter Jean-Antoine Watteau. Watteau is known for his tender scenes of elegant people in parks.
+
+## Reading a portrait of a sitter
+- **Pose:** Is the sitter turned or straight on?
+- **Gaze:** Does the person look at you?
+- **Clothes and props:** What do they say about rank or profession?
+- **Mood:** Is the face fixed or alive?
+
+[image: wiki:Antoine Watteau | Antoine Watteau]
+QUIZ:
+Q: Who invited Carriera to Paris in 1720?
+- The pope
+* Pierre Crozat
+- Louis XV
+- Antoine Coypel
+WHY: The Frick says the French banker and collector Pierre Crozat invited her.
+Q: When was she elected to the Royal Academy in Paris, according to the French Ministry of Culture?
+- January 14, 1720
+* October 26, 1720
+- 1704
+- 1757
+WHY: The Ministry gives October 26, 1720.
+Q: How long was her Paris stay, approximately?
+- Two weeks
+* About eighteen months
+- Ten years
+- One day
+WHY: The Ministry says her stay lasted about eighteen months.
+Q: Who helped her with portraits in Paris, according to Indiana University?
+* Her sister Giovanna
+- Her brother
+- Her mother
+- Watteau
+WHY: Giovanna helped with commissions, and the income supported the family.
+Q: Which date is one on which sources disagree?
+- Her death in 1757
+* Her admission to the Accademia di San Luca (1704 or 1705)
+- The year 1720
+- The Paris diary
+WHY: Wikipedia says 1704 and the French Ministry of Culture says 1705.
+HOMEWORK:
+- Write a one-page diary entry as if you were Rosalba on a day in Paris in 1720, using only facts from this lesson. Mark one fact you invented in your notebook so you do not confuse it with history.
+- Draw a quick portrait of someone in your home in 15 minutes. Decide on pose, gaze and one prop before you start, and write them down.
+- Write a paragraph on why a diary is both useful and limited as a source.
+SOURCES:
+- Frick Collection, Rosalba Carriera | https://frick.org/art/artists/rosalba
+- Frick Collection, collection record | https://collections.frick.org/people/2456/rosalba-carriera
+- French Ministry of Culture, Rosalba Carriera | https://www.culture.gouv.fr/en/switchToLanguage/263119/eng-GB
+- Dresden State Art Collections, Rosalba Carriera: Perfection in Pastel | https://verlag.sandstein.de/reader/98-758_RosalbaCarriera-engl
+- Wikipedia, Rosalba Carriera | https://en.wikipedia.org/wiki/Rosalba_Carriera
+- Indiana University Eskenazi Museum of Art, Rosalba Carriera | https://space.artmuseum.indiana.edu/artists/55
+- Metropolitan Museum of Art, The Rise of Pastel | https://www.metmuseum.org/ru/perspectives/the-rise-of-pastel-in-the-eighteenth-century
+
+=== LESSON 4 | Going deeper | Patrons, courts and the Dresden collection | 20
+IMAGE: wiki:Dresden
+TEXT:
+## Patrons across Europe
+Wikipedia says that Emperor Charles VI became her patron in Vienna in 1730 and amassed more than 150 of her pastels. It also says she gave the Empress formal artistic training. It names Frederick IV of Denmark among her early portraits and says that King Louis XV received a portrait in 1720 and that George III later acquired works.
+
+The Royal Collection in Britain says that her final self-portrait was probably a gift to her friend Joseph Smith, the British Consul in Venice, who was also a major patron and collector. Joseph Smith is an example of the foreign visitors and residents who made Venice a center of art buying.
+
+## The Dresden collection
+Dresden, in Germany, holds the largest collection of her work. Sources disagree about who built it:
+- **Wikipedia** says Augustus the Strong, King of Poland and Elector of Saxony, acquired a large collection of her pastels.
+- **The Frick** says Prince Frederick Augustus II of Saxony, the future King Augustus III of Poland, sat for Rosalba in 1713 and amassed a collection of more than one hundred of her pastels in Dresden, to this day the largest collection of Rosalba pastels globally.
+- **The Dresden catalog** says that in later decades he tried through agents to buy all available works by her hand.
+
+The two figures are father and son, so the sources may be describing different phases of one collecting effort. The lesson cannot settle this, and the right way to write it is to say that the Saxon court assembled the collection and the sources name different rulers.
+
+## The Cabinet of Rosalba
+A German publisher's summary of the Dresden catalog says that the Gemäldegalerie, which opened in 1746, showed 157 of her pastels in the "Kabinett der Rosalba," and that 73 survive in Dresden, the world's largest group of her works. A **cabinet** here means a room devoted to a single artist, filled with similar works. The French Ministry of Culture notes that her portrait of the young Dauphin is also in the Dresden Gemäldegalerie.
+
+> Key idea: Collections preserve what a ruler wanted to keep. Dresden's room of Rosalba pastels is why we can study so many of her works in one place today.
+
+## Numbers that differ
+Counting an artist's works is hard:
+- Wikipedia says Charles VI gathered more than 150 pastels, and the Dresden publisher says 157 were shown in Dresden.
+- Wikipedia says the Dresden holdings later formed from works made in Vienna, though it gives no exact number.
+- The Frick says more than 100 pastels in Dresden; the publisher says 73 survive there.
+
+These figures are not necessarily contradictory. A collection can lose or sell works, and different sources count different things. The right habit is to note the source and date for each number.
+
+## Students and assistants
+Wikipedia lists her students as including Marianna Carlevarijs, Margherita Terzi and Felicita Sartori. Indiana University says her sister Giovanna assisted her.
+
+## What to notice
+In a room of pastels, pay attention to repetition. Carriera used certain poses and costumes many times, and a patron could choose a type.
+
+[image: wiki:Dresden | Dresden]
+QUIZ:
+Q: Which emperor became her patron in Vienna in 1730?
+- Louis XV
+* Charles VI
+- George III
+- Frederick IV
+WHY: Wikipedia says Emperor Charles VI amassed more than 150 of her pastels.
+Q: Where is the largest group of her pastels?
+- Venice
+- Paris
+* Dresden
+- London
+WHY: The Frick and the Dresden catalog name Dresden.
+Q: What was the Kabinett der Rosalba?
+- A secret society
+* A room in the Dresden gallery devoted to her pastels
+- A school
+- A treatise
+WHY: The publisher says the Dresden Gemäldegalerie showed 157 of her pastels there.
+Q: Why does the lesson say the Dresden collector is unclear?
+- Nobody visited Dresden
+* Wikipedia names Augustus the Strong, while the Frick names his son Frederick Augustus II
+- Pastels were not collected
+- She never visited Germany
+WHY: The sources name different Saxon rulers.
+Q: Who was Joseph Smith?
+- A French painter
+* The British Consul in Venice, who was a friend, patron and collector
+- A Dresden curator
+- An Austrian empress
+WHY: The Royal Collection says her final self-portrait was probably a gift to him.
+HOMEWORK:
+- Make a table in your notebook of the sources and numbers in this lesson: who says what about how many pastels are in Dresden or Vienna.
+- Design a "cabinet": sketch a small room wall with six frames that you would hang as a room of one artist's pastels, and write the order you would hang them.
+- Write a paragraph on why a ruler might want a room of one artist's work.
+SOURCES:
+- Wikipedia, Rosalba Carriera | https://en.wikipedia.org/wiki/Rosalba_Carriera
+- Frick Collection, Rosalba Carriera | https://frick.org/art/artists/rosalba
+- Dresden State Art Collections, Rosalba Carriera: Perfection in Pastel | https://verlag.sandstein.de/reader/98-758_RosalbaCarriera-engl
+- Sandstein Verlag, Rosalba Carriera: Perfektion in Pastell (German summary) | https://www.lehmanns.ch/media/111092712
+- French Ministry of Culture, Rosalba Carriera | https://www.culture.gouv.fr/switchToLanguage/263119/fre-FR
+- Royal Collection Trust, A Self-Portrait | https://col.rct.uk/collection/452375/a-self-portrait
+
+=== LESSON 5 | Looking back | Loss of sight, late years and reputation | 20
+IMAGE: wiki:Dorsoduro
+TEXT:
+## Loss and illness
+Wikipedia says that her sister Giovanna died in 1738 and that Carriera fell into depression. The National Museum of Women in the Arts says that the loss of her own eyesight began eight years later, and that by 1749 she was permanently blind and unable to work. Wikipedia says she underwent two unsuccessful cataract surgeries and lost her sight completely. A **cataract** is a clouding of the lens of the eye.
+
+## When did she go blind?
+This is another place where the sources give different dates:
+- The Royal Collection says her final self-portrait, about 1745, was executed shortly before the onset of blindness in 1746.
+- The National Museum of Women in the Arts says her sight loss began in 1746 and she was permanently blind by 1749.
+- Indiana University says she lost her vision completely in 1751.
+
+The sources fit together if you read them as a gradual loss that began in 1746 and was complete by 1749 or 1751. A careful writer says that the loss began around 1746 and that sources date the total loss between 1749 and 1751.
+
+> Key idea: Dates for gradual events such as illness are often given at different moments. When you read two dates that seem to conflict, ask what each one measures: the start, the middle or the end.
+
+## The final self-portrait
+The Royal Collection's self-portrait, about 1745, is described as probably her final self-portrait. A contemporary engraving by Giuseppe Wagner, according to the Royal Collection, records that she gave the pastel to Joseph Smith. The Uffizi in Florence holds a different self-portrait in which, Wikipedia says, she holds a portrait of her sister Giovanna.
+
+## Death
+Wikipedia says that she outlived all of her family and spent her last years in a small house in the Dorsoduro district of Venice. She died there on April 15, 1757, at the age of 84.
+
+## Reputation
+- Wikipedia says that she is seen as one of the most successful women artists of any era and as the first female painter to initiate a new style.
+- It says her pastel technique helped establish the Rococo manner in France and England.
+- It says her reputation fell after Rococo went out of fashion.
+- It reports that in September 2025 a Cambridge auction house sold her 1724 portrait of Coulson Fellowes for £508,000. This shows that her work is still collected.
+
+## What you now know
+You can describe her early miniatures, how pastel works, the Paris stay and its honors, the courts that collected her and the way her sight failed. You also have practice in handling disagreement about dates and numbers.
+
+## A final exercise
+Choose one Carriera pastel from a museum website named in this course. Look at it for ten minutes. Write what you see. Then answer: what would be lost if this portrait were an oil painting?
+
+[image: wiki:Dorsoduro | Dorsoduro, Venice]
+QUIZ:
+Q: What happened to her sister Giovanna in 1738?
+- She married
+* She died
+- She moved to Paris
+- She became an academician
+WHY: Wikipedia says Giovanna died in 1738, and Carriera fell into depression.
+Q: How many cataract surgeries did she have?
+- None
+- One successful one
+* Two unsuccessful ones
+- Five
+WHY: Wikipedia and Indiana University both say two cataract surgeries did not save her sight.
+Q: Where did she die?
+- Paris
+* A small house in Dorsoduro, Venice
+- Dresden
+- Vienna
+WHY: Wikipedia says she died in a small house in Dorsoduro.
+Q: Why does the lesson say her sight-loss dates vary?
+- Nobody recorded it
+* Sources date different moments of a gradual loss: 1746, 1749 and 1751
+- She lost her sight twice
+- The sources are all wrong
+WHY: Gradual loss gets dated by start or total loss.
+Q: What happened to her reputation after Rococo went out of fashion?
+- It rose
+* It fell
+- It stayed the same
+- It disappeared forever
+WHY: Wikipedia says her reputation fell as the style went out of fashion.
+HOMEWORK:
+- Write a one-page summary of Carriera's life for a friend. Use at least five facts from this course and mark any fact where sources disagree.
+- Complete the final exercise and write one page of notes from your own looking before you check anything.
+- Redo your pastel or chalk drawing from Lesson 2 and compare it with your first attempt in one paragraph.
+SOURCES:
+- Wikipedia, Rosalba Carriera | https://en.wikipedia.org/wiki/Rosalba_Carriera
+- National Museum of Women in the Arts, Venetian Virtuoso: Rosalba Carriera | https://nmwa.org/?p=6818
+- Indiana University Eskenazi Museum of Art, Rosalba Carriera | https://space.artmuseum.indiana.edu/artists/55
+- Royal Collection Trust, A Self-Portrait | https://col.rct.uk/collection/452375/a-self-portrait

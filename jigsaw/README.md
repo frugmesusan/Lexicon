@@ -1,6 +1,6 @@
-# Jigsaw
+# Puzzle Paintings
 
-Jigsaw puzzles of classic paintings. Everything runs on your phone. The paintings are saved in the `paintings` folder in this repo, so the app never needs to reach a museum. Your progress stays in this browser.
+Puzzle Paintings is a set of jigsaw puzzles of classic paintings. Everything runs on your phone. The paintings are saved in the `paintings` folder in this repo, so the app never needs to reach a museum. Your progress stays in this browser.
 
 ## Install on the iPhone
 
@@ -22,7 +22,7 @@ Jigsaw puzzles of classic paintings. Everything runs on your phone. The painting
 
 ## Add more paintings
 
-On GitHub open the repo, then Actions, then "Fetch paintings for the Jigsaw", then Run workflow.
+On GitHub open the repo, then Actions, then "Fetch paintings for Puzzle Paintings", then Run workflow.
 
 - To find new paintings, enter a larger count and leave the target as `jigsaw`. New paintings are added to `jigsaw/paintings`.
 - To download the larger copies used for the 400 and 600 piece puzzles, set the target to `jigsaw-hires`. They go in `jigsaw/paintings/hi`.

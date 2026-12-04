@@ -1,7 +1,7 @@
 {
-  "name": "Jigsaw",
-  "short_name": "Jigsaw",
-  "description": "Jigsaw puzzles of classic paintings.",
+  "name": "Puzzle Paintings",
+  "short_name": "Puzzle Paintings",
+  "description": "Puzzle Paintings: jigsaw puzzles of classic paintings.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

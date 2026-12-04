@@ -1,4 +1,4 @@
-name: Fetch paintings for the Jigsaw
+name: Fetch paintings for Puzzle Paintings
 on:
   workflow_dispatch:
     inputs:

@@ -1,4 +1,4 @@
-# Susan University
+# Lexicon Curriculum
 
 Private courses of study on your phone. Runs from this repo on GitHub Pages and needs no subscription.
 

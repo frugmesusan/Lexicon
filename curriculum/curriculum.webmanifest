@@ -6,8 +6,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#1d3a2c",
-  "theme_color": "#1d3a2c",
+  "background_color": "#e4d29c",
+  "theme_color": "#e4d29c",
   "icons": [
     {
       "src": "curriculum-icon-192.png",

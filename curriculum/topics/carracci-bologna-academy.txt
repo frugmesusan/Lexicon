@@ -1,0 +1,405 @@
+TOPIC: The Carracci and the Bologna Academy
+ID: carracci-bologna-academy
+REV: 1
+IMAGE: wiki:Farnese Gallery
+ABOUT: Ludovico, Agostino and Annibale Carracci were a family of painters from Bologna who, in the 1580s, started an art school built around drawing from life. This course follows the three painters, their school, and Annibale's great ceiling in Rome, and gives you a way to read drawings and decorated ceilings.
+OUTLINE:
+1 | Overview | Three painters from Bologna
+2 | Foundations | The Butcher's Shop and the early works
+3 | Foundations | The academy and drawing from life
+4 | Going deeper | Rome: the Farnese Gallery and after
+5 | Looking back | The last years, the pupils and the legacy
+
+=== LESSON 1 | Overview | Three painters from Bologna | 20
+IMAGE: wiki:Bologna
+TEXT:
+## Who they were
+The Carracci were a family of artists from Bologna, a city in northern Italy. Wikipedia names three of them:
+- **Ludovico Carracci** (1555 to 1619), a painter, etcher and printmaker.
+- **Agostino Carracci** (1557 to 1602), a painter and printmaker.
+- **Annibale Carracci** (1560 to 1609), a painter whom Wikipedia calls an Italian Baroque painter.
+
+Ludovico was a first cousin of the other two, and Agostino was Annibale's older brother. Britannica says Ludovico was the son of a butcher, and Wikipedia says Agostino was the son of a tailor. The three worked together and are known collectively as "the Carracci." That is how this course will refer to them when the work cannot be separated.
+
+## Why they matter
+A common description of the Carracci is that they helped bring about the Baroque, the style of dramatic, emotional art that spread across Europe in the 1600s. Wikipedia's article on the family says their school opposed Mannerism and aimed at a renewed naturalism, meaning painting based on looking at the real world.
+
+**Mannerism** is the name for much of the art made in Italy in the middle of the 1500s. Its figures were often elegant, elongated and complicated, and it favored refined formulas over close study of nature. Whether or not every writer would put it so simply, the Carracci wanted artists to go back to looking at living people, at drawing from life and at the example of painters such as Raphael, Correggio and Titian.
+
+> Key idea: The Carracci mattered less for any one picture than for what they taught. A generation of painters, including Guido Reni and Domenichino, learned from their method.
+
+## Their city
+Bologna was a university city and a rich one. Wikipedia says that earlier painting there had a pronounced devotional character and was influenced by north Italian and Venetian art. The Carracci took that mixture and put the human body, the landscape and everyday life at the center.
+
+## Three personalities
+- **Ludovico** was the older cousin. Britannica says he worked under the painter Prospero Fontana in Bologna and then visited Florence, Parma and Venice before returning home. Wikipedia says his works are noted for strong mood created by broad gestures and flickering light.
+- **Agostino** trained first as a goldsmith, then studied painting. Wikipedia says that from 1574 he worked as an engraver, copying paintings by Barocci, Tintoretto, Veronese, Correggio and others. Engraving made paintings available as prints, which spread Italian styles across Europe.
+- **Annibale** was the youngest. Wikipedia says he was probably first apprenticed within his family and likely trained by Ludovico and by Bartolomeo Passarotti. In 1580 to 1581 he and Agostino traveled in Italy to study Titian, at Ludovico's urging.
+
+## What to expect
+The next lessons follow one thread through each part of the story: the early paintings, the school and its drawings, Annibale's great work in Rome and the last years. Each lesson names works you can look up. The method is the same in each: look first, read second.
+
+## Words to know
+- **Baroque:** a style of the 1600s that stresses emotion, movement and strong contrasts.
+- **Mannerism:** a style of the mid 1500s with elegant, artificial figures.
+- **Etching and engraving:** two ways of making prints from metal plates.
+- **Genre scene:** a picture of everyday life.
+
+[image: wiki:Bologna | Bologna]
+QUIZ:
+Q: Which of the Carracci was the older cousin of the other two?
+- Annibale
+- Agostino
+* Ludovico
+- Antonio Marziale
+WHY: Ludovico, born in 1555, was a first cousin of Agostino and Annibale.
+Q: How were Agostino and Annibale related?
+- They were cousins
+* Agostino was Annibale's older brother
+- They were father and son
+- They were not related
+WHY: Wikipedia says Agostino was Annibale's elder brother.
+Q: What did Agostino do for a living from 1574 on, according to Wikipedia?
+- He worked as a goldsmith only
+* He worked as a reproductive engraver
+- He ran a bank
+- He taught in Rome
+WHY: From 1574 he copied other painters' works as engravings.
+Q: Whom did Annibale and Agostino travel to study in 1580 to 1581?
+- Raphael
+* Titian
+- Caravaggio
+- Michelangelo
+WHY: Wikipedia says they traveled Italy studying Titian at Ludovico's urging.
+Q: What is Mannerism?
+- A style of dramatic Baroque art
+* A mid 1500s style of elegant, artificial figures that the Carracci opposed
+- A kind of printmaking
+- A school in Rome
+WHY: The Carracci's school opposed Mannerist practices in favor of naturalism.
+HOMEWORK:
+- In your notebook, write a family tree with Ludovico, Agostino and Annibale, their birth and death years, and how they were related.
+- Find a Mannerist painting (for example, by Parmigianino or Bronzino) and a Carracci painting on a museum website. Write four sentences on the differences you can see.
+- Write a paragraph on why a printmaker such as Agostino might have been important for spreading Italian painting.
+SOURCES:
+- Wikipedia, The Carracci | https://en.wikipedia.org/wiki/The_Carracci
+- Wikipedia, Annibale Carracci | https://en.wikipedia.org/wiki/Annibale_Carracci
+- Wikipedia, Ludovico Carracci | https://en.wikipedia.org/wiki/Ludovico_Carracci
+- Wikipedia, Agostino Carracci | https://en.wikipedia.org/wiki/Agostino_Carracci
+- Britannica, Lodovico Carracci | https://www.britannica.com/biography/Lodovico-Carracci
+
+=== LESSON 2 | Foundations | The Butcher's Shop and the early works | 20
+IMAGE: wiki:Butcher's Shop
+TEXT:
+## A big picture of a humble subject
+Annibale's *Butcher's Shop* is one of his earliest known paintings. Wikipedia dates it to about 1583 and gives its size as 185 by 266 centimeters.. It is in oil on canvas and is held by the Christ Church Picture Gallery in Oxford. Wikipedia also notes that there are two paintings with this title, and that the second, smaller one is in the Kimbell Art Museum in Fort Worth, Texas. The Kimbell version measures about 60 by 71 centimeters.
+
+Christ Church describes the Oxford painting as perhaps the most spectacular in its collection and of great historical significance, because it was the first time that an artist treated a modest genre subject on such a scale. That is the point to grasp. In the 1500s a picture this big would normally show a saint, a god or a king. Annibale painted men cutting meat.
+
+> Key idea: Choosing a subject is a statement. By painting butchers at full size, Annibale said that ordinary life deserved the attention usually given to saints and kings.
+
+## Why butchers?
+Google Arts and Culture says that Annibale's uncle and cousins were butchers, so he knew the trade well. Wikipedia says the unusual size led some to suggest the paintings were commissioned by a butcher's guild or used as a shop sign. One art historian, cited on the Artble site, has even claimed that the butchers are portraits of the three Carracci, though this is one scholar's idea and not settled.
+
+Christ Church holds the painting through a bequest from General John Guise, who left his collection to the college. Wikipedia says the painting was in the college kitchen for a long time before it was recognized for what it was in the twentieth century. The college's own page says the General's taste for the somewhat "macabre" explains why he owned it.
+
+## Other early works
+Wikipedia's list of Annibale's early works from Bologna includes:
+- ***The Beaneater*** (1580 to 1590), oil on canvas, in the Galleria Colonna in Rome. It shows a man eating beans at a table. Wikipedia says it may be influenced by Passarotti.
+- **Frescoes of the story of Jason**, Palazzo Fava, Bologna (about 1583 to 1584), signed "Carracci" as a joint work. Wikipedia's article on Ludovico says their individual contributions are unclear. A scholar writing in a German art history journal says that early works by the Carracci, including the Jason frieze, got a mixed reception.
+- ***Baptism of Christ*** (1584 to 1585) in the church of Santi Gregorio e Siro, Bologna.
+- ***Assumption*** (1587) in San Rocco, Reggio Emilia.
+- **Frescoes of the Founding of Rome**, Palazzo Magnani (1589 to 1592).
+
+Ludovico's early work includes a *Lamentation of Christ* of about 1582, in the Metropolitan Museum of Art in New York, and a *Madonna dei Bargellini* of 1588. Agostino's frescoes at the Palazzo Fava date to 1584 and at the Palazzo Magnani to 1590 to 1592, and his *Communion of St. Jerome* (1592 to 1597) is in the Pinacoteca Nazionale in Bologna. Wikipedia calls it his masterwork.
+
+## Working together
+The three worked on the same palaces. At the Palazzo Fava and the Palazzo Magnani each cousin painted parts of a cycle, and scholars still debate who painted which section. This is normal in workshop art, where a signature may stand for a team. In a team, the quality of the result matters more than who held the brush.
+
+## How to look at a genre painting
+- **Scale:** How big are the figures compared with you?
+- **Pose:** Are they posed for a portrait, or caught in an action?
+- **Texture:** How does the painter show meat, cloth and metal?
+- **Setting:** What does the room tell you about the people who work there?
+
+[image: wiki:Butcher's Shop | Butcher's Shop]
+QUIZ:
+Q: Where is the large Butcher's Shop painting?
+- The Louvre
+* Christ Church Picture Gallery, Oxford
+- The Galleria Colonna
+- The National Gallery
+WHY: The large version is at Christ Church in Oxford.
+Q: What made the Butcher's Shop unusual?
+- It was painted in oil
+- It was a portrait of a pope
+* It treated a modest everyday subject at a very large size
+- It was painted on a wall
+WHY: Christ Church says it was the first time an artist treated a modest genre subject on such a scale.
+Q: Where is the other, smaller Butcher's Shop?
+- Rome
+- Paris
+* The Kimbell Art Museum in Fort Worth, Texas
+- Bologna
+WHY: Wikipedia says the second painting is in the Kimbell.
+Q: Where does The Beaneater hang?
+- Christ Church
+* The Galleria Colonna in Rome
+- The Metropolitan Museum
+- The Prado
+WHY: Wikipedia lists the Galleria Colonna, Rome.
+Q: Why is it hard to say who painted each part of the Palazzo Fava frescoes?
+- The frescoes are lost
+* The Carracci worked on them together and signed them jointly
+- They were painted in the 1700s
+- They are unfinished
+WHY: They are signed "Carracci" as a joint work, and individual contributions are unclear.
+HOMEWORK:
+- Draw your own genre scene at a large scale in your notebook: someone at work in a kitchen, shop or workshop. Use pencil and take 20 minutes. Write one sentence on what you chose to include.
+- Find The Beaneater and The Butcher's Shop on a museum site and write a paragraph comparing how each painter handles light on faces and hands.
+- Write a paragraph on why a painter might choose an ordinary subject over a saint.
+SOURCES:
+- Christ Church Picture Gallery, Paintings | https://www.chch.ox.ac.uk/picture-gallery/paintings
+- Wikipedia, Butcher's Shop | https://en.wikipedia.org/wiki/Butcher%27s_Shop
+- Artble, The Butcher's Shop | https://www.artble.com/artists/annibale_carracci/paintings/the_butcher's_shop
+- Feigenbaum, Vulgarity and the Masterly Manner | https://journals.ub.uni-heidelberg.de/index.php/mkhi/article/view/112407/108077
+- Google Arts and Culture, The Butcher's Shop | https://artsandculture.google.com/asset/fwE_t62Eg-rHIQ
+- Wikipedia, Annibale Carracci | https://en.wikipedia.org/wiki/Annibale_Carracci
+- Wikipedia, Ludovico Carracci | https://en.wikipedia.org/wiki/Ludovico_Carracci
+- Wikipedia, Agostino Carracci | https://en.wikipedia.org/wiki/Agostino_Carracci
+
+=== LESSON 3 | Foundations | The academy and drawing from life | 20
+IMAGE: wiki:Drawing
+TEXT:
+## What the academy was
+Wikipedia says the Carracci opened a studio in 1582 that was first called the Academy of the Desiderosi ("the desirous," or those eager to learn) and later the Incamminati ("those making progress" or "the journeying"). The name changed about 1590, according to one source. The article on the academy calls it "the first major art school based on life drawing." The National Gallery of Art in Washington describes the Carracci academy as perhaps the first academy of drawing and certainly the prototype for others that would appear across Europe.
+
+## What was taught
+- Britannica's children's entry says the teaching techniques were based on frequent observation of nature, the study and revision of poses from life, and boldness of scale in drawing figures in chalk.
+- A scholar writing in a German art history journal says a systematic approach to drawing the body was used in both the Carracci academy and Federico Zuccari's academy in Rome. Young pupils learned the "alphabet" of drawing different parts of the body before attempting more ambitious drawings. She writes that life drawing was at the very heart of the Carracci's teaching, though evidence for the exact curriculum is elusive.
+- The WebMuseum says the Carracci laid special emphasis on drawing from life, and that clear draftsmanship became a quality associated with the Bolognese School, whose later members included Domenichino and Guido Reni.
+
+> Key idea: Learning to draw meant learning in stages: first the parts of the body, then whole figures from life, then compositions. This is a method you can practice at home.
+
+## Where sources disagree
+The dates for the academy are a good example of disagreement:
+- **1582:** Wikipedia's pages on Annibale and on the academy give this date.
+- **About 1585:** Britannica says Ludovico and his cousins founded it about then. Wikipedia's page on Ludovico also gives about 1585, citing the eighteenth-century writer Lanzi.
+- **About 1590:** the point at which one source says the name changed to Incamminati.
+- **Not a formal school at all:** Wikipedia's page on Ludovico adds that recent scholarship suggests there was no formal academy with a set curriculum, but that Ludovico tutored many students in his studio.
+
+You do not have to settle this. A careful writer says that the academy began in the early to mid 1580s, probably as an informal gathering in a studio, and notes that its dates and structure are debated.
+
+## Drawings you can see
+The Royal Collection in Britain owns two drawings that show the method:
+- **Ludovico Carracci, A seated male nude (about 1590).** Its catalog says that the three cousins established an academy that insisted on drawing from life as the foundation of artistic practice.
+- **Annibale Carracci, A reclining nude (about 1600).** It is drawn in black and white chalks on blue paper and measures 36.8 by 49.9 centimeters. The front shows a recumbent male nude, head to the right, resting on his left hand. The back shows another reclining figure drawn over an unfinished outline of a seated one.
+
+Blue paper gives a middle tone. The artist uses dark chalk for shadows and white chalk for highlights, so the paper itself stands for the half-light between them. This lets a drawing look solid with only two colors of chalk.
+
+## Annibale's drawings across his career
+The National Gallery of Art says Annibale's figure drawings run from early red chalk works of the mid 1580s to black and white chalk on blue paper in the late works. The Royal Collection also holds his *Reclining Venus in a landscape* and a study from the nude for a reclining Venus, showing how he worked from a model toward a mythological figure.
+
+## How to read a figure drawing
+1. **Medium:** What chalk, ink or wash is used?
+2. **Light:** Where is the light, and how does the artist show it?
+3. **Contour:** Which lines are firm, and which are lost in shadow?
+4. **Pose:** What weight rests on which limb? Where is the balance?
+
+[image: wiki:Red chalk | Red chalk drawing]
+QUIZ:
+Q: What was the first name of the Carracci academy, according to Wikipedia?
+- Accademia di San Luca
+* Accademia dei Desiderosi
+- Accademia del Nudo
+- Accademia Farnese
+WHY: It was first called the Academy of the Desiderosi and later the Incamminati.
+Q: What was at the heart of the Carracci's teaching?
+- Copying old masters only
+- Painting landscapes
+* Drawing from life
+- Memorizing prints
+WHY: The scholar says life drawing was at the very heart of their teaching.
+Q: What was the "alphabet" of drawing?
+- A set of letters on the studio wall
+* Learning to draw individual parts of the body before more ambitious drawings
+- A book of prints
+- A set of paint colors
+WHY: Pupils learned parts of the body first, then more ambitious subjects.
+Q: Why does the lesson say the founding date is disputed?
+- The academy never existed
+* Sources give 1582, about 1585 and about 1590, and some scholars doubt a formal academy
+- Nobody wrote about it
+- The records were found in the 1900s
+WHY: The sources disagree on both dates and on how formal the school was.
+Q: What does blue paper do in a chalk drawing?
+- It makes the drawing glow
+* It acts as a middle tone between dark and white chalk
+- It hides mistakes
+- It is cheaper
+WHY: The paper stands for the half-light between shadows and highlights.
+HOMEWORK:
+- Take a sheet of colored or gray paper. Use a dark pencil for shadows and a white pencil or chalk for highlights to draw a reclining figure, a pillow or a draped cloth. Take 25 minutes.
+- Do an "alphabet" exercise: draw one hand in five different positions on one page, then one foot in three positions. Write which one was hardest.
+- Look up the Royal Collection drawings named in this lesson. Write a paragraph on what you notice in the light and the shading.
+SOURCES:
+- Wikipedia, Accademia degli Incamminati | https://en.wikipedia.org/wiki/Accademia_degli_Incamminati
+- Wikipedia, The Carracci | https://en.wikipedia.org/wiki/The_Carracci
+- Britannica Kids, Lodovico Carracci | https://kids.britannica.com/students/article/Lodovico-Carracci/318848
+- Robertson, Federico Zuccari's Accademia del Disegno and the Carracci Accademia degli Incamminati | https://journals.ub.uni-heidelberg.de/index.php/rjbh/article/view/83771/78064
+- Royal Collection Trust, A reclining nude | https://www.rct.uk/collection/902371/a-reclining-nude
+- Royal Collection Trust, A seated male nude | https://col.rct.uk/collection/902082/a-seated-male-nude
+- National Gallery of Art, The Drawings of Annibale Carracci | https://www.nga.gov/content/dam/ngaweb/research/publications/pdfs/drawings-of-annibale-carracci.pdf
+- WebMuseum, Carracci | https://ibiblio.org/wm/paint/auth/carracci/
+
+=== LESSON 4 | Going deeper | Rome: the Farnese Gallery and after | 20
+IMAGE: wiki:Farnese Gallery
+TEXT:
+## The call to Rome
+Wikipedia says Ranuccio I Farnese, Duke of Parma, recommended Annibale to Cardinal Odoardo Farnese in Rome. Annibale's page says that he and Agostino went to Rome in November and December of 1595. Agostino's own page gives 1598 as the year he joined Annibale for the Farnese Gallery, and the page on the gallery says that Agostino worked on the project from 1597 to 1600. These dates do not agree, so treat 1595 to 1598 as the range in which the brothers came to Rome and began.
+
+## The Farnese Gallery
+The Farnese Gallery is a long, barrel-vaulted room on the main floor of the Palazzo Farnese in Rome. The palace is now the French Embassy. According to Wikipedia, the cardinal commissioned the decoration, and work began in 1597 and was not entirely finished until 1608.
+
+**What it shows:** the loves of the gods, drawn mainly from Ovid's *Metamorphoses*, Virgil, Homer and other classical sources. Wikipedia lists thirteen narrative scenes on the vault, including the central *Triumph of Bacchus and Ariadne*, and twelve medallions painted to look like bronze reliefs. The scenes sit in a framework of painted architecture called *quadratura*, with painted figures such as nude youths (*ignudi*), putti, satyrs and standing figures that hold up the frame, as well as virtues and heraldic shields.
+
+**How to read it:** The seventeenth-century writer Bellori read the cycle as "Human Love Governed by Celestial Love." Thomas Hoving argued that the frescoes were playful and also complemented the Farnese collection of antiquities. Both readings are still discussed.
+
+> Key idea: A decorated ceiling can have a plan, like an essay: a frame, a set of scenes and a message that ties them together.
+
+## Many hands
+Agostino painted some scenes, such as the marine scene and *Aurora and Cephalus*. Wikipedia lists other workshop painters, including Giovanni Lanfranco, Francesco Albani, Domenichino and Sisto Badalocchio. The Google Arts and Culture site shows an Annibale drawing of an *ignudo* that is a study for a painted nude youth to the left of the fresco *Venus and Anchises*.
+
+## Payment and later reception
+Wikipedia says Annibale received 500 gold scudi after the frescoes were nearly finished, delivered on a saucer, and calls this an insult. It says the episode reportedly left him depressed until his death. The Farnese ceiling was admired at once and was widely studied as a model. Wikipedia says it influenced Sacchi, Poussin and Pietro da Cortona. Later Neoclassical writers disliked its excesses.
+
+## Other Roman works
+- ***Assumption of the Virgin*** (1600 to 1601), Cerasi Chapel, Santa Maria del Popolo, Rome.
+- ***Domine, quo vadis?*** (1601 to 1602), oil on wood, 77.4 by 56.3 centimeters, National Gallery, London. The Gallery says that it was a private devotional painting, almost certainly commissioned by Cardinal Pietro Aldobrandini, whose name saint was Peter. Peter flees Rome and meets Christ walking toward the city, carrying his cross. Peter asks "Lord, where are you going?" Wikipedia says Christ is shown as a muscular figure carrying the cross easily. Smarthistory says Peter's hands go up protectively as he recoils in astonishment. Annibale's page says that the gesture influenced Poussin.
+- ***Landscape with the Flight into Egypt*** (1603), Galleria Doria Pamphilj, Rome. Wikipedia calls it a landscape where the setting outweighs the figures.
+- ***Pietà*** (1599 to 1600), Capodimonte, Naples.
+- ***Lamentation of Christ*** (1606), National Gallery, London.
+
+## The shift
+Compare the Butcher's Shop of the 1580s with the Roman work. Wikipedia describes the Farnese frescoes as a shift away from Mannerism toward the Baroque and Roman Classicism. The earlier works look at the real world directly. The later ones combine looking with a study of Raphael and Michelangelo and of ancient sculpture.
+
+## What to notice in a ceiling
+Look for the frame, the central scene, the corner figures and the way a viewer moving along the room sees each scene change.
+
+[image: wiki:Domine, quo vadis? | Domine, quo vadis?]
+QUIZ:
+Q: Who commissioned the Farnese Gallery decoration?
+- Pope Gregory XV
+* Cardinal Odoardo Farnese
+- Cardinal Serra
+- Guido Reni
+WHY: Wikipedia says Cardinal Odoardo Farnese commissioned it.
+Q: What is the Farnese Gallery's main subject?
+- Saints and martyrs
+* The loves of the gods, mainly from Ovid
+- Battles
+- Bologna's history
+WHY: The cycle shows the loves of the gods from classical sources.
+Q: What is quadratura?
+- A kind of chalk
+* Painted architecture that frames a scene
+- A square canvas
+- A printing method
+WHY: Wikipedia says the scenes sit in an illusionistic architectural framework called quadratura.
+Q: How much was Annibale paid after the frescoes were nearly finished, according to Wikipedia?
+- 5 scudi
+* 500 gold scudi
+- 5,000 scudi
+- Nothing
+WHY: Wikipedia says he received 500 scudi d'oro and calls it an insult.
+Q: Why does the lesson say Carracci's arrival date in Rome is uncertain?
+- No one knows he went to Rome
+* Different pages give 1595, 1597 and 1598
+- He never lived there
+- All pages agree
+WHY: The sources disagree, so the lesson gives a range.
+HOMEWORK:
+- Find a picture of the Farnese ceiling online. Draw a plan of it in your notebook: the long central scene, the corner scenes and the frame. Label three scenes.
+- Look at Domine, quo vadis? on the National Gallery site. Write five sentences on what the gestures tell you without any words.
+- Write a short note on why Annibale's frescoes might have been described as a model for other painters.
+SOURCES:
+- Wikipedia, Farnese Gallery | https://en.wikipedia.org/wiki/Farnese_Gallery
+- Wikipedia, Annibale Carracci | https://en.wikipedia.org/wiki/Annibale_Carracci
+- Wikipedia, Agostino Carracci | https://en.wikipedia.org/wiki/Agostino_Carracci
+- National Gallery, Christ appearing to Saint Peter on the Appian Way | https://www.nationalgallery.org.uk/paintings/annibale-carracci-christ-appearing-to-saint-peter-on-the-appian-way
+- Smarthistory, Christ Appearing to Saint Peter on the Appian Way | https://smarthistory.org/annibale-carracci-christ-appearing-to-saint-peter-on-the-appian-way
+- Google Arts and Culture, Study for an ignudo | https://artsandculture.google.com/asset/study-for-an-ignudo-annibale-carracci/pwHK8GoG7DRdQA
+
+=== LESSON 5 | Looking back | The last years, the pupils and the legacy | 20
+IMAGE: wiki:Pantheon, Rome
+TEXT:
+## Agostino's last years
+Wikipedia says Agostino's masterwork, the *Communion of St. Jerome* (1592 to 1597), is in the Pinacoteca Nazionale in Bologna. In 1620 the painter Lanfranco accused Domenichino of plagiarizing it. In 1600 Duke Ranuccio I Farnese summoned Agostino to Parma to begin decorating the Palazzo del Giardino, and he died there in 1602 before it was finished. The page gives his death as March 22 or 23, 1602, and is inconsistent about which. Wikipedia also says Agostino was overshadowed by Annibale's fame, and that Bellori, writing in 1672, largely presented him as supporting Annibale.
+
+## Annibale's last years
+Wikipedia says that in April 1606 a letter from Cardinal Farnese mentions a "heavy melancholic humor" that kept Annibale from painting. In 1607 he could not finish a Nativity for the Duke of Modena, and in 1608 he agreed to spend at least two hours a day in his studio with a pupil. The page says little documents why his output slowed. He was born on November 3, 1560, and died in Rome on July 15, 1609, aged 48. At his wish he was buried near Raphael in the Pantheon in Rome.
+
+## Ludovico's last years
+Britannica says that after Annibale's death in 1609, Ludovico remained active in Bologna. He died there on November 13 or 14, 1619, according to Britannica, and Wikipedia gives November 13. Wikipedia credits him with revitalizing Italian art, especially fresco, and says his studio helped launch many artists from Emilia.
+
+## The pupils
+Wikipedia's page on Annibale lists as his pupils and followers Domenichino (his favorite), Francesco Albani, Giovanni Lanfranco, Domenico Viola, Guido Reni and Sisto Badalocchio. The page on Ludovico links his studio to the Bolognese School, including Albani, Guercino, Sacchi, Reni, Lanfranco and Domenichino. A few of these names overlap, which shows how the pupils moved between studios and how loosely the word "pupil" is used. Guercino, who admired Ludovico, has a course of his own.
+
+## Legacy
+- Wikipedia says that Bernini, Poussin and Rubens praised Annibale.
+- Bellori, in his book *Idea*, praised him as central to the revival of the Raphael and Michelangelo tradition.
+- Wikipedia says the Farnese ceiling was considered the peak of fresco painting in the seventeenth and eighteenth centuries and was widely studied as a model.
+- Wikipedia adds that the later critics Winckelmann and Ruskin criticized Baroque art, though Annibale was partly spared because he was seen as a follower of Raphael.
+
+> Key idea: Reputations rise and fall with taste. The Carracci were praised as models for two centuries and then criticized by later writers who disliked Baroque excess.
+
+## On caricature
+Wikipedia says Annibale made caricature portraits (*ritrattini caricati*), and that early modern writers credited him with inventing caricature. The article notes that this credit was mistaken, because artists had exaggerated features before him. It is a good example of a claim that was repeated for centuries and then corrected.
+
+## What you now know
+You can explain who the three Carracci were, why the Butcher's Shop was unusual, how the academy taught drawing from life and why the dates are debated, how the Farnese Gallery is built, and where the pupils went. You can read a figure drawing in chalk and a ceiling with a plan.
+
+## A final exercise
+Choose one Carracci work from this course. Look at it for ten minutes. Write what you see. Then use one source to check a fact from your notes and note where your source and Wikipedia agree or disagree.
+
+[image: wiki:Pantheon, Rome | The Pantheon, Rome]
+QUIZ:
+Q: Where was Annibale buried, at his wish?
+- Bologna Cathedral
+* Near Raphael in the Pantheon, Rome
+- In Parma
+- At the Palazzo Farnese
+WHY: Wikipedia says he was buried near Raphael in the Pantheon.
+Q: What is Agostino's masterwork, according to Wikipedia?
+- Domine, quo vadis?
+- The Beaneater
+* Communion of St. Jerome
+- Butcher's Shop
+WHY: The Communion of St. Jerome (1592 to 1597) is in Bologna's Pinacoteca Nazionale.
+Q: Who was Annibale's favorite pupil, according to Wikipedia?
+- Guido Reni
+* Domenichino
+- Guercino
+- Sisto Badalocchio
+WHY: Wikipedia calls Domenichino his favorite.
+Q: In which year did Annibale die?
+- 1595
+- 1602
+* 1609
+- 1619
+WHY: He died in Rome on July 15, 1609.
+Q: What correction does the lesson note about caricature?
+- Annibale never drew faces
+* Early writers credited him with inventing caricature, but artists exaggerated features before him
+- Caricature was invented in Bologna in 1582
+- Caricature was illegal
+WHY: Wikipedia says the credit was mistaken.
+HOMEWORK:
+- Write a one-page summary for a friend: who the Carracci were and why they mattered. Use at least five facts from this course.
+- Complete the final exercise and write one page of notes from your own looking before you check anything.
+- Redo the reclining figure or hand drawing from Lesson 3 and compare it with your first attempt in one paragraph.
+SOURCES:
+- Wikipedia, Annibale Carracci | https://en.wikipedia.org/wiki/Annibale_Carracci
+- Wikipedia, Agostino Carracci | https://en.wikipedia.org/wiki/Agostino_Carracci
+- Wikipedia, Ludovico Carracci | https://en.wikipedia.org/wiki/Ludovico_Carracci
+- Britannica, Lodovico Carracci | https://www.britannica.com/biography/Lodovico-Carracci

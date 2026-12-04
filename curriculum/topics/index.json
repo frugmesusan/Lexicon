@@ -33,5 +33,10 @@
   "id": "guercino",
   "file": "guercino.txt",
   "rev": 1
+ },
+ {
+  "id": "carracci-bologna-academy",
+  "file": "carracci-bologna-academy.txt",
+  "rev": 1
  }
 ]

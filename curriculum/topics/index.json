@@ -21,8 +21,7 @@
   },
   {
     "id": "baroque-rococo-nordic-art",
-    "file": "baroque-rococo-nordic-art.txt",
-    "rev": 1
+    "retired": true
   },
   {
     "id": "gilded-age-progressive-laws",
@@ -56,22 +55,27 @@
   },
   {
     "id": "jean-etienne-liotard",
-    "file": "jean-etienne-liotard",
+    "file": "jean-etienne-liotard.txt",
     "rev": 1
   },
   {
     "id": "p-s-kroyer",
-    "file": "p-s-kroyer",
+    "file": "p-s-kroyer.txt",
     "rev": 1
   },
   {
     "id": "christian-krohg",
-    "file": "christian-krohg",
+    "file": "christian-krohg.txt",
     "rev": 1
   },
   {
     "id": "akseli-gallen-kallela",
-    "file": "akseli-gallen-kallela",
+    "file": "akseli-gallen-kallela.txt",
+    "rev": 1
+  },
+  {
+    "id": "figure-drawing-studies",
+    "file": "figure-drawing-studies.txt",
     "rev": 1
   }
 ]

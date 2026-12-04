@@ -1,0 +1,482 @@
+TOPIC: Figure Drawing Studies
+ID: figure-drawing-studies
+REV: 1
+IMAGE: wiki:Vitruvian Man
+ABOUT: A hands-on course in drawing the human figure, taught through the methods artists have used since the academies of the 1500s. Each lesson teaches one skill with verified history and facts, then sends you to your notebook with illustrated drawing homework: gesture, proportion, tone on toned paper, the academy figure and a final full study. Models can be a mirror, a friend in clothes, a mannequin or a photograph.
+OUTLINE:
+1 | Overview | What figure drawing is and why artists did it
+2 | Foundations | Gesture: drawing movement in seconds
+3 | Foundations | Proportion: heads, arm spans and measuring
+4 | Going deeper | Chalk, toned paper and the three-color method
+5 | Going deeper | The academy: Carracci, the académie and who was allowed in
+6 | Looking back | Putting it together: a full figure study
+
+=== LESSON 1 | Overview | What figure drawing is and why artists did it | 20
+IMAGE: wiki:Life drawing
+TEXT:
+## A note about models
+In this course, the figure you draw can be a person in ordinary clothes, a friend or family member sitting for a few minutes, your own reflection in a mirror, a wooden artist's mannequin, a photograph or a figure in a museum picture. The skills carry over to any of them. The historical drawings that you will look at include nudes, because that is how academies taught, and the lessons describe them plainly as art history.
+
+## What it is
+Wikipedia defines a **figure drawing** as a drawing of the human form in any posture and in any drawing medium, with anything from detailed anatomical accuracy to loose sketching. A **life drawing** is traditionally a nude figure drawn from a live model. The page also covers figure studies that artists made for finished works such as paintings.
+
+## A short history
+- Wikipedia says figure drawing dates to prehistoric times, and that medieval workshops used nude models. Villard de Honnecourt's manuscript shows sketching from life in the 13th century.
+- The Carracci's academy in Bologna in the 1580s made life drawing central to art training. Students copied engravings, then drew plaster casts, then drew live models.
+- In the late 18th century, Wikipedia says, Jacques-Louis David's studio required about six hours of drawing daily, with models holding a pose for a week.
+- The Metropolitan Museum says that from the Renaissance onward mastery of the human figure was a central aim of artistic instruction in academies, and that studies of the nude body, almost invariably male, are known as **académies**.
+
+> Key idea: For about four hundred years, learning to draw the figure was the center of art training. Painters drew the body first and painted it afterward.
+
+## Why artists did it
+The Met says that the académie, drawing from a live model, served as the foundation of artistic instruction in private studios and at the École des Beaux-Arts. Another Met entry says that studies after posed male nudes, called académies, were considered an essential exercise for aspiring history painters. **History painting** meant big pictures of stories from history, the Bible or myth, which needed convincing bodies.
+
+## What you will practice
+1. **Gesture:** capturing movement in seconds.
+2. **Proportion:** the sizes of parts relative to each other.
+3. **Tone:** showing form with light and shade.
+4. **Construction:** building the figure from simple shapes.
+5. **A full study:** putting all four together.
+
+## Your materials
+- A notebook or sheets of paper, ideally in a tone such as beige or gray
+- A pencil or two (soft, such as 4B, and a harder one)
+- A stick of charcoal or soft black pencil, a white pencil or chalk if you have one
+- Any eraser, though in gesture drawing you will not use it
+
+Wikipedia says graphite pencils range from 9B (very soft) to 9H (very hard). A soft pencil makes dark, loose marks, and a hard one makes light, precise ones.
+
+[image: wiki:Life drawing | A life drawing session]
+QUIZ:
+Q: What is a life drawing, traditionally?
+- A drawing of a landscape
+* A nude figure drawn from a live model
+- A drawing from memory only
+- A photograph
+WHY: Wikipedia says a life drawing is traditionally a nude figure drawn from a live model.
+Q: What are académies?
+- Schools
+* Studies of the nude body made in training
+- Wigs
+- Paint brushes
+WHY: The Met says studies of the nude are known as académies.
+Q: In the Carracci's academy, what did students draw first?
+- Live models
+- Plaster casts
+* Copies of engravings
+- Landscapes
+WHY: Wikipedia says students copied engravings, then casts, then live models.
+Q: About how many hours daily did David's studio require drawing?
+- About one
+* About six
+- About twenty
+- None
+WHY: Wikipedia says about six hours daily.
+Q: What is history painting?
+- Painting only old walls
+* Large pictures of stories from history, the Bible or myth
+- Painting with old paint
+- Portraits of neighbors
+WHY: This is the lesson's definition.
+HOMEWORK:
+- Draw your own hand five times on one page, in five poses, taking about two minutes each. Do not erase. Write one sentence under each on what was hardest.
+- Draw a quick sketch of a person in a chair (in clothes), a mannequin or yourself in a mirror. Use one continuous line if you can. Write down what part you drew first.
+- Write a paragraph on why you think artists spent so many years drawing the figure before painting it.
+SOURCES:
+- Wikipedia, Figure drawing | https://en.wikipedia.org/wiki/Figure_drawing
+- Metropolitan Museum of Art, Academic Male Nude with Staff | https://www.metmuseum.org/art/collection/search/747479
+- Metropolitan Museum of Art, Seated Male Nude in Three-Quarter View | https://www.metmuseum.org/art/collection/search/785807?pkgids=747
+- Metropolitan Museum of Art, an académie attributed to the Ingres circle | https://82nd-and-fifth.metmuseum.org/art/collection/search/438652
+
+=== LESSON 2 | Foundations | Gesture: drawing movement in seconds | 20
+IMAGE: wiki:Gesture drawing
+TEXT:
+## What gesture drawing is
+Wikipedia says a **gesture drawing** captures the action, form and pose of a model. Artists usually draw a series of poses quickly, and it is often used as a warm-up for life drawing.
+
+## How long is a gesture?
+Sources disagree.
+- The Wikipedia article on gesture drawing first says a gesture drawing may take as little as 10 seconds or as long as 5 minutes.
+- A later passage in the same article says they may take as long as two minutes or as little as five seconds, and that drawings longer than two minutes are usually not considered gestures.
+- The Wikipedia article on figure drawing says models hold brief poses early in a session, usually one to three minutes each.
+
+So the range is five seconds to five minutes in the sources, and one to three minutes is the usual session length for a pose. A reasonable practice is to start with 30 seconds to two minutes.
+
+> Key idea: The point is speed. If you have time to measure, erase or refine, you are no longer drawing a gesture. You are rendering.
+
+## The method
+Wikipedia says to work quickly and focus on the basic rhythm lines of the figure, rather than detailed modeling of light and form. Avoid measuring, erasing or refining. Drawing from a live model or from people and animals in ordinary activity is preferred over photographs because it shows several angles without lens distortion or lighting effects. The figure drawing article says artists use whole-arm strokes to capture movement, which also keeps them looking at the model rather than the paper.
+
+## What it trains
+Wikipedia says gesture drawing helps artists study the figure in motion, including muscle exertion, the effects of twisting on the body and the natural range of motion of the joints. It trains the hand to sketch what the eye has seen, emphasizes movement and direction and builds an instinctive sense of proportion.
+
+## Source note: who invented it?
+The gesture drawing article does not credit anyone with developing the method. It cites Kimon Nicolaïdes's book *The Natural Way to Draw*, which it dates to 1975, while the figure drawing article dates the book to 1969. A careful writer would check the publication date in a library catalog, and this course does not state one.
+
+## How to do it
+1. **Set a timer** for 30 seconds.
+2. **Find the line of action:** one curve from the head through the spine to the weight-bearing foot.
+3. **Draw the big shapes:** the head, ribcage and pelvis, and the direction of the limbs.
+4. **Do not stop** for details.
+5. **Repeat** at 60 seconds and 2 minutes.
+
+## Where to find models
+- A friend or family member who is willing to sit still for a minute at a time
+- People in a cafe, a train station or a park, drawn from a distance
+- Animals, which the gesture drawing article lists as subjects, such as zoo animals
+- Yourself, in a mirror, changing the pose each time
+- Online photos only when you have nothing else
+
+[image: wiki:Gesture drawing | Gesture drawings]
+QUIZ:
+Q: What does gesture drawing capture?
+- The color of skin
+* The action, form and pose of a model
+- The price of the model
+- The room's wallpaper
+WHY: Wikipedia says it captures the action, form and pose.
+Q: What should you avoid in a gesture drawing?
+- Using a pencil
+* Measuring, erasing or refining
+- Looking at the model
+- Drawing the head
+WHY: Wikipedia says once an artist does those, the work is rendering.
+Q: How long does the figure drawing article say early poses usually last in a session?
+- A week
+* About one to three minutes each
+- Two hours
+- Ten years
+WHY: The figure drawing article says briefly, usually one to three minutes.
+Q: What is a line of action?
+- The border of the paper
+* One curve through the figure showing the direction of movement
+- A piece of rope
+- A drawn frame
+WHY: This is the lesson's term for the main curve.
+Q: What do the two Wikipedia articles disagree about?
+- The date of the Carracci academy
+* The publication year of Nicolaïdes's The Natural Way to Draw (1975 or 1969)
+- The color of charcoal
+- The size of a pencil
+WHY: One article says 1975 and the other 1969.
+HOMEWORK:
+- Make ten gesture drawings of a person (yourself in a mirror is fine), each 30 seconds. Use a soft pencil. Do not lift your eyes from the model for more than a second at a time.
+- Make five 2-minute drawings of the same model in five new poses. Compare them with the 30-second ones. Write one sentence on what the extra time bought.
+- Draw an animal or a person in a cafe for 1 minute. Write down what you left out on purpose.
+SOURCES:
+- Wikipedia, Gesture drawing | https://en.wikipedia.org/wiki/Gesture_drawing
+- Wikipedia, Figure drawing | https://en.wikipedia.org/wiki/Figure_drawing
+
+=== LESSON 3 | Foundations | Proportion: heads, arm spans and measuring | 20
+IMAGE: wiki:Vitruvian Man
+TEXT:
+## Head units
+Wikipedia says that an average person is about 7.5 heads tall, including the head, and that an ideal figure is drawn at 8 heads. A heroic figure, used for gods and superheroes, is 8.5 heads tall, mostly from a larger chest and longer legs. These measures work best for standing models, and foreshortening changes them.
+
+**Foreshortening** means the apparent shortening of something that points toward you.
+
+> Key idea: Proportion is a convention as well as a fact. Artists have chosen different head counts to make figures look ordinary, ideal or heroic.
+
+## The Vitruvian Man
+Leonardo da Vinci's *Vitruvian Man* is dated about 1490. Wikipedia says it is in pen, brown ink and watercolor over metalpoint on paper and is held by the Gallerie dell'Accademia in Venice, where it has been since 1822. The drawing shows a nude man in two overlapping poses, inscribed in a circle and a square. It draws on the Roman writer Vitruvius's ideas about ideal body proportion, refined by Leonardo's own observations. Wikipedia says that a man lying with arms and legs extended fits a circle centered on the navel, and that the arm span equals the height, which fits a square.
+
+Source note: the same Wikipedia page gives the size as 34.4 by 24.5 centimeters in its infobox and 34.4 by 25.5 in the main text. When a source disagrees with itself, a careful writer says "about 34 by 25 centimeters."
+
+## Measuring in practice
+Wikipedia says that artists without a reference may use anatomical construction, building up the skeleton, then muscles, then skin, or may build the form from geometric shapes, such as a sphere for the cranium and a cylinder for the torso.
+
+A common studio technique is to hold up a pencil at arm's length and compare lengths. This course teaches it as practice rather than as history, and the sources above do not describe it.
+
+## Five checks that you can do
+1. **Head count:** How many heads tall is your model? Mark the head size on the page and step it down.
+2. **Midpoint:** Where does the body divide in half? Measure your model and note the spot.
+3. **Arm span:** Is it close to the height?
+4. **Joints:** Which joints line up across the body (shoulders, hips, knees)?
+5. **Angles:** Draw the angle of the shoulder line against the hip line.
+
+## Foreshortening
+When a limb points at you, the length you see is small and the width looks large. Draw what you see, not what you know.
+
+[image: wiki:Vitruvian Man | Vitruvian Man]
+QUIZ:
+Q: How many heads tall is an average person, according to Wikipedia?
+- 5.5
+* About 7.5
+- 12
+- 20
+WHY: Wikipedia says about 7.5, including the head.
+Q: How tall is a heroic figure in head units?
+- 6.5
+- 7.5
+* 8.5
+- 9.5
+WHY: Wikipedia says 8.5.
+Q: Where is the Vitruvian Man held?
+- The Louvre
+* The Gallerie dell'Accademia in Venice
+- The Met
+- The Uffizi
+WHY: Wikipedia says it has been in the Accademia in Venice since 1822.
+Q: What does Wikipedia say fits a square in the drawing?
+- The navel
+* The arm span equals the height
+- The foot size
+- The nose
+WHY: The page says arm span equals height.
+Q: What does foreshortening mean?
+- A short lesson
+* The apparent shortening of something that points toward you
+- A very small pencil
+- A kind of paper
+WHY: This is the lesson's definition.
+HOMEWORK:
+- Draw a standing figure (a person, a mannequin or a photo) using eight heads. First mark the head, then step down eight times on the page. Write what felt wrong or right about the proportions.
+- Draw the same figure again at 7.5 heads. Compare the two in one sentence.
+- Draw your own arm or leg pointing toward you, in a mirror or a photo. Draw only what you see. Write one sentence on how the lengths look different from what you know.
+SOURCES:
+- Wikipedia, Figure drawing | https://en.wikipedia.org/wiki/Figure_drawing
+- Wikipedia, Vitruvian Man | https://en.wikipedia.org/wiki/Vitruvian_Man
+
+=== LESSON 4 | Going deeper | Chalk, toned paper and the three-color method | 20
+IMAGE: wiki:Red chalk
+TEXT:
+## What chalk is
+The Metropolitan Museum's guide to drawing materials says red, black and white chalk are naturally occurring minerals mined from the earth, and that they are easy to use and require no special preparation or complicated tools. Black chalk is made from shale or schist, which are minerals that contain carbon. Red chalk was highly regarded from the 15th through the 18th centuries for the quality of its color and its broad range of effects, and different trace elements in the mineral account for colors from crimson to orangey red. White chalk is made of the mineral calcite, a type of limestone formed from shells beneath the seabed.
+
+The Met says that the chalk can make fine lines when it is dense and hard, and can be used for simple parallel and crossed hatches or for broad, overlapping marks. Mined supplies grew scarce, and manufactured sticks replaced the pure raw forms because they gave consistent color and texture.
+
+## Heightening and stumping
+- **Heightening** is adding touches of white chalk to bring out the lightest places. The Met says artists have done this since antiquity.
+- **Stumping** is spreading chalk with coils of paper (stumps), pieces of leather or a finger, to make diffuse, light areas.
+- The Met says chalk is especially effective on toned or colored paper.
+
+> Key idea: On a mid-tone paper, the paper itself is the middle value. You only need to add the darks and the lights.
+
+## Two or three colors
+The Met says combining two or three colors of chalk, known by the French terms *deux* or *trois crayons*, was especially popular in the 18th century. Wikipedia says that Watteau and other 17th and 18th century artists often worked on a mid-tone ground, adding black shadows and white highlights.
+
+## Examples of figure drawings in chalk
+- ***Study of a Seated Woman Seen from Behind (Marie-Gabrielle Capet)*** (1789) by Adélaïde Labille-Guiard: red, black and white chalk on toned laid paper, Met.
+- ***Academic Male Nude with Staff*** (1816 to 1820) by Eugène Delacroix: charcoal heightened with white chalk, 61.2 by 45.5 centimeters, Met.
+- ***A reclining nude*** (about 1600) by Annibale Carracci: black and white chalks on blue paper, 36.8 by 49.9 centimeters, Royal Collection.
+- ***Seated Youth Facing Right, Seen from the Back*** by Annibale Carracci: red chalk with some white chalk highlights, Met.
+- ***Studies of a Boy and a Girl*** (traditionally ascribed to Annibale Carracci): red chalk highlighted with white chalk on beige paper, Met.
+
+## A change over time
+The National Gallery of Art's catalog says Annibale Carracci's figure drawings run from the early Bolognese works in red chalk in the mid-1580s to those in black and white chalk on blue paper in the late period.
+
+## Substitute materials
+You do not need real chalk. Use:
+- A red or brown pencil in place of red chalk
+- A charcoal pencil or soft black pencil in place of black chalk
+- A white pencil, white gel pen or white pastel pencil in place of white chalk
+- Gray, tan or blue-gray paper in place of toned paper
+
+[image: wiki:Red chalk | Red chalk drawing]
+QUIZ:
+Q: What is heightening?
+- Making the paper taller
+* Adding touches of white chalk to bring out the lightest places
+- Drawing a taller figure
+- Drawing from a ladder
+WHY: The Met describes heightening as touches of white chalk.
+Q: What is stumping?
+- Cutting a tree
+* Spreading chalk with a stump, leather or finger
+- Fixing the drawing
+- Writing a title
+WHY: The Met describes stumping as spreading chalk to make diffuse areas.
+Q: What are deux and trois crayons?
+- Brands of pencils
+* Two or three colors of chalk used together
+- French cities
+- Paper sizes
+WHY: The Met says combining two or three colors of chalk was especially popular in the 18th century.
+Q: Which paper is chalk especially effective on, according to the Met?
+- Newspaper
+* Toned or colored paper
+- Glass
+- Wood
+WHY: The Met says chalk is especially effective on toned or colored sheets.
+Q: What color paper did Annibale Carracci use for the Royal Collection's reclining nude?
+- White
+* Blue
+- Red
+- Black
+WHY: The Royal Collection says black and white chalks on blue paper.
+HOMEWORK:
+- On tan, gray or blue-gray paper, draw a hand or a seated figure with a dark pencil only (no white). Then add white highlights with a white pencil or pen only to the lightest places. Write one sentence on how the paper tone helped.
+- Draw the same pose in red or brown pencil alone, then add one dark accent. Compare it with the first. Which looks warmer?
+- Look at Labille-Guiard's Study of a Seated Woman (1789) on the Met website. Draw a copy of the pose in your notebook in the same colors, with any substitutes you like. Write what you noticed about her handling of the back.
+SOURCES:
+- Metropolitan Museum of Art, Chalk (Materials and Techniques) | https://www.metmuseum.org/en/perspectives/materials-and-techniques-drawing-chalk
+- Metropolitan Museum of Art, Chalk, drawings and prints | https://www.metmuseum.org/about-the-met/collection-areas/drawings-and-prints/materials-and-techniques/drawing/chalk
+- Metropolitan Museum of Art, Academic Male Nude with Staff | https://www.metmuseum.org/art/collection/search/747479
+- Metropolitan Museum of Art, Seated Youth Facing Right | https://metmuseum.org/art/collection/search/338406
+- Metropolitan Museum of Art, Studies of a Boy and a Girl | https://www.metmuseum.org/art/collection/search/338416
+- Royal Collection Trust, A reclining nude | https://www.rct.uk/collection/902371/a-reclining-nude
+- National Gallery of Art, The Drawings of Annibale Carracci | https://www.nga.gov/content/dam/ngaweb/research/publications/pdfs/drawings-of-annibale-carracci.pdf
+- Wikipedia, Figure drawing | https://en.wikipedia.org/wiki/Figure_drawing
+
+=== LESSON 5 | Going deeper | The academy: Carracci, the académie and who was allowed in | 20
+IMAGE: wiki:Accademia degli Incamminati
+TEXT:
+## The Carracci academy
+The Metropolitan Museum says the Accademia degli Incamminati ("those who are making progress"), as the Carracci Academy came to be known, championed the study of nature and the primacy of drawing from life as central tenets of a new artistic idiom. The Met says Agostino Carracci was a founder of the academy in Bologna in 1582, and another Met entry says Agostino, with his brother Annibale and their cousin Lodovico, founded an academy that emphasized the study of nature.
+
+The Royal Collection says that in the 1580s Ludovico Carracci and his cousins Agostino and Annibale established an academy in Bologna that insisted on drawing from the life as the foundation of artistic practice. The National Gallery of Art's catalog says the Carracci founded an academy of drawing, perhaps the first and certainly the prototype for others that would appear throughout Europe. You will find more detail in the Carracci course.
+
+**Disagreement:** The Met says 1582, while the Royal Collection and Wikipedia say only "the 1580s." The founding date is uncertain. Do not treat any single year as fixed.
+
+## An example: Ludovico's seated male nude
+The Royal Collection has *A seated male nude* by Lodovico Carracci, about 1590 (RCIN 902082). It is a study for a fresco in the Sala d'Eneide of the Palazzo Fava in Bologna, painted jointly by the Carracci, and shows a companion of Aeneas crushing a harpy. This is how a life drawing worked in practice: a model posed as a figure from a story.
+
+> Key idea: The academy figure was not only an exercise. It was the first step in a painting. The model in the studio became a hero in the fresco.
+
+## What came later
+- The Met says Louis Lagrenée's *Seated Male Nude* is an academy, "a carefully executed drawing of a nude in a studio pose," and that as typical, the model assumes a posture inspired by other works of art. Lagrenée's red chalk drawing measures 39.7 by 50.6 centimeters. The Met adds that academies were standard exercises for young artists, but also produced by established draftsmen like Lagrenée, who was a professor at the Académie Royale when he made it.
+- The Met says that Delacroix's *Academic Male Nude with Staff* (1816 to 1820) shows the young artist absorbing the dominant manner of rendering the body taught at the time, with careful, subtle modeling, and that he soon abandoned the neoclassical emphasis on ideal beauty and contour for a more expressive, individual approach.
+- The Met says Ingres attracted many promising young artists to his atelier after he opened it as a "drawing school" in 1825.
+
+## An academy figure
+Wikipedia says academy figures are carefully finished nude drawings or paintings, typically at half life size, made as school exercises.
+
+## Who was allowed in
+Wikipedia says that women were generally barred from figure classes until the late 19th century, and that the Royal Academy in London admitted female students in 1893, but the models had to be partly draped. The Labille-Guiard drawing of 1789 in lesson 4 is a figure study by a woman artist.
+
+## Method from the academy
+1. Copy a good drawing or print first.
+2. Draw from a cast or a sculpture.
+3. Draw from the live model.
+
+This is the order Wikipedia gives for the Carracci academy. You can follow it using museum pictures, a plaster or resin figure and then a person.
+
+[image: wiki:Accademia degli Incamminati | A Carracci drawing]
+QUIZ:
+Q: What does Accademia degli Incamminati mean, according to the Met?
+- The Royal Academy
+* Those who are making progress
+- The school of Bologna
+- The sculptors' guild
+WHY: The Met gives that translation.
+Q: What does the Royal Collection say the Carracci insisted on?
+- Drawing from memory
+* Drawing from the life as the foundation of artistic practice
+- Using only blue paper
+- Painting without drawing
+WHY: The Royal Collection says drawing from the life was the foundation.
+Q: What is an academy figure, according to Wikipedia?
+- A figure in a museum
+* A carefully finished nude drawing or painting, typically half life size, made as a school exercise
+- A kind of statue
+- A coin
+WHY: Wikipedia gives this definition.
+Q: When did the Royal Academy in London admit female students, with draped models?
+- 1593
+* 1893
+- 1493
+- 1993
+WHY: Wikipedia says 1893.
+Q: What is the lesson's disagreement about the Carracci academy?
+- Its color
+* Whether the date is 1582 or just the 1580s
+- Its location in Paris
+- Its closing date
+WHY: The Met says 1582 and other sources say the 1580s.
+HOMEWORK:
+- Copy a figure from a museum drawing (the Carracci or Labille-Guiard drawings listed in this course) in pencil. Take 30 minutes. Write what you learned that you could not have learned by looking alone.
+- Draw a sculpture, a figurine or a mannequin from one angle for 20 minutes, with light and shade. Write one sentence on how it was different from a live model.
+- Draw a clothed person from life for 20 minutes. Use the half life size rule of thumb: make the figure about half the real size on the page. Write down what changed in your drawing between the first five minutes and the last five.
+SOURCES:
+- Metropolitan Museum of Art, Bust-Length Portrait of a Woman (Agostino Carracci) | https://www.metmuseum.org/toah/works-of-art/1994.143
+- Metropolitan Museum of Art, Agostino Carracci | https://www.metmuseum.org/art/collection/search/338405
+- Metropolitan Museum of Art, Figure Studies (Agostino Carracci) | https://www.metmuseum.org/art/collection/search/338404
+- Royal Collection Trust, A seated male nude | https://www.rct.uk/collection/exhibitions/the-art-of-italy-in-the-royal-collection/the-queens-gallery-palace-of/a-seated-male-nude
+- National Gallery of Art, The Drawings of Annibale Carracci | https://www.nga.gov/content/dam/ngaweb/research/publications/pdfs/drawings-of-annibale-carracci.pdf
+- Metropolitan Museum of Art, Seated Male Nude (Lagrenée) | https://www.metmuseum.org/toah/works-of-art/1985.112.1
+- Metropolitan Museum of Art, Academic Male Nude with Staff | https://www.metmuseum.org/art/collection/search/747479
+- Metropolitan Museum of Art, an académie attributed to the Ingres circle | https://82nd-and-fifth.metmuseum.org/art/collection/search/438652
+- Wikipedia, Figure drawing | https://en.wikipedia.org/wiki/Figure_drawing
+
+=== LESSON 6 | Looking back | Putting it together: a full figure study | 20
+IMAGE: wiki:Life drawing
+TEXT:
+## The method in one page
+You now have four tools:
+1. **Gesture** to find the movement.
+2. **Proportion** to check the sizes of the parts.
+3. **Construction**, building the figure from simple shapes (Wikipedia's example is a sphere for the cranium and a cylinder for the torso).
+4. **Tone** using a mid-tone paper, darks and lights.
+
+## The order of work
+1. **Two-minute gesture:** a line of action and big shapes.
+2. **Proportion check:** head units and the midpoint.
+3. **Construction:** egg for the head, box or cylinder for the ribcage, a second shape for the pelvis, cylinders for limbs.
+4. **Contour:** the outline, in a harder pencil.
+5. **Tone:** darks first, then lights on toned paper.
+6. **Compare:** put the drawing beside the model and look for the biggest error.
+
+> Key idea: A good figure drawing is built in stages. Each stage fixes a different kind of mistake.
+
+## Look at what you have learned
+- The Carracci made life drawing central to art training.
+- The Met says the académie was the foundation of instruction.
+- Wikipedia gives 7.5, 8 and 8.5 as head counts.
+- The Met describes chalk, heightening, stumping and the two or three color method.
+- Wikipedia says gesture drawing helps build an instinctive sense of proportion and movement.
+
+## Where sources disagreed
+- The length of a gesture: from five seconds to five minutes.
+- The date of Nicolaïdes's book: 1969 or 1975.
+- The size of the Vitruvian Man: 24.5 or 25.5 centimeters wide.
+- The date of the Carracci academy: 1582 or "the 1580s."
+
+## Further reading named in Wikipedia's article
+Wikipedia lists these books: William A. Berry's *Drawing the Human Form*, Kimon Nicolaides's *The Natural Way to Draw*, Ted Seth Jacobs's *Drawing with an Open Mind*, Kenneth Clark's *The Nude* and Peter Steinhart's *The Undressed Art*. This course does not give dates for them.
+
+## How to keep going
+- Make a gesture drawing every day, even if it is only one minute long.
+- Redraw the same pose after a week and compare.
+- Look at one museum drawing each week and describe its marks in your notebook.
+
+[image: wiki:Life drawing | A life drawing session]
+QUIZ:
+Q: What should you do first in a full figure study?
+- Fine details
+* A two-minute gesture with a line of action and big shapes
+- Shading
+- Erasing
+WHY: The gesture finds the movement before anything else.
+Q: What does the lesson say the construction step uses?
+- A camera
+* Simple shapes such as an egg for the head and a cylinder for the torso
+- A photograph only
+- Tracing
+WHY: Wikipedia's example of construction uses a sphere and a cylinder.
+Q: Which comes after contour in the lesson's order?
+- Gesture
+* Tone
+- Proportion check
+- Construction
+WHY: The order is gesture, proportion, construction, contour, tone and compare.
+Q: Which date do the sources disagree about?
+- The date of Leonardo's birth
+* The date of Nicolaïdes's The Natural Way to Draw
+- The date of Delacroix's death
+- The date of the Royal Academy's founding
+WHY: The two Wikipedia pages give 1969 and 1975.
+Q: Why does the lesson suggest redrawing the same pose after a week?
+- To use more paper
+* To compare and see progress
+- To please a teacher
+- To sell it
+WHY: The comparison shows what has changed.
+HOMEWORK:
+- Do the full six-step study of a model (a person in clothes, a mannequin or yourself in a mirror). Take 40 minutes. Keep it on toned paper with dark and white pencils.
+- Place your first drawing from Lesson 1 (the five hands) next to your final study. Write one paragraph on three differences.
+- Choose one museum drawing from this course and write a paragraph describing its marks in as much detail as you can.
+SOURCES:
+- Wikipedia, Figure drawing | https://en.wikipedia.org/wiki/Figure_drawing
+- Wikipedia, Gesture drawing | https://en.wikipedia.org/wiki/Gesture_drawing
+- Metropolitan Museum of Art, Chalk (Materials and Techniques) | https://www.metmuseum.org/en/perspectives/materials-and-techniques-drawing-chalk
+- Royal Collection Trust, A reclining nude | https://www.rct.uk/collection/902371/a-reclining-nude

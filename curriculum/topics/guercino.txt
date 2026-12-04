@@ -1,0 +1,399 @@
+TOPIC: Guercino: The Squinter of Cento
+ID: guercino
+REV: 1
+IMAGE: wiki:The Burial of St. Petronilla
+ABOUT: Guercino (1591 to 1666) was a self-taught painter from the small town of Cento who became one of the great painters and draftsmen of the Italian Baroque. This course follows his life from his first frescoes in Cento, through Rome and the pope's court, to his busy workshop in Bologna, and teaches you how to look closely at paintings and drawings.
+OUTLINE:
+1 | Overview | Who was Guercino, and how he learned
+2 | Foundations | The drawings, the dark early pictures and Cardinal Serra
+3 | Going deeper | Rome: the Aurora, the portrait and the altarpiece
+4 | Putting it to use | Piacenza, the account book and Bologna
+5 | Looking back | A method for looking, and a reputation revived
+
+=== LESSON 1 | Overview | Who was Guercino, and how he learned | 20
+IMAGE: wiki:Cento
+TEXT:
+## A name that means "squinter"
+Giovanni Francesco Barbieri was born in 1591 in Cento, a small town in Emilia, northern Italy, between Bologna and Ferrara. He died in Bologna on December 22, 1666. Almost everyone calls him **Guercino**, a nickname that means "the squinter." Wikipedia reports that the name refers to his cross-eyed vision.
+
+He came from a family of peasant farmers. Wikipedia says he was mainly self-taught, and that at 16 he was apprenticed to Benedetto Gennari, a painter. From these modest beginnings he became a painter whom a pope called to Rome and whom the people of Bologna treated as their leading painter of religious subjects.
+
+## The shape of his career
+Guercino worked in the **Baroque** period, a label art historians use for much of the art of the 1600s. In painting it usually means strong emotion, movement and contrasts of light and dark. The label is a handle for grouping things, not a rule that painters followed, so remember that one word cannot describe everything he made. His life divides into four chapters, and this course follows them in order:
+- **Cento, to 1621:** frescoes in a local house, a school for drawing from live models, and dark, powerful pictures for a cardinal.
+- **Rome, 1621 to 1623:** the years of Pope Gregory XV, with a ceiling fresco, a papal portrait and a huge altarpiece for St Peter's.
+- **Cento and Piacenza, 1623 to 1642:** a cathedral dome, a busy workshop and an account book that survives.
+- **Bologna, 1642 to 1666:** the final decades, when he took over the role of the recently deceased Guido Reni.
+
+> Key idea: Guercino is a good painter to study closely because both his paintings and his drawings survive in large numbers, and his career after 1629 is unusually well documented.
+
+## How many works?
+Wikipedia reports that he made 106 large altarpieces and about 144 other paintings. His drawings are also numerous. In 2019 the Morgan Library and Museum in New York held an exhibition built around its Guercino drawings, and its page for the exhibition says the museum owns more than twenty-five of them.
+
+## Learning from his neighbors
+Wikipedia says Guercino admired a Madonna by Ludovico Carracci in Cento, known as "La Carraccina." Ludovico was one of the three Carracci family painters who ran an influential teaching academy in Bologna, where drawing from life was central. You will meet the Carracci in their own course. For now, notice that a self-taught painter in a small town still had a great teacher within reach: a painting in his own town that he could stand in front of and study.
+
+## The first big commission: Casa Pannini
+Wikipedia dates Guercino's frescoes in the Casa Pannini in Cento to 1615 and 1616, and says he painted them with Lorenzo Gennari. Other sources, such as the Italian art magazine Finestre sull'Arte, give 1615 to 1617. The frescoes show landscapes and scenes of country life, including a grazing white horse known as "La rozza." They were later removed from the walls and are now kept in the Pinacoteca Civica (the city picture gallery) in Cento.
+
+Wikipedia also lists an early landscape on canvas, *Moonlit Landscape*, from about 1616. Before Guercino painted saints and popes, he painted fields, horses and night skies near his home. Wikipedia says this naturalism shows a good deal of independence at a young age.
+
+## A school for drawing
+The Morgan Library says that by 1616 Guercino had established an *Accademia del Nudo* in Cento, where students drew from live models, and that this was inspired by the Carracci academy in Bologna. *Nudo* means "nude," meaning the life model. A teacher in a small town who could draw from life and teach others was valuable to local artists.
+
+## Prints that recorded early work
+Wikipedia reports that between 1618 and 1631 Giovanni Battista Pasqualini made 67 engravings documenting Guercino's early production. An engraving is a record of a painting that may since have been lost, moved or damaged, which is why such prints matter to historians.
+
+## Words to know
+- **Fresco:** painting on wet plaster, so the color becomes part of the wall.
+- **Naturalism:** painting that tries to show what is actually seen.
+- **Pinacoteca:** an Italian word for a picture gallery.
+- **Engraving:** a print made from a design cut into a metal plate.
+
+[image: wiki:Cento | Cento]
+QUIZ:
+Q: Where was Guercino born?
+- Rome
+- Bologna
+* Cento
+- Piacenza
+WHY: He was born in Cento, a small town in Emilia, in 1591.
+Q: What does the nickname "Guercino" mean?
+- The painter of angels
+* The squinter
+- The little master
+- The Bolognese
+WHY: Wikipedia explains the name as referring to his cross-eyed vision.
+Q: Which Carracci painting in Cento did Guercino admire?
+- The Beaneater
+* La Carraccina
+- The Aurora
+- The Farnese ceiling
+WHY: Wikipedia says he admired Ludovico Carracci's Madonna known as "La Carraccina."
+Q: Where are the Casa Pannini frescoes today?
+- In the Vatican
+- In the Casino Ludovisi
+* In the Pinacoteca Civica in Cento
+- In Piacenza Cathedral
+WHY: They were removed from the walls and are in the city gallery in Cento.
+Q: What did the Accademia del Nudo teach?
+- Fresco painting only
+* Drawing from live models
+- Printmaking
+- Music
+WHY: The Morgan says Guercino established it by 1616 for drawing from live models.
+HOMEWORK:
+- In your notebook, write Guercino's full name, his nickname, his birth and death years, and the four places named in this lesson. Under each place, leave space for three facts you will add as you finish the course.
+- Look up the Casa Pannini landscapes in the Pinacoteca Civica. Draw a quick thumbnail of the one you like best, using only simple shapes, and mark where the horizon sits. Write three sentences on what the painter chose to show.
+- Draw a person or a pet from life for ten minutes. Write one sentence on what was hardest to see correctly.
+SOURCES:
+- Wikipedia, Guercino | https://en.wikipedia.org/wiki/Guercino
+- Finestre sull'Arte, Guercino at Casa Pannini | https://www.finestresullarte.info/en/works-and-artists/guercino-at-casa-pannini-rural-views-of-17th-century-emilia
+- Morgan Library and Museum, Guercino drawing manual sheet | https://www.themorgan.org/drawings/item/396236
+- Morgan Library and Museum, Guercino exhibition | https://www.themorgan.org/exhibitions/guercino
+- Emilia-Romagna Tourism, Guercino's artistic legacy | https://emiliaromagnaturismo.it/en/art-culture/epigones-guercino
+
+=== LESSON 2 | Foundations | The drawings, the dark early pictures and Cardinal Serra | 20
+IMAGE: wiki:Samson Captured by the Philistines
+TEXT:
+## Why Guercino's drawings matter
+In the 1600s a painter's drawings were usually private tools, kept in the studio. Guercino's survive in large numbers. Wikipedia describes them as drawn in ink, washed ink or red chalk, and fluent and calligraphic in style. In an interview on the Morgan's website, the museum's curator John Marciari said that with artists such as Michelangelo and Raphael, drawings are often sequential steps toward a specific finished work, and that Guercino's are not like that. His drawings often show him trying out ideas, not marching toward a final answer.
+
+## A manual of ears, noses and mouths
+In 1618 Guercino drew studies of ears, noses and mouths that were turned into a printed drawing manual for students, engraved by Oliviero Gatti. The Morgan owns two sheets related to the manual: *Six Studies of Ears* and *Six Studies of Noses and Mouths*, both dated 1618 and drawn in pen and brown ink. The point of such a sheet was teaching. A student could copy a nose from several angles before attempting a whole face.
+
+> Key idea: Guercino thought of drawing as something that could be taught step by step, beginning with the smallest parts of a face.
+
+## Chalk, ink and wash
+Guercino used several media. Pen and brown ink gives quick, energetic lines. A **wash** is thinned ink brushed on like watercolor, which adds shadow and depth. Red chalk is a soft stone-based crayon that allows gentle modeling. The Morgan lists a red chalk sheet of *Studies of Putti* from 1621, connected with his work in Rome, and a pen-and-wash drawing, *Vision of St. Philip Neri* (1646 to 1647), from his late career in Bologna. *Putti* are the chubby child figures that fly around saints and gods.
+
+## Reading a drawing
+When you look at a Guercino drawing, ask three questions:
+- **What is the medium?** Ink, wash or chalk?
+- **Is it a whole plan or a study of one part,** such as a head or a hand?
+- **Where did he change his mind?** Look for lines that double back or repeat.
+
+## A patron nearby: Cardinal Serra
+Cardinal Jacopo Serra (1570 to 1623) was the papal legate (the pope's governor) of Ferrara from 1615, and Ferrara is not far from Cento. The Metropolitan Museum of Art says Serra was an early patron of Guercino and also collected paintings by Rubens. Wikipedia lists two big canvases Guercino made for him: *Samson Seized by the Philistines* (1619) and *Elijah Fed by Ravens* (1620).
+
+The Met's painting shows a story from the Book of Judges. Samson's strength came from his uncut hair. After Delilah has it cut, the Philistines seize him. Guercino chose the most dramatic instant, which is a favorite device of Baroque painters. The National Gallery in London owns *Elijah Fed by Ravens*, dated 1620. In the Old Testament, the prophet Elijah hides by a stream during a drought, and ravens bring him bread and meat.
+
+## Dark light, and a puzzle
+Pictures like these are sometimes called **Caravaggesque**, meaning they resemble the dark, realistic style of the Roman painter Caravaggio. Wikipedia points out a puzzle: Guercino's early Caravaggesque style appeared before he could have seen Caravaggio's work in Rome. So the resemblance cannot be explained simply as copying. Painters in northern Italy, including the Carracci, were already exploring strong light and shadow.
+
+## Other early works
+- ***The Flaying of Marsyas*** (1617 to 1618), made for Cosimo II de' Medici.
+- ***Susanna and the Elders*** (1617), made for Cardinal Alessandro Ludovisi, the future Pope Gregory XV.
+- ***Et in Arcadia ego*** (about 1618 to 1622), which Wikipedia says contains the first known use of that Latin motto, often read as a reminder that death is present even in a pleasant place.
+- ***St William Receiving the Monastic Habit*** (1620), described by Wikipedia as a high point of his early career.
+
+## What to notice in a dark picture
+Find the strongest light. Then find the darkest area. Ask what the painter put in each and why.
+
+[image: wiki:Et in Arcadia ego | Et in Arcadia ego]
+QUIZ:
+Q: What did the 1618 sheets in the Morgan study?
+- Armor and swords
+* Ears, noses and mouths
+- Horses and dogs
+- Ships and harbors
+WHY: The Morgan owns *Six Studies of Ears* and *Six Studies of Noses and Mouths*, both dated 1618.
+Q: What is a wash in drawing?
+- A hard pencil
+* Thinned ink or paint brushed on like watercolor
+- A kind of frame
+- A paper made of cloth
+WHY: Wash adds shadows and depth to an ink drawing.
+Q: What did Marciari say about Guercino's drawings compared with Michelangelo's?
+- Guercino did not draw
+- They were identical
+* Guercino's drawings are not simply sequential steps toward a finished work
+- Guercino drew only copies
+WHY: Marciari said that with Michelangelo and Raphael drawings are often sequential, and not so with Guercino.
+Q: Who was Guercino's patron, the papal legate of Ferrara?
+- Pope Gregory XV
+* Cardinal Jacopo Serra
+- Guido Reni
+- Cosimo II
+WHY: Cardinal Serra commissioned *Samson* and *Elijah*.
+Q: What puzzle does Wikipedia note about Guercino's Caravaggesque pictures?
+- They are unsigned
+* He probably could not have seen Caravaggio's work in Rome yet
+- They are fakes
+- They are drawings
+WHY: Wikipedia says the style appeared before Guercino could have seen Caravaggio's work in Rome.
+HOMEWORK:
+- Draw six ears, six noses and six mouths on one page from a mirror or family members. Use a pen or a dark pencil. Label the page with the date.
+- Set a pear or an egg on a table, light it from one side with a lamp in a dark room, and draw it. Write one sentence on what the dark background did to the object.
+- Look up *Samson Captured by the Philistines* on the Met website. Write five sentences about the body positions of the figures.
+SOURCES:
+- Morgan Library and Museum, Guercino, Six Studies of Ears | https://www.themorgan.org/drawings/item/396239
+- Morgan Library and Museum, Guercino, Six Studies of Noses and Mouths | https://www.themorgan.org/drawings/item/396236
+- Morgan Library and Museum, interview with John Marciari | https://www.themorgan.org/blog/drawing-process-process-art
+- Morgan Library and Museum, Guercino, Studies of Putti | https://www.themorgan.org/drawings/item/140901
+- Metropolitan Museum of Art, Samson Captured by the Philistines | https://www.metmuseum.org/art/collection/search/436603
+- National Gallery, Elijah fed by Ravens | https://nationalgallery.org.uk/paintings/NG6612
+- Wikipedia, Guercino | https://en.wikipedia.org/wiki/Guercino
+
+=== LESSON 3 | Going deeper | Rome: the Aurora, the portrait and the altarpiece | 20
+IMAGE: wiki:The Burial of St. Petronilla
+TEXT:
+## The call to Rome
+In 1621 Alessandro Ludovisi, the Bolognese cardinal who had bought Guercino's *Susanna and the Elders* a few years earlier, was elected pope as **Gregory XV**. Wikipedia says Marchese Enzo Bentivoglio recommended Guercino to the pope. Guercino was in Rome from 1621 to 1623, and he painted three major works there.
+
+## The Aurora
+Work on the *Aurora*, a ceiling fresco, began in the summer of 1621 at the Casino of the pope's nephew, Cardinal Ludovico Ludovisi, a garden house now known as the Casino Boncompagni Ludovisi. **Aurora** is the Roman goddess of dawn. In Guercino's picture she rides across the sky. The painted architecture around the opening, which fools the eye by seeming to continue the real walls, was done by Agostino Tassi, a specialist in this illusionistic architecture (*quadratura*). One source says Tassi's painted frame is "broken" in places to make the illusion more dramatic.
+
+Seven years earlier, in 1614, Guido Reni had painted his own *Aurora* for Cardinal Scipione Borghese in a different garden house in Rome. Compare the two. Reni's is calm and orderly in a tidy frame. Guercino's has more movement and a more dramatic illusion.
+
+> Key idea: To understand one picture, look at another picture of the same subject. Comparing two Auroras shows what each painter chose to emphasize.
+
+On the first floor of the same building Guercino painted a ceiling called *Fama* (Fame) in 1622, celebrating the papacy of Gregory XV.
+
+## The portrait
+The Getty Museum owns Guercino's portrait of *Pope Gregory XV*, painted about 1622 to 1623 in oil on canvas and measuring about 134 by 98 centimeters. The Getty says the sitter has a weary stare and a sickly pallor, a pope near the end of his life. Gregory died in 1623.
+
+## The altarpiece for St Peter's
+The Royal Collection says Guercino received the commission for an altarpiece for St Peter's Basilica in December 1621 and delivered it in May 1623, shortly before the pope's death. It says this was the only altarpiece for St Peter's commissioned by Gregory XV.
+
+*The Burial of St. Petronilla*, also called *The Burial and Reception into Heaven of St Petronilla*, is oil on canvas and measures 720 by 423 centimeters, more than seven meters tall. It shows two events at once. Below, the saint's body is lowered into a grave. Above, she is received into heaven. A tall picture like this often has two layers, an earthly scene below and a heavenly one above. Reading from bottom to top, you move from loss to hope.
+
+## The journey of the painting
+- It hung in St Peter's until 1730, when it was replaced by a mosaic copy by Pietro Paolo Cristofari (Royal Collection).
+- Napoleon's troops took it to Paris (Capitoline Museums).
+- Antonio Canova brought it back, and it entered the Capitoline Museums in Rome in 1818, where it hangs today.
+
+## What happened after
+When Gregory XV died in 1623, Guercino returned to Cento, according to Wikipedia. He had spent only two years in Rome, but they produced a ceiling, a portrait and one of the great altarpieces of its time.
+
+## What to notice
+Compare three pictures from these years: an ancient goddess in the sky, a pope in a chair and a saint at a grave. Each uses a different kind of light and a different relationship with the viewer.
+
+[image: wiki:Aurora (Reni) | Reni's Aurora of 1614, for comparison]
+QUIZ:
+Q: Who was Pope Gregory XV before he was elected pope in 1621?
+- Cardinal Serra
+* Alessandro Ludovisi
+- Enzo Bentivoglio
+- Guido Reni
+WHY: Cardinal Alessandro Ludovisi was elected Pope Gregory XV in 1621.
+Q: Who painted the illusionistic architecture around Guercino's Aurora?
+- Guido Reni
+* Agostino Tassi
+- Lorenzo Gennari
+- Giovanni Battista Pasqualini
+WHY: Tassi was a specialist in painted illusionistic architecture (quadratura).
+Q: Who painted the earlier Aurora of 1614?
+- Annibale Carracci
+- Caravaggio
+* Guido Reni
+- Elisabetta Sirani
+WHY: Reni painted his Aurora in 1614 for Cardinal Scipione Borghese.
+Q: What does the Getty say its portrait of Gregory XV shows?
+- A young, smiling pope
+* A weary pope with a sickly pallor, near the end of his life
+- A pope in battle
+- A pope as a child
+WHY: The Getty describes a weary stare and a sickly pallor.
+Q: Where does The Burial of St. Petronilla hang today?
+- St Peter's Basilica
+- The Louvre
+* The Capitoline Museums, Rome
+- The Getty
+WHY: It entered the Capitoline Museums in 1818 and is still there.
+HOMEWORK:
+- Find Reni's Aurora and Guercino's Aurora on museum or encyclopedia websites. Draw a small thumbnail of each, mark where the main figure sits, and write three differences.
+- Look at the Petronilla altarpiece and draw a diagram that splits it into an upper and a lower zone. Write what happens in each.
+- Make a timeline of the Petronilla painting: 1621, 1623, 1730, 1818. Write one sentence for each date.
+SOURCES:
+- Wikipedia, Guercino | https://en.wikipedia.org/wiki/Guercino
+- Wikipedia, Aurora (Reni) | https://en.wikipedia.org/wiki/Aurora_(Reni)
+- Royal Collection Trust, composition study for St Petronilla | https://rct.uk/collection/902756/a-composition-study-for-the-burial-and-reception-into-heaven-of-st-petronilla
+- Capitoline Museums, Burial of Saint Petronilla | https://www.museicapitolini.org/en/node/87988
+- Wikipedia, The Burial of St. Petronilla | https://en.wikipedia.org/wiki/The_Burial_of_St._Petronilla
+- Smartify, Pope Gregory XV by Guercino (Getty) | https://smartify.org/artworks/guercino-giovanni-francesco-barbieri-pope-gregory-xv
+- National Gallery, Guercino | https://nationalgallery.org.uk/artists/guercino
+
+=== LESSON 4 | Putting it to use | Piacenza, the account book and Bologna | 20
+IMAGE: wiki:Piacenza Cathedral
+TEXT:
+## Back to Cento
+After the pope died in 1623, Guercino went home to Cento. He did not need Rome to stay busy. Patrons across northern Italy sought him out, and the Ludovisi family kept ordering. The National Gallery in London owns *Saint Gregory the Great with Jesuit Saints* (about 1625 to 1626), which it says was probably commissioned by the Ludovisi after Gregory XV's death.
+
+## The dome at Piacenza
+The Piacenza tourist office explains that the artist Morazzone began painting prophets in the dome of Piacenza Cathedral in 1625 but died after completing only two segments. Guercino took over in 1626. Wikipedia and the tourist page both place his frescoes in 1626 to 1627. The dome shows prophets and sibyls, pagan prophetesses, who foretold the future in the biblical and pagan worlds. A new lighting system and an elevated walkway were installed for 2017, so that visitors can see the frescoes close up.
+
+A dome fresco is seen from far below, so figures must read from a distance, with strong shapes, bold drapery and clear gestures.
+
+## The account book
+Wikipedia says the details of Guercino's career after 1629 are well documented in the *Libro dei Conti*, an account book kept with his brother Paolo Antonio Barbieri, who was a notable painter of still lifes. Historians use it to learn who ordered what, and what it cost. Two prices listed by Wikipedia: *Saint Luke Displaying a Painting of the Madonna and Child* (1655) and *Flagellation of Christ* (1657) were each 300 ducats.
+
+> Key idea: Guercino ran a business. An account book shows that a Baroque painter was also a manager of commissions, assistants and payments.
+
+## Bologna after Reni
+Guido Reni died in 1642. Wikipedia says Guercino moved his workshop to Bologna and became the city's leading painter of sacred subjects. Late works listed by Wikipedia include *Atlas Holding Up the Celestial Globe* (1646), *Joseph and Potiphar's Wife* (1649), *Susanna and the Elders* (1650), *The Martyrdom of Saint Catherine* (1653) and *Samson and Delilah* (1654).
+
+The Morgan notes two paintings of Angelica and Medoro, lovers from Ariosto's poem *Orlando Furioso*, from 1642 and 1647. Guercino returned to some subjects across his life, such as Susanna and Samson, so you can compare an early and a late version. Doing so shows how his choices changed with the years.
+
+## Death
+He died in Bologna on December 22, 1666. Wikipedia says he never married, and that his estate passed to his nephews and pupils Benedetto Gennari II and Cesare Gennari.
+
+## Putting it to use: compare an early and a late version
+Choose Susanna or Samson. Find the early painting (1617 for Susanna, 1619 for Samson) and the later one (1650 for Susanna, 1654 for Samson) on a museum or encyclopedia website. Use the questions in the next lesson to compare them: moment, light, body language and mood.
+
+[image: wiki:Piacenza Cathedral | Piacenza Cathedral]
+QUIZ:
+Q: Who began the Prophets in the Piacenza dome before Guercino?
+- Reni
+* Morazzone
+- Tassi
+- Canova
+WHY: Morazzone began the Prophets in 1625 and died after completing only two segments.
+Q: When did Guercino paint the Piacenza dome frescoes?
+- 1591 to 1600
+- 1650 to 1660
+* 1626 to 1627
+- 1600 to 1610
+WHY: Wikipedia and a Piacenza tourist page both place them in 1626 to 1627.
+Q: What is the Libro dei Conti?
+- A drawing manual
+* An account book kept with his brother Paolo Antonio
+- A Bible
+- A book of poems
+WHY: Wikipedia says it documents his career after 1629.
+Q: What happened in 1642 that changed Guercino's life?
+- He was knighted
+* Guido Reni died and Guercino moved his workshop to Bologna
+- He left Italy
+- He stopped painting
+WHY: Wikipedia says he moved to Bologna after his rival Reni died.
+Q: Whom did Guercino's estate pass to?
+- His wife
+- The pope
+* His nephews and pupils Benedetto and Cesare Gennari
+- The city of Cento
+WHY: He never married, so the estate passed to his nephews.
+HOMEWORK:
+- Look at the Piacenza dome on a tourism or museum website. Draw a circle with the figures placed around it as you see them. Write what the figures are doing.
+- Write a mini account book page for an imagined painter: three commissions, a price and a date for each. Use the 300 ducat prices only as a model for the form.
+- Complete the early and late comparison described above in a two-column table.
+SOURCES:
+- Wikipedia, Guercino | https://en.wikipedia.org/wiki/Guercino
+- Piacenza Tourism, Guercino's Dome | https://visitpiacenza.it/en/art-and-culture/la-cupola-del-guercino-2/
+- National Gallery, Saint Gregory the Great with Jesuit Saints | https://nationalgallery.org.uk/paintings/NG6622
+- Morgan Library and Museum, Guercino exhibition | https://www.themorgan.org/exhibitions/guercino
+
+=== LESSON 5 | Looking back | A method for looking, and a reputation revived | 20
+IMAGE: wiki:Guercino
+TEXT:
+## A method for looking
+Use this method on any painting. Write one sentence for each step.
+1. **Subject:** What is the story or scene?
+2. **Moment:** Which instant has the painter chosen: before, during or after the action?
+3. **Light:** Where does it come from, and what does it leave in shadow?
+4. **Composition:** Where are the main shapes, and where does your eye go first?
+5. **Body language:** What do hands, faces and posture say?
+6. **Medium and scale:** Is it oil, fresco or chalk? How big is it?
+7. **Date, place and patron:** Where was it made, and for whom?
+
+A worked example is *Samson Captured by the Philistines*. The subject is Samson betrayed by Delilah. The moment is after the hair is cut, as the Philistines seize him. The medium is oil on canvas, from 1619, and the patron is Cardinal Serra. It is now in the Metropolitan Museum of Art.
+
+> Key idea: Looking is a skill. A method does not replace seeing, but it keeps you from stopping at the first glance.
+
+## Where the sources disagree
+A good researcher notices disagreement. Three cases from this course:
+- **Casa Pannini frescoes:** Wikipedia gives 1615 to 1616, and Finestre sull'Arte and other sources give 1615 to 1617.
+- **Et in Arcadia ego:** Wikipedia dates it about 1618 to 1622, a range, because the date is not certain.
+- **A typo:** Wikipedia gives the Morgan exhibition's dates as "2019 to 2010," which cannot be right. The Morgan's own exhibition page is the better source.
+
+When two sources disagree, prefer the museum or archive that owns the object, say so in your notes and write "about" or "c." (circa) for uncertain dates.
+
+## The revival
+Wikipedia says that the scholar and collector Denis Mahon was Guercino's biggest modern champion. He was behind a major exhibition in Bologna in 1968 and another for the fourth centenary of Guercino's birth in 1991. Later large exhibitions took place in Rome (2011 to 2012), Warsaw (2013 to 2014) and New York at the Morgan (2019). A painter's reputation is made by museums, scholars and collectors as well as by the work itself.
+
+## What you now know
+You can describe Guercino's training in Cento, his school for drawing, his drawing manual, his dark early pictures for Cardinal Serra, his work for the pope in Rome (the *Aurora*, the portrait, the Petronilla altarpiece), the Piacenza dome, his account book and his late career in Bologna. You also have a method for looking at any painting and a habit of noticing where sources disagree.
+
+## A final look
+Choose the Guercino painting or drawing that most surprised you. Look at it for ten uninterrupted minutes. Write what you see before you look anything up.
+
+[image: wiki:Guercino | Guercino]
+QUIZ:
+Q: Which step of the method asks where the main shapes are?
+- Subject
+- Moment
+* Composition
+- Medium
+WHY: Composition is about shapes and where the eye goes.
+Q: What does "c." or "circa" mean in a date?
+- Certain
+* About
+- Last
+- Century
+WHY: It signals that the date is approximate.
+Q: What is the likely typo noted in this lesson?
+- The 1591 birth year
+* "2019 to 2010" for the Morgan exhibition
+- The year 1666
+- The Piacenza dates
+WHY: Wikipedia gives an impossible range for the Morgan exhibition.
+Q: Who was Guercino's biggest modern champion, according to Wikipedia?
+- John Marciari
+* Denis Mahon
+- Antonio Canova
+- Benedetto Gennari
+WHY: Wikipedia names Mahon, who was behind the 1968 and 1991 exhibitions.
+Q: When sources disagree, what does the lesson recommend?
+- Pick the highest number
+* Prefer the museum or archive that owns the object and note the disagreement
+- Ignore the date
+- Ask a friend
+WHY: Owners of the object usually have the best records.
+HOMEWORK:
+- Pick one painting from this course and write out all seven steps of the method in your notebook, with a sentence for each.
+- Complete the final looking exercise and write one page of notes from your own observation before looking anything up.
+- Redo the ears, noses and mouths drawing from Lesson 2 and compare it with your first attempt in a short paragraph.
+SOURCES:
+- Wikipedia, Guercino | https://en.wikipedia.org/wiki/Guercino
+- Morgan Library and Museum, Guercino exhibition | https://www.themorgan.org/exhibitions/guercino
+- Metropolitan Museum of Art, Samson Captured by the Philistines | https://www.metmuseum.org/toah/works-of-art/1984.459.2

@@ -1,0 +1,871 @@
+TOPIC: Christina Georgina Rossetti, Victorian Poet
+ID: christina-rossetti
+REV: 1
+IMAGE: wiki:Goblin Market
+ABOUT: A study of the English poet Christina Rossetti (1830 to 1894): her family and the Pre-Raphaelite circle, her faith, her work at a London refuge, and her best-known writing, including Goblin Market, Remember, Sing-Song and In the Bleak Midwinter. The course discusses her poems without reproducing them, so have a printed or library copy beside you.
+OUTLINE:
+1 | Overview | Who was Christina Rossetti
+2 | Overview | The Rossetti household
+3 | Foundations | A young writer
+4 | Foundations | The Pre-Raphaelites and The Germ
+5 | Foundations | Faith at the center
+6 | Foundations | Engagements and choices
+7 | Foundations | The Highgate Penitentiary
+8 | Going deeper | Goblin Market and Other Poems, 1862
+9 | Going deeper | Many ways to read Goblin Market
+10 | Going deeper | Remember: a sonnet about being remembered
+11 | Going deeper | Sing-Song, 1872
+12 | Going deeper | In the Bleak Midwinter
+13 | Putting it to use | When the sources disagree
+14 | Looking back | Illness and death
+15 | Looking back | Reputation and legacy
+
+=== LESSON 1 | Overview | Who was Christina Rossetti | 10
+IMAGE: wiki:Goblin Market
+TEXT:
+## The short version
+Christina Georgina Rossetti was an English poet. She was born in London on December 5, 1830, and died there on December 29, 1894, aged 64. She was the youngest of four children in an Italian family living in London. Her brothers included the painter and poet Dante Gabriel Rossetti and the writer William Michael Rossetti.
+
+## What she is known for
+- *Goblin Market and Other Poems* (1862), her first major collection.
+- *The Prince's Progress and Other Poems* (1866).
+- *Sing-Song: A Nursery Rhyme Book* (1872).
+- Devotional poetry and prose.
+- Poems that became familiar to many readers, including the carol "In the Bleak Midwinter."
+
+## A note about this course
+Rossetti's poems are discussed here, not copied. Her work from the nineteenth century is easy to find in libraries and online, and you will get more from the course if you read each poem as it comes up.
+
+> Key idea: Rossetti wrote about love, loss, faith and the pull of temptation, often in simple language. Her poems look easy and are not.
+
+## The people around her
+She grew up among writers and artists. Her brother Dante Gabriel helped found the Pre-Raphaelite Brotherhood, and her work appeared in a Pre-Raphaelite journal. The next lessons describe that world.
+
+[image: wiki:Pre-Raphaelite Brotherhood | The Pre-Raphaelite Brotherhood]
+QUIZ:
+Q: When was Christina Rossetti born?
+- 1812
+* December 5, 1830
+- 1862
+- 1894
+WHY: She was born December 5, 1830, in London.
+Q: How old was she when she died?
+- 44
+- 54
+* 64
+- 84
+WHY: She died on December 29, 1894, aged 64.
+Q: Which collection appeared in 1862?
+- Sing-Song
+* Goblin Market and Other Poems
+- The Prince's Progress
+- A Pageant
+WHY: Goblin Market and Other Poems was published in 1862.
+Q: Who was her brother the painter?
+- William Michael Rossetti
+* Dante Gabriel Rossetti
+- John Ruskin
+- James Collinson
+WHY: Dante Gabriel was a painter and poet.
+Q: Where was she born?
+- Rome
+* London
+- Florence
+- Paris
+WHY: She was born in London to an Italian father.
+HOMEWORK:
+- Write five questions you hope this course will answer. Revisit them after Lesson 15.
+- Find one Rossetti poem in a library or online and read it. Write two sentences about what it seemed to be about.
+- Write a paragraph on why a poem that looks simple can be hard to explain.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+- Wikipedia: Goblin Market | https://en.wikipedia.org/wiki/Goblin_Market
+
+=== LESSON 2 | Overview | The Rossetti household | 10
+IMAGE: wiki:Fitzrovia
+TEXT:
+## Her parents
+Her father, Gabriele Rossetti, was a poet and a political exile from Vasto, Italy. Her mother, Frances Polidori, was the sister of John William Polidori. The family home in London was open to Italian visitors and had a bohemian atmosphere.
+
+## Her siblings
+- Maria Francesca, born in 1827
+- Dante Gabriel, born in 1828
+- William Michael, born in 1829
+- Christina, born in 1830, the youngest
+
+## Education
+Her brothers attended boarding school. Christina and Maria were taught at home by their parents. Christina read religious works, classics and writers such as Keats, Scott, Radcliffe and Lewis.
+
+> Key idea: Christina's education was at home and shaped by books, family conversation and her mother's faith. She was well read without formal schooling.
+
+## Born on Charlotte Street
+She was born at 38 Charlotte Street, London. The district is in central London, in the area known as Fitzrovia.
+
+[image: wiki:Fitzrovia | Fitzrovia in central London]
+QUIZ:
+Q: What was her father's background?
+- A banker
+* A poet and political exile from Italy
+- A priest
+- A painter
+WHY: Gabriele Rossetti was an exile from Vasto, Italy.
+Q: Where was she in the order of siblings?
+- The oldest
+- The second
+* The youngest
+- An only child
+WHY: She was the youngest of four.
+Q: How were she and Maria educated?
+- At boarding school
+* At home by their parents
+- By tutors in Italy
+- They were not educated
+WHY: The brothers attended boarding school, while the sisters learned at home.
+Q: Which writer was her mother's brother?
+- Keats
+* John William Polidori
+- Walter Scott
+- Matthew Lewis
+WHY: Frances Polidori was his sister.
+Q: What kind of household was it?
+- Strict and silent
+* Bohemian and open to Italian visitors
+- A royal court
+- A school
+WHY: Wikipedia describes the household this way.
+HOMEWORK:
+- Write an essay on how learning at home might shape a writer.
+- Make a family tree for the Rossettis on notebook paper using the names and years in this lesson.
+- Write a paragraph on what it might mean to grow up in a family of exiles.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+
+=== LESSON 3 | Foundations | A young writer | 10
+IMAGE: wiki:Victorian literature
+TEXT:
+## Early writing
+One source says her first poem, written for her mother, was composed when she was about 11, though it was not published for several years. She grew up reading widely and writing for the family.
+
+## A crisis at 14
+At 14 she had a nervous breakdown and left school. According to Wikipedia, depression recurred throughout her life.
+
+## A teenage sonnet
+In 1849, aged 18 or 19, she wrote "Remember," a Petrarchan sonnet. It was not published until 1862. Lesson 10 returns to it.
+
+> Key idea: She wrote steadily and privately for years before her first book. Her first collection came out when she was 31.
+
+## Doing the arithmetic
+Born in December 1830, she turned 31 in December 1861. Her first major collection was published in 1862, when she was 31.
+QUIZ:
+Q: What happened when she was 14?
+- She published a book
+* She had a nervous breakdown and left school
+- She married
+- She moved to Italy
+WHY: Wikipedia reports this.
+Q: What did she write in 1849?
+- Goblin Market
+* The sonnet "Remember"
+- Sing-Song
+- A hymn
+WHY: Remember was written in 1849 and published in 1862.
+Q: How old was she when her first major collection came out?
+- 21
+- 25
+* 31
+- 40
+WHY: She was 31 when the book appeared in 1862.
+Q: What does the lesson say about her depression?
+- It ended at 14
+* It recurred throughout her life, according to Wikipedia
+- It never happened
+- It was caused by poetry
+WHY: Sources report recurrence but not causes.
+Q: What was unusual about her writing process?
+- She published at once
+* She wrote steadily and privately for years before a book
+- She dictated to a clerk
+- She wrote only at night
+WHY: Her first book came after many years of writing.
+HOMEWORK:
+- Write a paragraph on why a writer might keep work unpublished for years.
+- Make a timeline of her life from 1830 to 1862 using dates from the course.
+- Explain why the lesson does not guess at the cause of her breakdown.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+- Interesting Literature: A Summary and Analysis of Remember | https://interestingliterature.com/2016/01/25/a-short-analysis-of-christina-rossettis-remember/
+
+=== LESSON 4 | Foundations | The Pre-Raphaelites and The Germ | 10
+IMAGE: wiki:The Germ (periodical)
+TEXT:
+## The Brotherhood
+The Pre-Raphaelite Brotherhood was founded in 1848 by a group of artists and writers who admired art made before Raphael. Her brothers Dante Gabriel and William Michael were part of the circle, and so was her fiancé James Collinson.
+
+## A model and a poet
+In 1848 she modeled for *The Girlhood of Mary Virgin*, a painting by her brother Dante Gabriel. She also published poems in *The Germ*, a Pre-Raphaelite journal edited by William, from January to April 1850. She used the pseudonym "Ellen Alleyne."
+
+> Key idea: Christina was close to the Pre-Raphaelites but worked on her own terms. She published under a pseudonym and wrote about faith and feeling more than about painting.
+
+## Art and her books
+Dante Gabriel created woodcuts for her book *Goblin Market and Other Poems* (1862) and designed its binding, frontispiece and title page, according to Wikipedia. The two kept up a conversation about art and poetry for years.
+
+## One date to check
+Wikipedia dates another Dante Gabriel painting, *Ecce Ancilla Domini!*, to 1850 in one place and 1849 in another. Lesson 13 discusses how to handle such differences.
+QUIZ:
+Q: When was the Pre-Raphaelite Brotherhood founded?
+- 1830
+* 1848
+- 1862
+- 1872
+WHY: It was founded in 1848.
+Q: What pseudonym did she use in The Germ?
+* Ellen Alleyne
+- Mary Virgin
+- Jane Austen
+- Lucy Boyd
+WHY: She published as Ellen Alleyne.
+Q: Who edited The Germ?
+- Dante Gabriel
+* William Michael
+- Gabriele
+- James Collinson
+WHY: Her brother William edited it.
+Q: What did she model for?
+- Ecce Ancilla Domini!
+* The Girlhood of Mary Virgin
+- A hymn book
+- A portrait of Queen Victoria
+WHY: She modeled for The Girlhood of Mary Virgin in 1848.
+Q: Who designed the binding and title page of Goblin Market and Other Poems?
+- Arthur Hughes
+* Dante Gabriel Rossetti
+- John Ruskin
+- William Morris
+WHY: Wikipedia credits Dante Gabriel with the binding, frontispiece and title page.
+HOMEWORK:
+- Write an essay on why a young woman might publish under a pseudonym in 1850.
+- Look up a Pre-Raphaelite painting and write a paragraph on one detail you notice.
+- Explain how an artist brother and a poet sister might influence each other.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+- Wikipedia: Goblin Market | https://en.wikipedia.org/wiki/Goblin_Market
+
+=== LESSON 5 | Foundations | Faith at the center | 10
+IMAGE: wiki:Oxford Movement
+TEXT:
+## The Anglo-Catholic movement
+The Rossetti family became deeply involved in the Anglo-Catholic movement within the Church of England. This movement emphasized ritual, sacraments and the church's historical roots. For Christina, devotion became central to her life.
+
+## Devotional works
+She wrote poetry and prose for religious readers. Her devotional prose includes *Time Flies: A Reading Diary* (1885) and *The Face of the Deep* (1892), which Wikipedia describes as devotional prose.
+
+> Key idea: Her faith is not a separate part of her work. It shapes her subjects, her images and her choices about marriage and public life.
+
+## Christmas and devotion
+Two of her Christmas carols, "In the Bleak Midwinter" and "Love Came Down at Christmas" (1885), are still sung. Lesson 12 looks at the first.
+
+## What to look for
+When you read Rossetti, notice how often a poem about love or loss turns toward heaven or the afterlife, and whether the turn feels like comfort, restraint or both.
+QUIZ:
+Q: Which movement did her family join?
+- Methodism
+* The Anglo-Catholic movement in the Church of England
+- Quakerism
+- Presbyterianism
+WHY: Wikipedia reports this.
+Q: What was Time Flies?
+- A novel
+* A devotional reading diary
+- A play
+- A newspaper
+WHY: Time Flies: A Reading Diary appeared in 1885.
+Q: Which of these is a Rossetti carol?
+- Silent Night
+* In the Bleak Midwinter
+- Away in a Manger
+- Jingle Bells
+WHY: In the Bleak Midwinter is her poem.
+Q: When was Love Came Down at Christmas written, per Wikipedia?
+- 1830
+- 1862
+* 1885
+- 1894
+WHY: Wikipedia dates it to 1885.
+Q: What does the lesson say about her faith?
+- It was separate from her work
+* It shaped her subjects, images and choices
+- It ended in 1860
+- It was a hobby
+WHY: Devotion was central to her life.
+HOMEWORK:
+- Write an essay on how a person's faith might shape the way they write about love.
+- Find "Love Came Down at Christmas" and write two sentences on its tone.
+- Explain what is meant by "Anglo-Catholic" in your own words.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+
+=== LESSON 6 | Foundations | Engagements and choices | 10
+IMAGE: wiki:Victorian era
+TEXT:
+## James Collinson
+In her late teens Christina became engaged to James Collinson, a painter connected to the Pre-Raphaelite Brotherhood. She ended the engagement in 1850 when he returned to Catholicism. The difference in faith mattered to her.
+
+## Other proposals
+Wikipedia says she refused a proposal from the painter John Brett. Accounts of this episode differ. One source says Brett proposed and was rejected, and that he abandoned a portrait of her in 1858. It is uncertain whether her poem "No, Thank You, John" refers to him.
+
+## Charles Cayley
+From 1864 to 1866 she was involved with Charles Cayley. She could not marry him because he was agnostic. She never married.
+
+> Key idea: Her decisions about marriage were tied to her faith. The sources report these decisions without giving her reasons in her own words.
+
+## Handling uncertainty
+Where sources are uncertain, as with Brett, a careful writer says so. The lesson reports the claim and marks the doubt.
+QUIZ:
+Q: Whom was she engaged to in her late teens?
+- John Brett
+* James Collinson
+- Charles Cayley
+- William Michael
+WHY: She was engaged to Collinson.
+Q: Why did she end the engagement in 1850?
+- He moved abroad
+* He returned to Catholicism
+- He died
+- He was a poet
+WHY: Wikipedia says this.
+Q: Why could she not marry Charles Cayley?
+- He was too young
+* He was agnostic
+- He lived in Italy
+- He was a priest
+WHY: Her faith made this impossible for her.
+Q: How does the lesson treat the Brett story?
+- As proven fact
+* As uncertain, with sources that differ
+- As fiction
+- As a poem
+WHY: Accounts differ.
+Q: Did she ever marry?
+- Yes, in 1850
+- Yes, in 1866
+* No
+- Yes, in 1881
+WHY: She never married.
+HOMEWORK:
+- Write an essay on how religious belief affected women's choices about marriage in the Victorian period.
+- Write a paragraph on how a biographer should handle a story that cannot be confirmed.
+- List what you can say for certain about her engagements and what you cannot.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+
+=== LESSON 7 | Foundations | The Highgate Penitentiary | 10
+IMAGE: wiki:Highgate
+TEXT:
+## Volunteer work
+From 1859 to 1870 Rossetti volunteered at the London Diocesan Penitentiary in Highgate, a refuge for "fallen women." The women there were those Victorian society judged to have lost their reputation, often through sexual relationships outside marriage.
+
+## Why it matters for her poetry
+Some historians suggest that the work inspired *Goblin Market*. Wikipedia's article on the poem notes that she volunteered at the penitentiary soon after writing it. The timing is close, and the order of events is uncertain, so treat this as a possible link and not a settled fact.
+
+> Key idea: She spent years working with women judged harshly by Victorian society. That experience belongs in any reading of her poems about temptation and rescue.
+
+## Reading carefully
+It is easy to say the poem is "about" the penitentiary. The evidence supports a connection to be considered, not a proof.
+QUIZ:
+Q: What years did she volunteer at the penitentiary?
+- 1830 to 1850
+* 1859 to 1870
+- 1872 to 1881
+- 1890 to 1894
+WHY: Wikipedia gives 1859 to 1870.
+Q: Where was the penitentiary?
+- Oxford
+* Highgate, London
+- Florence
+- Brighton
+WHY: It was the London Diocesan Penitentiary in Highgate.
+Q: What does the lesson say about the link to Goblin Market?
+- It is proven
+* It is a possible link, with uncertain order of events
+- It is impossible
+- It was her own claim
+WHY: Sources suggest it but the order is uncertain.
+Q: What was the penitentiary?
+- A school
+* A refuge for women judged to have lost their reputation
+- A hospital for soldiers
+- A theater
+WHY: Wikipedia calls it a refuge for "fallen women."
+Q: What is the best way to describe the link?
+- Certain
+* A connection historians suggest
+- Unrelated
+- A myth
+WHY: Careful wording avoids overclaiming.
+HOMEWORK:
+- Write an essay on why the phrase "fallen women" is a Victorian judgment and not a neutral description.
+- Write a paragraph on how a writer's volunteer work might enter her writing.
+- Explain how you would phrase the link to Goblin Market in one careful sentence.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+- Wikipedia: Goblin Market | https://en.wikipedia.org/wiki/Goblin_Market
+
+=== LESSON 8 | Going deeper | Goblin Market and Other Poems, 1862 | 10
+IMAGE: wiki:Goblin Market
+TEXT:
+## The book
+*Goblin Market and Other Poems* was published by Macmillan in 1862. Dante Gabriel Rossetti designed the binding, frontispiece and title page. It was her first major collection. Reviewers praised it, though sales were disappointing, according to one source.
+
+## The story of the poem
+Two sisters, Laura and Lizzie, hear goblin merchants selling fruit at twilight. Laura buys fruit with a lock of her hair and a tear. She then sickens and wastes away. Lizzie goes to the goblins with a silver penny but refuses to eat. The goblins smear fruit juice on her, and she brings it home. Laura is restored by morning. Both sisters live to warn their own children about the goblins' fruit and to praise the bond between sisters.
+
+## Form
+It is a narrative poem. It has an irregular rhyme scheme of couplets, ABAB patterns and long gaps between rhymes. Its lines usually have three or four stresses.
+
+> Key idea: The plot is simple and the poem is strange. A reader can enjoy it as a fairy tale and also find it unsettling.
+
+## Praise
+Hopkins, Swinburne and Tennyson praised the poem. Ruskin admired its beauty and power but criticized its irregular measure. Dante Gabriel called her the finest woman poet since Elizabeth Barrett Browning.
+QUIZ:
+Q: Who published Goblin Market and Other Poems?
+- Routledge
+* Macmillan
+- Penguin
+- Oxford
+WHY: Macmillan published it in 1862.
+Q: What does Laura trade for fruit?
+- A silver penny
+* A lock of her hair and a tear
+- A ring
+- A letter
+WHY: Lizzie later brings a silver penny.
+Q: What does Lizzie do?
+- Eats the fruit
+* Goes to the goblins, refuses to eat and brings the juice home
+- Marries a goblin
+- Leaves home
+WHY: Her action restores Laura.
+Q: What is the form of the poem?
+- A sonnet
+* A narrative poem with irregular rhyme
+- A hymn
+- A play
+WHY: The rhyme scheme is irregular.
+Q: What did Ruskin criticize?
+- The title
+* The irregular measure
+- The binding
+- The length
+WHY: Wikipedia says he admired its beauty but criticized its irregular measure.
+HOMEWORK:
+- Read the poem and write a one-paragraph summary in your own words.
+- Write a paragraph on why a story can be both a fairy tale and unsettling.
+- List three words that describe the goblins' voices, based on your reading.
+SOURCES:
+- Wikipedia: Goblin Market | https://en.wikipedia.org/wiki/Goblin_Market
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+- Shenandoah Literary: Remember | https://shenandoahliterary.org/blog/2013/11/remember-by-christina-georgina-rossetti/
+
+=== LESSON 9 | Going deeper | Many ways to read Goblin Market | 10
+IMAGE: wiki:Allegory
+TEXT:
+## Many readings
+Critics have read the poem in many ways:
+- **Christian or sacramental:** Lizzie's invitation to eat and drink is read as echoing communion, and her action as Christ-like.
+- **Feminist or about sexuality:** Critics of the late 1970s read feminist politics and feminine sexuality in it.
+- **Economic:** McGann reads it as a critique of marriage markets, Tucker as a critique of advertising, and others as a critique of the capitalist market.
+- **About art:** Gilbert reads the fruit as women's exclusion from art.
+- **About addiction:** Hartman sees parallels with drug addiction.
+- **Fallen woman:** Laura's redemption departs from the typical Victorian fallen-woman story, in which the woman dies.
+
+## A disputed reading
+Cynthia Scheinberg reads the goblins as "Hebraic" and anti-Judaic figures. Wikipedia notes that some feminist readings are said to ignore these elements.
+
+## Was it for children?
+Wikipedia says Rossetti privately wrote that the poem was not for children, though she publicly said it was.
+
+> Key idea: A poem can support several readings. A good reader checks each reading against the text and asks what evidence it needs.
+
+## A skill
+Choose one reading and find three details in the poem that support it. Then look for one detail that complicates it.
+QUIZ:
+Q: Which reading links Lizzie to communion?
+- Economic
+* Christian or sacramental
+- Addiction
+- Art
+WHY: Her invitation to eat and drink is read as echoing communion.
+Q: Who reads the fruit as women's exclusion from art?
+- McGann
+* Gilbert
+- Tucker
+- Hartman
+WHY: Wikipedia credits Gilbert.
+Q: What does Hartman see?
+- Economic critique
+* Parallels with drug addiction
+- A fairy tale only
+- A hymn
+WHY: Wikipedia credits Hartman.
+Q: What does Wikipedia say about whether the poem was for children?
+- It was clearly for children
+* Rossetti privately said no and publicly said yes
+- It was never discussed
+- It was banned
+WHY: Her statements differ.
+Q: What is the skill in this lesson?
+- Choose one reading and test it against details
+* Ignore all readings
+- Memorize critics
+- Skip the poem
+WHY: Check readings against the text.
+HOMEWORK:
+- Choose one reading and write a page supporting it with three details from the poem.
+- Write a paragraph on why a reading that ignores part of the poem may be weaker.
+- Explain how a poem can be both for children and not for children.
+SOURCES:
+- Wikipedia: Goblin Market | https://en.wikipedia.org/wiki/Goblin_Market
+
+=== LESSON 10 | Going deeper | Remember: a sonnet about being remembered | 10
+IMAGE: wiki:Sonnet
+TEXT:
+## Written young, published later
+"Remember" was written in 1849, when Rossetti was about 18 or 19. It was first published in 1862 in *Goblin Market and Other Poems*, in the first, non-devotional half of the volume.
+
+## The form
+It is a Petrarchan sonnet in iambic pentameter. A Petrarchan sonnet has 14 lines in two parts: an octave of eight lines and a sestet of six. The octave rhymes ABBA ABBA. The sestet rhymes in a pattern such as CDE CDE, though sources describe it a little differently.
+
+## What it says
+The speaker asks the person she addresses to remember her after she dies. Then she changes her mind. If remembering would bring sadness, she says it is better that the person forget and smile.
+
+> Key idea: The sonnet is about love and loss, and it also shows the speaker caring more about the other person's peace than about being remembered.
+
+## Reading the form
+The form usually associated with love poetry is used here for a poem about parting. That choice makes the poem feel gentle and sad at once.
+
+## Try it
+Read the poem aloud once. Notice where your voice changes between the first eight lines and the last six.
+QUIZ:
+Q: When was Remember written?
+- 1862
+* 1849
+- 1881
+- 1894
+WHY: It was written in 1849 and published in 1862.
+Q: What form is it?
+- A ballad
+* A Petrarchan sonnet
+- A hymn
+- A nursery rhyme
+WHY: It has an octave and a sestet.
+Q: How many lines does a sonnet have?
+- 8
+- 12
+* 14
+- 20
+WHY: A sonnet has 14 lines.
+Q: What does the speaker ask?
+- To be forgotten at once
+* To be remembered, and then says forgetting is better than sadness
+- To be married
+- To go abroad
+WHY: The poem turns from "remember" to "better forget and smile."
+Q: Where did it first appear?
+- The Germ
+* Goblin Market and Other Poems
+- Sing-Song
+- A newspaper
+WHY: It was in her first major volume in 1862.
+HOMEWORK:
+- Read the poem aloud. Write one sentence on how the first eight lines differ from the last six.
+- Write a paragraph on why the speaker changes her request.
+- Try writing a short poem of your own that asks to be remembered. You do not need to share it.
+SOURCES:
+- Interesting Literature: A Summary and Analysis of Remember | https://interestingliterature.com/2016/01/25/a-short-analysis-of-christina-rossettis-remember/
+- Crossref-it: Remember, synopsis and commentary | https://crossref-it.info/textguide/christina-rossetti-selected-poems/28/1851
+
+=== LESSON 11 | Going deeper | Sing-Song, 1872 | 10
+IMAGE: wiki:Wood engraving
+TEXT:
+## A nursery rhyme book
+*Sing-Song: A Nursery Rhyme Book* was published in 1872 by George Routledge and Sons in London. It has 120 illustrations by Arthur Hughes, engraved by the Dalziel Brothers. The collection includes short verses about childhood activities, flowers, animals and seasons.
+
+## How it was published
+According to Victorian Web, Rossetti first sent the rhymes to the publisher Ellis, but he cooled to the idea after seeing weak illustrations. She then approached Routledge through the Dalziel Brothers, the wood-engraving firm. The path to publication took negotiation and some luck.
+
+## Later editions
+An enlarged edition was published by Macmillan in 1893, again with Hughes's illustrations.
+
+> Key idea: Sing-Song is a collaboration between a poet, an illustrator and an engraver. The pictures are part of the book.
+
+## Simple on purpose
+The verses are short and musical. They are written for children, and they often mention small sorrows and kindness as well as play. Read a few aloud.
+QUIZ:
+Q: When was Sing-Song first published?
+- 1862
+* 1872
+- 1893
+- 1881
+WHY: It was first published in 1872.
+Q: Who illustrated it?
+- Dante Gabriel Rossetti
+* Arthur Hughes
+- John Ruskin
+- James Collinson
+WHY: Hughes made 120 illustrations.
+Q: Who engraved the illustrations?
+- William Morris
+* The Dalziel Brothers
+- Macmillan
+- Routledge
+WHY: The Dalziel Brothers were wood engravers.
+Q: Who published the first edition?
+- Macmillan
+* George Routledge and Sons
+- Penguin
+- Oxford University Press
+WHY: Routledge published it in 1872.
+Q: What happened in 1893?
+- It was banned
+* An enlarged edition was published by Macmillan
+- Rossetti died
+- Hughes retired
+WHY: A new and enlarged edition appeared.
+HOMEWORK:
+- Read three poems from Sing-Song and write one sentence about each.
+- Write a paragraph on how pictures change the way a short poem feels.
+- Explain why a poet might choose to write for children.
+SOURCES:
+- Victorian Web: Arthur Hughes, Sing-Song | https://victorianweb.org/victorian/art/illustration/hughes/sing-song.html
+- Metropolitan Museum of Art: Sing-Song | https://www.metmuseum.org/art/collection/search/359371
+- Project Gutenberg: Sing-song | https://gutenberg.org/ebooks/76703
+
+=== LESSON 12 | Going deeper | In the Bleak Midwinter | 10
+IMAGE: wiki:Christmas carol
+TEXT:
+## The poem
+Rossetti's poem was first published as "A Christmas Carol" in the January 1872 issue of *Scribner's Monthly*. It was first collected in book form in *Goblin Market, The Prince's Progress and Other Poems* (Macmillan, 1875). It has five stanzas.
+
+## Two musical settings
+- **Gustav Holst** composed the tune *Cranham*, published in *The English Hymnal* in 1906 (one citation gives 1916). It is simple enough for congregations and is named after Cranham, Gloucestershire.
+- **Harold Darke** wrote an anthem in 1909 as a student at the Royal College of Music. It is more advanced, with soprano and tenor solos and organ accompaniment, and is favored by cathedral choirs. In a 2008 poll of choirmasters and choral experts, it was named the best Christmas carol.
+
+## Debates
+Some writers note that snow in Palestine is rare. Another argues the wintry setting is a metaphor for a harsh spiritual landscape. One hymnologist questions the theology of some lines, while other writers point to supporting scripture.
+
+> Key idea: A poem can live a second life as music. The words stay the same, and the settings give it new voices.
+
+## Changes
+Darke omitted one stanza and changed one phrase in the text. Later editions reversed that change.
+QUIZ:
+Q: Where was the poem first published?
+- The Germ
+* Scribner's Monthly, January 1872
+- Sing-Song
+- The Times
+WHY: It appeared as "A Christmas Carol."
+Q: How many stanzas does the poem have?
+- Three
+- Four
+* Five
+- Seven
+WHY: Wikipedia says five.
+Q: Who composed the tune Cranham?
+- Harold Darke
+* Gustav Holst
+- Arthur Hughes
+- Ralph Vaughan Williams
+WHY: Holst's tune was published in 1906.
+Q: What did Darke write?
+- A hymn tune for congregations
+* An anthem for choir, written as a student
+- A play
+- A symphony
+WHY: His anthem dates to 1909.
+Q: What does the lesson say about the date of The English Hymnal?
+- It is certain
+* Wikipedia gives 1906, but one citation gives 1916
+- It is unknown
+- It was 1872
+WHY: Sources differ.
+HOMEWORK:
+- Listen to both the Holst and Darke settings if you can. Write a paragraph on how they feel different.
+- Read the poem and write what image stays with you most.
+- Explain how snow in a Bethlehem poem can be read as a metaphor.
+SOURCES:
+- Wikipedia: In the Bleak Midwinter | https://en.wikipedia.org/wiki/In_the_Bleak_Midwinter
+
+=== LESSON 13 | Putting it to use | When the sources disagree | 15
+IMAGE: wiki:Historical method
+TEXT:
+## The exercise
+This lesson is a skills exercise. You need a pencil and a page of notebook paper. The course has already flagged several places where sources disagree.
+
+## The disagreements so far
+- **Goblin Market date:** Wikipedia's article dates the poem's release to April 1859 in one line and to 1862 elsewhere. The 1862 date is the publication of the book.
+- **The Brett proposal:** Accounts differ about whether John Brett proposed, and whether "No, Thank You, John" refers to him.
+- **The English Hymnal:** Dated 1906 on the page and 1916 in one citation.
+- **Ecce Ancilla Domini!:** Dated 1850 and 1849 in the same Wikipedia article.
+- **Goblin Market for children:** Rossetti's private and public statements differ.
+
+## Make a table
+Columns: claim, source, what conflicts, what you would check next.
+
+> Key idea: A disagreement does not mean a source is bad. It means you must say what you know and what you do not.
+
+## What you would check next
+Possible next steps include a scholarly edition of the poems, a biography, a library catalogue entry for the first printing, and the Victorian Web.
+
+## A careful sentence
+"*Goblin Market and Other Poems* was published in 1862, although one passage of an encyclopedia article also gives 1859."
+QUIZ:
+Q: Which date is the book's publication?
+- 1830
+* 1862
+- 1894
+- 1859
+WHY: 1862 is the book. The other date appears in one line of the article.
+Q: What is the best response to conflicting sources?
+- Choose the one you like
+* State the conflict and what you would check next
+- Delete both
+- Guess
+WHY: Honest writing reports conflicts.
+Q: What kind of disagreement concerns the English Hymnal?
+* A date
+- A name
+- A place
+- A poem title
+WHY: The page gives 1906 and a citation gives 1916.
+Q: Which disagreement concerns her personal life?
+- The English Hymnal
+* The Brett proposal
+- Sing-Song
+- Scribner's
+WHY: Accounts of Brett differ.
+Q: What is a good source to check next for a first printing?
+- A social media post
+* A library catalogue entry
+- A rumor
+- A rating site
+WHY: A catalogue is closer to the object.
+HOMEWORK:
+- Fill in the table in the lesson on notebook paper.
+- Write a careful sentence about two of the disagreements.
+- Pick one disagreement and write what source you would look for next.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+- Wikipedia: Goblin Market | https://en.wikipedia.org/wiki/Goblin_Market
+- Wikipedia: In the Bleak Midwinter | https://en.wikipedia.org/wiki/In_the_Bleak_Midwinter
+
+=== LESSON 14 | Looking back | Illness and death | 10
+IMAGE: wiki:Highgate Cemetery
+TEXT:
+## Health
+Graves' disease was diagnosed in 1872, and she had a near-fatal attack in the early 1870s. Breast cancer was found in 1893, and a recurrence followed in September 1893.
+
+## Death
+She died on December 29, 1894, in London, aged 64, of cancer. She was buried on January 2, 1895, in the family grave at Highgate Cemetery.
+
+## After her death
+Her brother William Michael edited *New Poems* (Macmillan, 1896), published after her death. According to Wikipedia, William destroyed many of her letters and papers.
+
+> Key idea: Much of what we know of her private life comes through her family and their choices about what to keep.
+
+## Why this matters
+When letters are destroyed, historians must rely on what survives. This affects how confident any biography can be.
+
+## Counting
+She was diagnosed with cancer in 1893 and died in December 1894, so about a year and a few months passed between the first findings and her death.
+QUIZ:
+Q: When was she diagnosed with Graves' disease?
+- 1850
+* 1872
+- 1893
+- 1894
+WHY: The diagnosis was in 1872.
+Q: When did she die?
+* December 29, 1894
+- December 5, 1830
+- January 2, 1895
+- 1862
+WHY: She died December 29, 1894. January 2, 1895 is her burial.
+Q: Where was she buried?
+- Westminster Abbey
+* Highgate Cemetery
+- Oxford
+- Florence
+WHY: She was buried in the family grave.
+Q: Who destroyed many of her letters?
+- Dante Gabriel
+* William Michael
+- Maria
+- Gabriele
+WHY: Wikipedia says William destroyed many letters and papers.
+Q: What did William publish in 1896?
+- Sing-Song
+* New Poems
+- The Germ
+- Time Flies
+WHY: New Poems appeared posthumously.
+HOMEWORK:
+- Write a paragraph on how destroyed letters limit a biography.
+- Write a short note about how you would handle uncertainty in telling someone's last years.
+- Calculate the time between her 1893 diagnosis and her death.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+
+=== LESSON 15 | Looking back | Reputation and legacy | 10
+IMAGE: wiki:Goblin Market
+TEXT:
+## In her lifetime
+Hopkins, Swinburne and Tennyson praised Goblin Market. Her lifetime popularity was lower than Elizabeth Barrett Browning's. Reviewers praised the 1862 collection, though sales were disappointing, according to one source.
+
+## After her death
+Her reputation faded in the early twentieth century and was revived later. Wikipedia lists writers she influenced, including Ford Madox Ford, Virginia Woolf, Gerard Manley Hopkins, Elizabeth Jennings and Philip Larkin. Feminist critics have adopted her as a symbol of constrained genius.
+
+## Music and adaptations
+Her work has been set to music many times. Goblin Market has been adapted into cantatas by Aguilar (1880), Ruth Gipps (1954) and Aaron Jay Kernis (1995), and read on BBC Radio 4 in 2020.
+
+> Key idea: A reputation rises and falls. Rossetti's has risen again, and readers continue to find new meanings in her poems.
+
+## What you now know
+You can describe her family, her faith, her Pre-Raphaelite circle, her work at Highgate, her major books and the ways her poems have been read. You also know where sources disagree and how to say so.
+QUIZ:
+Q: Who was more popular in Rossetti's lifetime?
+- Rossetti
+* Elizabeth Barrett Browning
+- Tennyson
+- Larkin
+WHY: Wikipedia says Rossetti's popularity was lower.
+Q: What happened to her reputation in the early twentieth century?
+- It rose steadily
+* It faded and was revived later
+- It never changed
+- It was banned
+WHY: Wikipedia reports this.
+Q: Which writer is listed as influenced by her?
+- Shakespeare
+* Virginia Woolf
+- Milton
+- Chaucer
+WHY: Woolf is listed.
+Q: Which adaptation was a 1954 cantata?
+- Aguilar
+* Ruth Gipps
+- Aaron Jay Kernis
+- BBC Radio 4
+WHY: Gipps wrote a cantata in 1954.
+Q: What skill did the course practice?
+- Memorizing dates only
+* Saying where sources disagree and checking readings against the text
+- Avoiding poetry
+- Ignoring critics
+WHY: Lessons 9 and 13 practiced these.
+HOMEWORK:
+- Write a final essay: which of Rossetti's poems would you recommend first and why? Use at least three details from the course.
+- Write a one-page note to a friend describing why Rossetti is worth reading.
+- Choose a poem you have not read yet and read it. Write two sentences about it.
+SOURCES:
+- Wikipedia: Christina Rossetti | https://en.wikipedia.org/wiki/Christina_Rossetti
+- Wikipedia: Goblin Market | https://en.wikipedia.org/wiki/Goblin_Market

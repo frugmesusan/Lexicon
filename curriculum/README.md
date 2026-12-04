@@ -6,7 +6,7 @@ Open: https://frugmesusan.github.io/Lexicon/curriculum/
 
 ## How it works
 
-- Up to 5 topics (courses) at a time. The first screen lists each one with where you are and what is next.
+- Up to 15 topics (courses) at a time. The first screen lists each one with where you are and what is next.
 - Each topic is about 15 lessons of 20 minutes or less, in 5 phases: Overview, Foundations, Going deeper, Putting it to use, Looking back.
 - Each lesson has teaching text with pictures, a 5 question quiz, three homework prompts (choose one and write it in your notebook), and sources.
 - No dates. Finish a lesson (answer every quiz question, then choose Finish) to open the next. Finished lessons can be read again. Later lessons are shown grayed with their titles.

@@ -1,0 +1,398 @@
+TOPIC: Akseli Gallen-Kallela: Painting the Kalevala
+ID: akseli-gallen-kallela
+REV: 1
+IMAGE: wiki:Akseli Gallen-Kallela
+ABOUT: Akseli Gallen-Kallela (1865 to 1931) was a Finnish painter who trained in Helsinki and Paris and became the best known painter of the Kalevala, the Finnish national epic. This course follows his life and training, his naturalist early work, the Aino triptych, the Kalevala paintings of the 1890s, his house at Kalela and work for the Paris World's Fair, and his journeys to Africa and America, and it points out where sources disagree.
+OUTLINE:
+1 | Overview | Axel Gallén becomes Akseli Gallen-Kallela
+2 | Foundations | Paris, naturalism and the first Aino triptych
+3 | Going deeper | Painting the Kalevala: the 1890s
+4 | Going deeper | Kalela, Symposion and the Paris pavilion
+5 | Looking back | Africa, America, Tarvaspää and a way of looking
+
+=== LESSON 1 | Overview | Axel Gallén becomes Akseli Gallen-Kallela | 20
+IMAGE: wiki:Akseli Gallen-Kallela
+TEXT:
+## The basic facts
+Akseli Gallen-Kallela was born on 26 April 1865 in Pori (in Swedish, Björneborg), in the Grand Duchy of Finland, and died on 7 March 1931 in Stockholm, according to Wikipedia. Lex.dk, the Danish encyclopedia, gives the same dates. Wikipedia says he died of pneumonia after returning from a lecture in Copenhagen.
+
+At birth he was Axel Waldemar Gallén. Wikipedia says that in 1907 he officially changed his name to the Finnish form Gallen-Kallela. Lex.dk lists the earlier names Aksel Gallén and Axel Valdemar Gallén. **Finnicizing** a name means changing it to a Finnish form. Finland in the 1800s was ruled by Russia, and the language and culture of Finland was part of a national movement.
+
+## Family
+Wikipedia says his father was Peter Wilhelm Gallén and his mother Anna Mathilda Wahlroos, and that he married Mary Helena Slöör in 1890. Their children were Impi Marjatta (1891 to 1895), Kirsti (1896 to 1980) and Jorma (1898 to 1939).
+
+## Training
+- Wikipedia says he studied at the Finnish Art Society's drawing school, in the evenings from 1878 to 1881 and full time from the autumn of 1881.
+- It names private teachers Sigrid August Keinänen, Albert Edelfelt and Adolf von Becker.
+- Store norske leksikon says he was a pupil of Adolf von Becker in Helsinki from 1881.
+- He went to Paris in 1884. Wikipedia says he studied at the Académie Julian and the Atelier Cormon, and was influenced by the naturalist painter Jules Bastien-Lepage.
+
+> Key idea: Gallen-Kallela trained in the same Paris studios as many artists from across Europe, and then used what he learned to paint a Finnish subject.
+
+## Where sources disagree: the Paris years
+- Paris from 1884 to 1889 (Wikipedia).
+- Académie Julian 1884 to 1890 (Lex.dk).
+- In Paris 1884 to 1891 (Store norske leksikon).
+
+These may count different things: the time at a particular school, the time living in Paris, and the time away from Finland. A careful writer would say "in Paris from 1884 until about 1889 to 1891, depending on the source."
+
+## The national setting
+Finland at his birth was a Grand Duchy, ruled by Russia. Wikipedia's article on *Lemminkäinen's Mother* describes the Kalevala as the Finnish national epic compiled by Elias Lönnrot in the 19th century, and Lex.dk says it was published in 1835. Both Lex.dk and Eclectic Light treat it as central to his work.
+
+## Why study him?
+- He is the most important painter of the Kalevala.
+- Google Arts says his Aino triptych was the starting point for the National Romantic movement in Finland, which became a Finnish version of Art Nouveau.
+- He worked in painting, graphic art, architecture and design, as Store norske leksikon notes.
+
+[image: wiki:Pori | Pori]
+QUIZ:
+Q: Where was Gallen-Kallela born?
+- Stockholm
+* Pori, Finland
+- Paris
+- Helsinki
+WHY: Wikipedia and Google Arts say Pori.
+Q: What was his birth name?
+- Akseli Gallen-Kallela
+* Axel Waldemar Gallén
+- Gustaf Klimt
+- Albert Edelfelt
+WHY: Wikipedia says he finnicized it in 1907.
+Q: Which Paris school is named in Wikipedia's list?
+- The Louvre school
+* The Académie Julian
+- The Bauhaus
+- The Royal Academy
+WHY: Wikipedia names the Académie Julian and the Atelier Cormon.
+Q: Who influenced him in Paris, according to Wikipedia?
+- Rubens
+* Jules Bastien-Lepage
+- Liotard
+- Guercino
+WHY: Wikipedia says he was influenced by Bastien-Lepage.
+Q: What is the Kalevala?
+- A kind of paint
+* The Finnish national epic compiled by Elias Lönnrot
+- A Paris café
+- A Swedish king
+WHY: This is how the sources describe it.
+HOMEWORK:
+- In your notebook, draw a timeline for 1865 to 1931. Mark Pori, Helsinki, Paris and Stockholm and the years from this lesson.
+- Write down the three versions of his Paris years in this lesson and what could explain the differences.
+- Write one paragraph on why a Finnish painter in the 1880s might want to paint a Finnish subject after studying in France.
+SOURCES:
+- Wikipedia, Akseli Gallen-Kallela | https://en.wikipedia.org/wiki/Akseli_Gallen-Kallela
+- Lex.dk, Akseli Gallen-Kallela | https://lex.dk/Akseli_Gallen-Kallela
+- Store norske leksikon, Akseli Gallen-Kallela | https://snl.no/Akseli_Gallen-Kallela
+- Google Arts and Culture, Aino Myth, Triptych | https://artsandculture.google.com/asset/aino-myth-triptych-akseli-gallen-kallela/JQEYUFgz8XC9TA
+
+=== LESSON 2 | Foundations | Paris, naturalism and the first Aino triptych | 20
+IMAGE: wiki:Aino Myth
+TEXT:
+## Naturalist beginnings
+Store norske leksikon says that in Paris the naturalistic peasant painting of Jules Bastien-Lepage made an impression on him, as in *Old Woman with a Cat* (1885). Wikipedia names the same picture, and also lists *Ad Astra* (1894). DailyArt Magazine names *Boy with a Crow* (1884) and *Démasquée* (1888), both in the Ateneum in Helsinki, and says *Démasquée* is one of the best-known works from his Paris years, 1884 to 1889.
+
+**Naturalism** means painting ordinary people and places as they actually look.
+
+## The Aino Myth triptych
+A **triptych** is a painting in three parts, usually with the two side panels smaller than the middle one. The Ateneum's description on Google Arts says this triptych depicts a myth from the Kalevala, the story of a young maiden named Aino and the old Väinämöinen, the mighty sage of the Kalevala people. Väinämöinen catches a fish that escapes into the water and turns into an image of Aino, mocking the old man. The story is supported by a wooden frame, complete with quotes from the Kalevala, made by the artist himself.
+
+Eclectic Light says the frame is gilt and shows scenes from Songs 4 and 5.
+
+> Key idea: Gallen-Kallela designed the frame as part of the work. The text and the paint were meant to be read together.
+
+## Two versions: sources disagree
+- The Bank of Finland's brochure by Tuija Wahlroos, then director of the Gallen-Kallela Museum, says he painted the first version in Paris in 1888 to 1889. That first version is now in the Bank of Finland's collection.
+- The second version, completed in Finland in 1891, is in the Ateneum Art Museum in Helsinki.
+- Google Arts and Eclectic Light give the date as 1891, because they describe the Ateneum version.
+- Store norske leksikon gives "1889 to 1891" for the triptych in the Ateneum.
+
+So the date depends on which version the writer means. This is a common problem for paintings that an artist made twice.
+
+## Size and medium
+Google Arts gives the Ateneum triptych as 200 by 413 centimeters with its frame. The middle canvas is 154 by 154 centimeters and the two side canvases are 154 by 77 each. Eclectic Light gives the medium as oil on canvas and says there is a copy of the triptych at the Musée d'Orsay in Paris.
+
+## How the style changed
+Store norske leksikon says the first Kalevala compositions, the Aino triptych and *Ilmarinen Forges the Sampo* (1893), are still naturalistic in form. Google Arts says that by a few years before 1897 he had developed a new visual language for the Kalevala that emphasized outlines and large fields of color, in the vein of Synthetism. **Synthetism** is a style, linked with painters in France, that uses flat color and strong outline to express an idea rather than copy a view.
+
+## The Aino debate
+A University of Helsinki museology blog says that in the winter of 2017 to 2018 the character of Aino became a topic of debate in Finland, in connection with the #metoo campaign, and that the director of the Ateneum had received emails suggesting the removal of the painting. The Gallen-Kallela Museum arranged a discussion about it on 17 March (the blog is from April 2018). This is an example of how a museum can respond to a modern debate about an old work.
+
+## A note on looking
+When you study a triptych, look at the middle panel first, then each side, then the frame.
+
+[image: wiki:Kalevala | The Kalevala]
+QUIZ:
+Q: What is a triptych?
+- A painting in one piece
+* A painting in three parts
+- A kind of frame
+- A pencil
+WHY: The lesson defines a triptych as a painting in three parts.
+Q: Who is the old man in the Aino story?
+- Lemminkäinen
+* Väinämöinen
+- Kullervo
+- Joukahainen
+WHY: Google Arts names Väinämöinen.
+Q: Why do sources give 1891 for the Aino triptych?
+- It was painted in 1891 only
+* They describe the second version, completed in Finland in 1891
+- It was lost
+- It is a drawing
+WHY: The first version was painted in Paris in 1888 to 1889.
+Q: Where is the first version now?
+- The Louvre
+* The Bank of Finland's collection
+- The Met
+- The Rijksmuseum
+WHY: The Bank of Finland brochure says so.
+Q: What is special about the frame?
+- It is gold-plated metal
+* It holds quotations from the Kalevala made by the artist himself
+- It is missing
+- It is transparent
+WHY: Google Arts says the frame has quotes from the Kalevala made by the artist.
+HOMEWORK:
+- Look at the Aino Myth triptych on Google Arts and Culture. Write what you see in each of the three panels.
+- Draw your own small triptych (three panels side by side) of a story you know. Write one sentence on what goes in the middle and why.
+- Write one paragraph on how a painting made twice by an artist could confuse a reader of a catalog.
+SOURCES:
+- Google Arts and Culture, Aino Myth, Triptych | https://artsandculture.google.com/asset/JQEYUFgz8XC9TA
+- Bank of Finland, The Aino Triptych | https://suomenpankki.fi/globalassets/en/publications/other-publications/akseli_gallen-kallela_en.pdf
+- Eclectic Light, The Story in Paintings: Kalevala, Finland's Epic 2 | https://eclecticlight.co/2016/05/15/the-story-in-paintings-kalevala-finlands-epic-2/
+- Store norske leksikon, Akseli Gallen-Kallela | https://snl.no/Akseli_Gallen-Kallela
+- DailyArt Magazine, From Finland with love: Akseli Gallen-Kallela in 10 paintings | https://www.dailyartmagazine.com/from-finland-with-love-akseli-gallen-kallela-in-10-paintings/
+- University of Helsinki, A discussion of the Aino myth, #metoo and the role of museums | https://blogs.helsinki.fi/museology/2018/04/a-discussion-of-the-aino-myth-metoo-and-the-role-of-museums/
+
+=== LESSON 3 | Going deeper | Painting the Kalevala: the 1890s | 20
+IMAGE: wiki:Lemminkäinen's Mother
+TEXT:
+## The most famous works
+Wikipedia says that in the years 1896 to 1899 he painted what are considered his most famous works: *The Defense of the Sampo*, *Lemminkäinen's Mother*, *Joukahainen's Revenge* and *Kullervo's Curse*. Wikipedia's article on him lists them as 1896, 1897, 1897 and 1899.
+
+## Lemminkäinen's Mother (1897)
+The Ateneum's text on Google Arts says Gallen-Kallela used his own mother as the model. Another source, the Nationalmuseum in Stockholm, says that Mathilda Gallén was an amateur painter who shared her son's interest in spiritualism and theosophy, and that in 1897 she was his model for the Kalevala subject.
+
+The painting illustrates a passage from the Kalevala. The hero Lemminkäinen has been killed. His mother has dredged the pieces of her son's body from the river of Tuonela, the river of the underworld, and sewn them together again (Wikipedia). Google Arts says the work is, in its universal symbolism, a study in maternal love, and perhaps the most impressive of his Kalevala paintings.
+
+> Key idea: A national epic is full of monsters and magic. Gallen-Kallela made it human by painting a mother's face with naturalistic care.
+
+## Medium and style
+Google Arts says he used matte tempera instead of oils to strengthen the emotional effect. **Tempera** is paint made with pigment and a water-based binder, such as egg yolk, which dries to a flat, matte finish. Google Arts adds that a few years earlier he had evolved his visual language of the Kalevala toward Synthetism, but the painting also shows a tendency toward naturalism, especially in the mother.
+
+## Size: sources disagree
+- 85.5 by 108.5 centimeters (Google Arts and Art Renewal)
+- 85 by 108.5 centimeters (Wikipedia)
+- 85 by 118 centimeters (Eclectic Light)
+
+Two sources agree on 85.5 by 108.5, and the third source appears to have a typo in the height.
+
+## The other works
+- ***Joukahainen's Revenge*** (1897): tempera on canvas, 130 by 125 centimeters, Turku Art Museum (Eclectic Light). It shows the consequences of Aino's death. Aino's brother, Joukahainen, bears a grudge against Väinämöinen and waits for him on the way back from Pohjola.
+- ***Forging of the Sampo*** (1893): his first depiction of this central event, described in Song 10 (Eclectic Light).
+- ***The Defense of the Sampo*** (1896) and ***Kullervo's Curse*** (1899), which Wikipedia lists.
+- ***The Artist's Mother*** (1896), tempera on canvas, 33 by 29 centimeters, Nationalmuseum, Stockholm.
+
+## A note on the word "Sampo"
+In the Kalevala, the Sampo is a magical object. You do not need to know more than that for this course.
+
+## What to notice
+1. **Faces:** Which are naturalistic, and which are flat?
+2. **Outlines:** Are they dark or soft?
+3. **Color:** Is it flat or modeled?
+4. **Setting:** Is it a real place or an imagined one?
+5. **Story:** Can you tell it without the title?
+
+[image: wiki:Kalevala | The Kalevala]
+QUIZ:
+Q: Who modeled for Lemminkäinen's Mother?
+- A queen
+* The artist's own mother
+- A sailor
+- A French model
+WHY: Google Arts and the Nationalmuseum both say it was his mother.
+Q: What medium is Lemminkäinen's Mother?
+- Oil on wood
+* Tempera on canvas
+- Pastel on parchment
+- Fresco
+WHY: Google Arts says tempera on canvas.
+Q: What does tempera look like when it dries?
+- Glossy
+* Flat and matte
+- Transparent
+- Sticky
+WHY: The lesson says it dries to a flat, matte finish.
+Q: Which size do two sources agree on for Lemminkäinen's Mother?
+- 85 by 118 cm
+* 85.5 by 108.5 cm
+- 8.5 by 10.8 cm
+- 185 by 208 cm
+WHY: Google Arts and Art Renewal agree.
+Q: Who is Joukahainen angry with?
+- His mother
+* Väinämöinen
+- Aino
+- The artist
+WHY: Eclectic Light says Joukahainen bears a grudge against Väinämöinen.
+HOMEWORK:
+- Look at Lemminkäinen's Mother on Google Arts and Culture. Write ten things you can see.
+- Draw a figure bent over water with the pencil, using one dark outline and flat tones. Write one sentence on what outline does to the mood.
+- Write one paragraph on why an artist might choose a mother as the central figure in an epic about heroes.
+SOURCES:
+- Google Arts and Culture, Lemminkäinen's Mother | https://artsandculture.google.com/asset/lemminkäinen-s-mother-akseli-gallen-kallela/aQHH2Cq4Yz-KEg
+- Wikipedia, Lemminkäinen's Mother | https://en.wikipedia.org/wiki/Lemmink%C3%A4inen%27s_Mother
+- Wikipedia, Akseli Gallen-Kallela | https://www.wikipedia.com/wiki/Axel_Gall%C3%A9n
+- Nationalmuseum, The Artist's Mother | https://collection.nationalmuseum.se/en/collection/item/18777/
+- Eclectic Light, The Story in Paintings: Kalevala, Finland's Epic 2 | https://eclecticlight.co/2016/05/15/the-story-in-paintings-kalevala-finlands-epic-2/
+- Art Renewal, Lemminkäinen's Mother | https://artrenewal.org/artworks/akseli-gallen-kallela/lemminkainens-mother/49240
+
+=== LESSON 4 | Going deeper | Kalela, Symposion and the Paris pavilion | 20
+IMAGE: wiki:Lake Ruovesi
+TEXT:
+## Karelia on a honeymoon
+Wikipedia says the trip to East Karelia was during his honeymoon in Kuhmo in 1890, with Louis Sparre.
+
+## Kalela
+Wikipedia says Kalela was a cabin designed for his family on Lake Ruovesi, built in 1894 to 1895, and that the family moved back to Kalela in 1915. Wikipedia's list of images includes *Kalela on a Winter Night* (1896) and *Mary Sewing on the Veranda of Kalela* (1897).
+
+## Symposion
+Lex.dk says that *Symposion* (1894) depicts the artist group Young Finland, which was founded at the end of the 1880s.
+
+## The Paris World's Fair of 1900
+Wikipedia says that for the Finnish Pavilion in Paris in 1900 he painted frescoes for the cupola, including *The Forging of the Sampo* and *Ilmarinen Plowing the Field of Vipers*, and that he won two gold and two silver medals. A **fresco** is a painting made directly on a wall. A **cupola** is a small dome.
+
+> Key idea: In 1900, Finland was part of the Russian empire, but it showed itself in Paris with its own pavilion. Painting and architecture were a way to show a national culture.
+
+## A London trip
+Wikipedia says that in May 1895 Gallen and Mary visited London. It says he bought a graphic-art press there in 1895.
+
+## The Jusélius Mausoleum
+Store norske leksikon says his largest decorative task, the frescoes in the Jusélius Mausoleum in Pori, partly perished, and that sketches are in the Ateneum (1902 to 1903). Eclectic Light shows *By the River of Tuonela* (study for the Jusélius Mausoleum frescoes, 1903), tempera on canvas, 145.5 by 77 centimeters, Ateneum. Art Renewal lists the size as 77 by 145.5 centimeters, which is the same canvas with the width and height written in the other order.
+
+## A source note: the same size, different order
+Museums list height first or width first depending on their style. When two sizes look reversed, check whether the numbers are the same.
+
+## More than paintings
+Store norske leksikon says he was a draftsman, printmaker, illustrator, glass painter and weaver, a wood and metal worker, architect and sculptor, and that he represented the European Art Nouveau style in Finland.
+
+[image: wiki:Lake Ruovesi | Lake Ruovesi]
+QUIZ:
+Q: What was Kalela?
+- A painting
+* A cabin built for his family on Lake Ruovesi
+- A Paris cafe
+- A ship
+WHY: Wikipedia says the cabin was built in 1894 to 1895.
+Q: Which painting does Lex.dk say shows the group Young Finland?
+- Aino
+* Symposion
+- Lemminkäinen's Mother
+- Ad Astra
+WHY: Lex.dk says Symposion (1894) depicts them.
+Q: What did he paint for the Finnish Pavilion in Paris in 1900?
+- Portraits of kings
+* Frescoes for the cupola
+- A flag
+- A sea battle
+WHY: Wikipedia says he painted frescoes for the cupola.
+Q: What is a fresco?
+- A drawing on paper
+* A painting made directly on a wall
+- A kind of frame
+- A pastel
+WHY: This is the lesson's definition.
+Q: How can the two sizes 145.5 by 77 and 77 by 145.5 both be right?
+- One is wrong
+* They list the same measurements in a different order
+- They are different paintings
+- One is in meters
+WHY: Museums list height or width first.
+HOMEWORK:
+- Look up Gallen-Kallela's Symposion (1894) and write down who you think is in the picture. Then check a museum source.
+- Design a simple pavilion dome (a cupola) in your notebook, with a painting in the curve. Write what story you would tell there.
+- Write one paragraph on why a country under foreign rule might want its own pavilion at a World's Fair.
+SOURCES:
+- Wikipedia, Akseli Gallen-Kallela | https://en.wikipedia.org/wiki/Akseli_Gallen-Kallela
+- Lex.dk, Akseli Gallen-Kallela | https://lex.dk/Akseli_Gallen-Kallela
+- Store norske leksikon, Akseli Gallen-Kallela | https://snl.no/Akseli_Gallen-Kallela
+- Eclectic Light, The Story in Paintings: Kalevala, Finland's Epic 2 | https://eclecticlight.co/2016/05/15/the-story-in-paintings-kalevala-finlands-epic-2/
+- Art Renewal, Akseli Gallen-Kallela | https://artrenewal.org/Artist/Index/5648
+
+=== LESSON 5 | Looking back | Africa, America, Tarvaspää and a way of looking | 20
+IMAGE: wiki:Nairobi
+TEXT:
+## Africa
+Wikipedia says he moved to Nairobi, Kenya, in May 1909 and returned to Finland in February 1911, producing over 150 works there. The Bank of Finland brochure gives "Africa (1909 to 1910)" for the journey. Artvee lists a *Zebras* painting of 1909.
+
+**Source note:** The two sources differ on the end year (1911 and 1910). Neither source says why, so a careful writer gives both.
+
+## Tarvaspää
+Wikipedia says his studio and house at Tarvaspää were built in 1911 to 1913 and opened as the Gallen-Kallela Museum in 1961.
+
+## The United States
+Wikipedia says he moved in December 1923, with his family following in the autumn of 1924, and that they returned to Finland in May 1926. He spent time in Chicago and in Taos, New Mexico. The Bank of Finland brochure gives the years 1923 to 1926.
+
+## Flag and a general
+Wikipedia says he proposed a white-on-blue cross flag for Finland, which was judged too similar to the flags of Sweden and Greece. In 1919 he was appointed aide-de-camp to Mannerheim.
+
+## Death
+He died in Stockholm on 7 March 1931, after returning from a lecture in Copenhagen (Wikipedia). Lex.dk shows a photograph of him in 1928 in front of his large fresco in the Finnish National Museum.
+
+> Key idea: Gallen-Kallela's career ran from naturalist studies in Paris to national romantic epics to travel pictures from Africa and America. A single label does not cover it.
+
+## Where to see him
+- The Ateneum Art Museum in Helsinki, which holds the Aino triptych (1891), Lemminkäinen's Mother (1897), Boy with a Crow and Démasquée.
+- The Bank of Finland collection, which holds the first Aino triptych.
+- The Gallen-Kallela Museum at Tarvaspää.
+- The Nationalmuseum in Stockholm, which holds The Artist's Mother.
+- The Turku Art Museum, which holds Joukahainen's Revenge.
+
+## What you now know
+You can describe his name change and training, the two versions of the Aino triptych, the Kalevala paintings of the 1890s, Kalela, the Paris pavilion and his journeys. You can also point out where sources disagree: the length of his stay in Paris, the date of the Aino triptych, the size of Lemminkäinen's Mother and the end of his stay in Africa.
+
+## A final exercise
+Choose a Gallen-Kallela painting you have not yet studied. Look at it for ten minutes and write what you see. Then check a museum page and note what you missed.
+
+[image: wiki:Tarvaspää | Tarvaspää]
+QUIZ:
+Q: When did he move to Nairobi, according to Wikipedia?
+- December 1923
+* May 1909
+- 1915
+- 1931
+WHY: Wikipedia says May 1909.
+Q: Which museum is in his former studio house at Tarvaspää?
+- The Ateneum
+* The Gallen-Kallela Museum
+- The Louvre
+- The Met
+WHY: Wikipedia says it opened as a museum in 1961.
+Q: Where did he spend time in the United States, according to Wikipedia?
+* Chicago and Taos, New Mexico
+- Boston and Miami
+- Seattle and Denver
+- Houston and Tulsa
+WHY: Wikipedia names Chicago and Taos.
+Q: What did he propose that was judged too similar to other flags?
+* A white-on-blue cross flag
+- A red flag
+- A black flag
+- A flag with a cat
+WHY: Wikipedia says it was too similar to the Swedish and Greek flags.
+Q: Where did he die?
+- Pori
+- Helsinki
+* Stockholm
+- Paris
+WHY: He died in Stockholm on 7 March 1931.
+HOMEWORK:
+- Write a one-page biography of Gallen-Kallela for a friend. Mark every fact from Wikipedia and every place where sources disagree.
+- Complete the final exercise and write one page of notes from your own looking before you check anything.
+- Compare one Gallen-Kallela painting with one Krohg or Krøyer painting in a paragraph: which one tells a story, and which one shows a moment?
+SOURCES:
+- Wikipedia, Akseli Gallen-Kallela | https://en.wikipedia.org/wiki/Akseli_Gallen-Kallela
+- Bank of Finland, The Aino Triptych | https://suomenpankki.fi/globalassets/en/publications/other-publications/akseli_gallen-kallela_en.pdf
+- Lex.dk, Akseli Gallen-Kallela | https://lex.dk/Akseli_Gallen-Kallela
+- Artvee, Lemminkäinen's Mother and other works | https://artvee.com/dl/lemminkainens-mother

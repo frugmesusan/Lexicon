@@ -1,0 +1,955 @@
+TOPIC: The Ludlow Massacre and the Colorado Coalfield War
+ID: ludlow-massacre
+REV: 1
+IMAGE: wiki:Ludlow Monument
+ABOUT: In 1913 and 1914 thousands of Colorado coal miners went on strike against the company owned by the Rockefellers. On April 20, 1914, the state militia attacked their tent colony at Ludlow. This course follows the strike, the attack, the investigations and how Ludlow is remembered.
+OUTLINE:
+1 | Overview | What happened at Ludlow
+2 | Overview | Coal, Colorado and the Rockefellers
+3 | Foundations | Life and death in a company town
+4 | Foundations | The union and the strike of 1913
+5 | Foundations | The tent colonies
+6 | Foundations | The violence builds
+7 | Foundations | April 20, 1914
+8 | Going deeper | The pit, the dead and Louis Tikas
+9 | Going deeper | The Ten Days' War, federal troops and the courts
+10 | Going deeper | Rockefeller and the Colorado Industrial Plan
+11 | Going deeper | Washington investigates
+12 | Putting it to use | Comparing accounts: the numbers that do not agree
+13 | Putting it to use | Reading a site: the archaeology of Ludlow
+14 | Looking back | Monument and memory
+15 | Looking back | What changed and what did not
+
+=== LESSON 1 | Overview | What happened at Ludlow | 10
+IMAGE: wiki:Ludlow Monument
+TEXT:
+## The short version
+On April 20, 1914, soldiers of the Colorado National Guard and guards employed by the Colorado Fuel & Iron Company (CF&I) attacked a tent colony at Ludlow, Colorado. About 1,200 striking coal miners and their families lived there. The Guard used a machine gun. By evening the camp was burning. The National Park Service says 21 people died, including 11 children.
+
+That day is called the **Ludlow Massacre**. It was the worst single event in a larger conflict known as the **Colorado Coalfield War**, which ran from September 1913 to December 1914.
+
+## Why it still matters
+Ludlow is one of the best-known events in American labor history. It led to investigations in Washington and to national debate about working conditions and the power of large companies. The site is now a National Historic Landmark, owned by the United Mine Workers of America (UMWA), with a granite monument that visitors can still see.
+
+> Key idea: Ludlow was not a sudden event. It came about seven months into a strike that lasted until December 1914, and the strike grew out of years of anger about coal mining in Colorado.
+
+## Who was involved
+- **The miners and their families**, many of them immigrants.
+- **The UMWA**, the national union that organized the strike.
+- **CF&I**, the largest coal operator in the West, controlled by the Rockefeller family.
+- **The Colorado National Guard**, called in by the governor, and private guards from the Baldwin-Felts detective agency.
+- **Washington**, which investigated and sent federal troops.
+
+## How to read about Ludlow
+People have told this story in very different ways, and the numbers vary. This course shows where accounts agree and where they do not, and it gives you tools for judging them.
+
+[image: wiki:Colorado Coalfield War | The Colorado Coalfield War]
+QUIZ:
+Q: When did the attack on the Ludlow tent colony happen?
+- September 23, 1913
+* April 20, 1914
+- December 10, 1914
+- January 10, 1915
+WHY: The attack took place on April 20, 1914. September 1913 is when the strike began, and December 1914 is when it ended.
+Q: Who attacked the colony?
+- The U.S. Army
+- The Pinkerton agency alone
+* Colorado National Guard soldiers and company guards
+- A group of striking miners
+WHY: Guardsmen and company guards attacked the colony.
+Q: According to the National Park Service, how many people died at Ludlow?
+- 5
+- 55
+* 21, including 11 children
+- 199
+WHY: NPS gives 21 dead including 11 children. Other sources give slightly different counts, which a later lesson covers.
+Q: Which company was involved?
+- Standard Oil
+- U.S. Steel
+* Colorado Fuel & Iron
+- Pullman
+WHY: CF&I was the largest coal operator in the West.
+Q: Who owns the Ludlow site today?
+- The Rockefeller family
+- The state of Colorado
+* The United Mine Workers of America
+- The National Guard
+WHY: The UMWA bought the site and built the monument.
+HOMEWORK:
+- Write an essay on why a conflict that lasted more than a year is remembered mostly for one day. Use Ludlow as your example.
+- Write down five questions you hope this course will answer. After the course, come back and mark which ones were answered.
+- Draw a simple diagram of the people and groups in this lesson, with arrows showing who opposed whom.
+SOURCES:
+- National Park Service: War in the Coalfields | https://home.nps.gov/articles/000/war-in-the-coalfields-the-ludlow-massacre-and-its-impact-on-the-eight-hour-workday.htm
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- Wikipedia: Colorado Coalfield War | https://en.wikipedia.org/wiki/Colorado_Coalfield_War
+
+=== LESSON 2 | Overview | Coal, Colorado and the Rockefellers | 10
+IMAGE: wiki:Colorado Fuel and Iron
+TEXT:
+## Coal in Colorado
+Colorado Fuel & Iron was the largest coal operator in the West. According to the National Park Service it employed about 7,000 workers and controlled nearly 70,000 acres.
+
+## The owner
+John D. Rockefeller bought a controlling stake in CF&I in 1902. In 1911 he turned control of the company over to his son, **John D. Rockefeller Jr.** The Rockefellers lived in New York. The mines were in southern Colorado, and the people who ran them day to day were company managers.
+
+## A dangerous job
+Mining was deadly everywhere, but Colorado was worse than most. In 1912 the state's mine death rate was 7.06 per 1,000 workers, compared with 3.15 for the nation. In 1913, 110 men died in Colorado mine accidents.
+
+> Key idea: The strike began with working conditions, not with politics. Miners wanted safer mines, fair pay and a voice.
+
+## The union
+The United Mine Workers of America (UMWA) began organizing southern Colorado in 1900 and focused on CF&I. The company resisted. It brought in strikebreakers, and one account says it mixed immigrants of different nationalities in the mines to discourage them from communicating with each other. That claim is marked "citation needed" on Wikipedia, so treat it as a claim, not a settled fact.
+
+[image: wiki:Pueblo, Colorado | Pueblo, Colorado, where CF&I had a large steel plant]
+
+## A map in your head
+Picture southern Colorado: coal camps in canyons, rail lines linking them, the small city of Trinidad as a commercial center, and a company that owned the land, houses and stores. Nearly everything a miner needed came through the company.
+QUIZ:
+Q: Who bought a controlling stake in CF&I in 1902?
+- Woodrow Wilson
+* John D. Rockefeller
+- Mother Jones
+- Louis Tikas
+WHY: Rockefeller Sr. bought the stake in 1902 and gave control to his son in 1911.
+Q: What was Colorado's mine death rate in 1912?
+- 0.5 per 1,000
+- 3.15 per 1,000
+* 7.06 per 1,000
+- 70 per 1,000
+WHY: The 1912 Colorado rate was 7.06, more than double the national rate of 3.15.
+Q: When did the UMWA begin organizing southern Colorado?
+- 1880
+* 1900
+- 1913
+- 1920
+WHY: Organizing began in 1900.
+Q: About how many people did CF&I employ, according to the National Park Service?
+- 70
+- 700
+* 7,000
+- 70,000
+WHY: NPS says about 7,000 employees and nearly 70,000 acres. Watch the difference between employees and acres.
+Q: What is the main idea of this lesson?
+- Rockefeller lived in Colorado
+* The strike began with working conditions: safety, pay and having a voice
+- Coal was not important
+- The strike was about railroads
+WHY: Safety, pay and representation are the roots of the dispute.
+HOMEWORK:
+- Write an essay on how a company can have power over workers beyond their wages. Use CF&I as your example.
+- Compare a death rate of 7.06 per 1,000 with 3.15 per 1,000. Explain in your own words what this means for a miner's family.
+- Write a short description of the Rockefellers' relationship to the mines, noting what they could and could not see from New York.
+SOURCES:
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- National Park Service: War in the Coalfields | https://home.nps.gov/articles/000/war-in-the-coalfields-the-ludlow-massacre-and-its-impact-on-the-eight-hour-workday.htm
+
+=== LESSON 3 | Foundations | Life and death in a company town | 10
+IMAGE: wiki:Company town
+TEXT:
+## A town owned by an employer
+Many miners lived in **company towns**. In these places the company owned the land and houses, and the company store sold groceries and goods. According to one history, up to 25 percent of the payroll was spent in company stores.
+
+## How miners were paid
+Miners were paid by the ton of coal, not by the hour. That created problems:
+- **Dead work:** Jobs such as shoring up a roof were needed for safety but were often unpaid, because they did not produce coal.
+- **Weighing:** Because pay depended on weight, miners wanted a **checkweighman**, a man they chose to watch the scales. The right to one was disputed.
+- **Company control:** Because the company paid, housed and supplied its workers, a miner who complained could risk losing everything at once.
+
+## Disasters
+In 1910 two Colorado mine explosions shocked the state. The Primero explosion killed 75 men, and the Starkville explosion killed 56. From 1884 to 1912 Colorado's mine death rate was 6.81 per 1,000 workers, compared with 3.12 nationally.
+
+> Key idea: A company town concentrated power. The employer was landlord, shopkeeper and pay office, so a dispute at work became a threat to a family's home.
+
+[image: wiki:Coal mining | Coal mining]
+
+## The idea of a union
+For many miners a union meant a voice about safety, a fair way to measure their coal and protection from being fired for speaking up. Those are the ideas behind the 1913 strike.
+QUIZ:
+Q: What is a company town?
+- A town run by the army
+* A town where the employer owns the land and houses
+- A town with no mines
+- A town that is only for managers
+WHY: In a company town the employer controls housing and stores.
+Q: What is "dead work"?
+- Work done after death
+* Necessary jobs, such as roof shoring, that were often unpaid
+- Night shifts
+- Work done by the union
+WHY: Miners were paid for coal, so work that did not produce coal was often unpaid.
+Q: What is a checkweighman?
+- A union lawyer
+- A company police officer
+* A man chosen by miners to watch the weighing of coal
+- A mine inspector
+WHY: Miners wanted their own representative at the scales.
+Q: Which explosion killed 75 men in 1910?
+* Primero
+- Starkville
+- Ludlow
+- Berwind
+WHY: Primero killed 75. Starkville killed 56.
+Q: Why was a dispute at work especially risky in a company town?
+- It was illegal to talk
+* The employer was also landlord and shopkeeper
+- The miners were rich
+- The town had no houses
+WHY: Losing a job could mean losing a home and access to goods all at once.
+HOMEWORK:
+- Write an essay on what it means for one organization to control both a person's job and housing.
+- Make a table comparing a company town with a town you know. Include who owns housing and who sells food.
+- Explain in your own words why being paid by weight of coal makes weighing a serious issue.
+SOURCES:
+- Wikipedia: Colorado Coalfield War | https://en.wikipedia.org/wiki/Colorado_Coalfield_War
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+
+=== LESSON 4 | Foundations | The union and the strike of 1913 | 10
+IMAGE: wiki:United Mine Workers
+TEXT:
+## The demands
+In September 1913 the UMWA adopted a set of demands, and on September 16 voted to strike if they were not met. Sources list the demands differently. They include:
+- recognition of the union
+- better pay
+- enforcement of Colorado's mine safety laws
+- an end to the company guard system
+- the eight-hour day
+- the right to choose their own housing and doctors
+
+The company refused to deal with the union.
+
+## The strike begins
+The strike began on September 23, 1913. That day Mother Jones led a march in Trinidad. About 20,000 miners and family members were evicted from company housing, or left it.
+
+## Mother Jones
+Mary Harris Jones was born in Cork, Ireland. A baptism record gives August 1, 1837, though her exact birth date is uncertain. She became one of America's best-known labor organizers and helped lead the Colorado strike. The Guard arrested her in January 1914 and held her about nine weeks. She was arrested again in March 1914 and held 26 days in Walsenburg. She was escorted out of Colorado before the Ludlow Massacre. She died on November 30, 1930, and is buried in Mount Olive, Illinois.
+
+> Key idea: The strike was not only about wages. Two of the central demands were that existing laws be enforced and that the company's private guards be ended.
+
+[image: wiki:Trinidad, Colorado | Trinidad, Colorado, where the strike began with a march]
+
+## Why enforcement mattered
+Colorado already had mine safety laws. The union said the company ignored them. Asking a company to obey the law might sound modest, but it meant accepting that miners had a right to complain and be heard.
+QUIZ:
+Q: When did the strike begin?
+- April 20, 1914
+- December 10, 1914
+* September 23, 1913
+- January 1913
+WHY: It began on September 23, 1913.
+Q: Who led a march in Trinidad on that day?
+- Louis Tikas
+* Mother Jones
+- John D. Rockefeller Jr.
+- Woodrow Wilson
+WHY: Mother Jones led the march.
+Q: Which was one of the strikers' central demands?
+- A new capital for Colorado
+* Enforcement of mine safety laws and an end to the company guard system
+- A ban on coal exports
+- A statue of Rockefeller
+WHY: Enforcement of laws and an end to company guards were central demands.
+Q: What happened to Mother Jones before Ludlow?
+- She was elected governor
+* She was arrested twice and then escorted out of the state
+- She was killed
+- She was at the camp when it burned
+WHY: She was held in January and March 1914 and was out of Colorado by April 20.
+Q: Why does the lesson say sources list the demands differently?
+- The union had no demands
+* Different accounts list different items
+- The demands were secret
+- The demands were in Greek
+WHY: Historians draw on different documents, so lists vary.
+HOMEWORK:
+- Write an essay on why asking a company to obey existing laws could be a controversial demand.
+- Write a short speech that a strike organizer might have given on September 23, 1913. Use only facts from this lesson.
+- Make a list of what a family would have to decide before leaving company housing.
+SOURCES:
+- Wikipedia: Colorado Coalfield War | https://en.wikipedia.org/wiki/Colorado_Coalfield_War
+- Wikipedia: Mary Harris Jones | https://en.wikipedia.org/wiki/Mary_Harris_Jones
+- National Park Service: War in the Coalfields | https://home.nps.gov/articles/000/war-in-the-coalfields-the-ludlow-massacre-and-its-impact-on-the-eight-hour-workday.htm
+
+=== LESSON 5 | Foundations | The tent colonies | 10
+IMAGE: wiki:Ludlow, Colorado
+TEXT:
+## Moving out
+Evicted strikers built **tent colonies** on land the union leased. Tents sat on wood platforms and were warmed with iron stoves. Ludlow was the largest colony, with about 1,200 people. Another stood at Forbes.
+
+## A community
+A tent colony was more than shelter. It was a place where striking families stayed together without company housing. Louis Tikas was a leader at Ludlow.
+
+Archaeologists later studied what the strikers ate and used. They found that the strikers' diet included low-quality cuts of meat and price-regulated, national name-brand goods. The colony was also planned and built to impede direct observation by outsiders.
+
+> Key idea: The tent colony was both a shelter and a statement: it showed that families would hold together without company housing.
+
+## Danger around the camps
+Strikers dug pits under their tents. These cellars were a place to hide when guards shot at the camps. Baldwin-Felts agents used searchlights and gunfire against the camps. The company also built an armored car, which the next lesson describes.
+
+[image: wiki:Tent | A tent]
+
+## Winter
+The colonies lasted through the Colorado winter of 1913 and 1914. Imagine the cold, the iron stoves and the sense of waiting. The union provided support, but resources were limited.
+QUIZ:
+Q: What were tent colonies?
+- Hotels for visiting officials
+* Camps where evicted strikers and their families lived
+- Army barracks
+- Storage buildings
+WHY: Evicted miners moved into tents on union-leased land.
+Q: Which colony was the largest?
+- Forbes
+- Walsenburg
+* Ludlow
+- Berwind
+WHY: Ludlow held about 1,200 people.
+Q: What did the tents sit on?
+- Stone floors
+- Dirt only
+* Wood platforms
+- Ice
+WHY: They were on wood platforms with iron stoves.
+Q: Why did families dig pits beneath tents?
+- To store coal
+* To hide during gunfire
+- To plant gardens
+- To bury waste
+WHY: Pits were hiding places during attacks.
+Q: What did archaeology suggest about the strikers' food?
+- They ate only what the company gave them
+* They ate low-quality cuts of meat and also bought national name-brand goods
+- They had no food
+- They ate only fish
+WHY: This is what the University of Denver project reported.
+HOMEWORK:
+- Write an essay on what a tent colony shows about how the strikers saw themselves.
+- Describe a day in the colony from a child's point of view, using only details supported by this lesson. Mark any details you invented.
+- Explain what it means that a colony was "planned and built to impede direct observation by outsiders."
+SOURCES:
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- University of Denver: Ludlow Massacre Archaeological Project | https://www.du.edu/news/ludlow-massacre-archaeological-project-celebrates-20th-anniversary
+- Wikipedia: Louis Tikas | https://en.wikipedia.org/wiki/Louis_Tikas
+
+=== LESSON 6 | Foundations | The violence builds | 10
+IMAGE: wiki:Baldwin-Felts Detective Agency
+TEXT:
+## Before Ludlow
+Violence began before the strike. On August 16, 1913, Baldwin-Felts detectives killed UMWA organizer Gerald Liappiat. Between 40 and 75 Baldwin-Felts men were deputized as sheriffs, which gave private company agents legal power.
+
+## The Death Special
+During the strike the company built an armored car, nicknamed the **Death Special**, at its plant in Pueblo. Strikers saw it as a symbol of the company's willingness to use force.
+
+## The Guard arrives
+On October 28, 1913, Governor Elias M. Ammons called in the Colorado National Guard. Adjutant General John Chase led it. Chase had served in the Cripple Creek strike ten years earlier. Over the following months the Guard arrested strikers and union leaders, including Mother Jones.
+
+## Forbes
+On March 10, 1914, the Forbes tent colony was destroyed while its residents were at the funeral of two infants. The destruction followed the discovery of a replacement worker's body.
+
+> Key idea: By April 1914 the line between the state's forces and the company's guards had blurred, which is why many strikers did not trust the Guard.
+
+[image: wiki:Machine gun | A machine gun]
+
+## Troop A
+Many Guardsmen in southern Colorado, known as **Troop A**, were CF&I and Baldwin-Felts guards who had been given Guard uniforms. So the force camped near Ludlow was partly made up of people the strikers already feared.
+QUIZ:
+Q: Who was killed on August 16, 1913?
+- Louis Tikas
+* UMWA organizer Gerald Liappiat
+- Mother Jones
+- John Chase
+WHY: Baldwin-Felts detectives killed him before the strike began.
+Q: What was the Death Special?
+- A train
+- A union newspaper
+* An armored car built by the company
+- A protest song
+WHY: It was built at the company's Pueblo plant.
+Q: Who called in the Colorado National Guard on October 28, 1913?
+- Woodrow Wilson
+* Governor Elias M. Ammons
+- Mother Jones
+- John D. Rockefeller Jr.
+WHY: The governor ordered the Guard to the coalfields.
+Q: What happened at Forbes on March 10, 1914?
+- A union meeting
+* The tent colony was destroyed while residents attended an infants' funeral
+- Mother Jones was freed
+- Federal troops arrived
+WHY: The destruction followed the discovery of a replacement worker's body.
+Q: What was Troop A?
+- The union's guard
+* A Guard group that included CF&I and Baldwin-Felts guards in Guard uniforms
+- A group of federal soldiers
+- A Colorado school
+WHY: Many members were company guards given Guard uniforms.
+HOMEWORK:
+- Write an essay on why it matters when private guards are given government power.
+- Create a timeline for August 1913 to March 1914 with at least five dated events.
+- Explain how strikers might have felt when they learned a Guard unit included company guards.
+SOURCES:
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- Wikipedia: Colorado Coalfield War | https://en.wikipedia.org/wiki/Colorado_Coalfield_War
+
+=== LESSON 7 | Foundations | April 20, 1914 | 10
+IMAGE: wiki:Ludlow massacre
+TEXT:
+## Morning
+April 20, 1914, was the day after Greek Orthodox Easter, a holy day for many of the Greek families at Ludlow. Guardsmen demanded the release of a man they said was being held in the camp. Camp leader Louis Tikas went to meet Major Patrick J. Hamrock at the Ludlow train station.
+
+## The attack begins
+During the meeting, the militia set up a machine gun on a ridge known as Water Tank Hill. Fighting began, and hundreds of people in the camp ran for cover.
+
+The fighting lasted all day. At dusk a freight train stopped in front of the machine gun, which let many residents escape to the nearby hills.
+
+## The fire
+From about 7 p.m. the camp burned. The tents, with their wooden platforms, burned quickly.
+
+> Key idea: Many witnesses and later historians describe an assault on a civilian camp, not a battle between equals. The Guard's officers and the strikers told very different stories at the time.
+
+## Tikas
+Louis Tikas stayed in the camp. Lt. Karl Linderfelt struck him with a rifle butt. Tikas was later found dead, shot in the back, with two other men.
+
+[image: wiki:Freight train | A freight train]
+
+## The bodies
+The bodies lay by the railroad tracks for three days. Rev. John O. Ferris of Trinidad was among the few pastors permitted to search for and bury victims.
+QUIZ:
+Q: What was special about April 20, 1914 for many Greek families?
+- It was a national holiday
+* It was the day after Greek Orthodox Easter
+- It was payday
+- It was the first day of the strike
+WHY: Easter fell the day before, according to sources.
+Q: Where did the militia set up a machine gun?
+- In the train station
+* On a ridge called Water Tank Hill
+- In the church
+- At the mine
+WHY: The gun was on Water Tank Hill overlooking the camp.
+Q: What helped many residents escape at dusk?
+- The fire
+* A freight train that stopped in front of the machine gun
+- A snowstorm
+- A flood
+WHY: The train blocked the gun's line of fire.
+Q: What happened to Louis Tikas?
+- He escaped to Denver
+* He was struck by Lt. Linderfelt and later found dead, shot in the back
+- He surrendered peacefully
+- He became a governor
+WHY: He and two other men were found shot dead.
+Q: How long did bodies lie by the tracks?
+- One hour
+- One night
+* Three days
+- One month
+WHY: Sources say the bodies lay by the tracks for three days.
+HOMEWORK:
+- Write an essay on how the same day could produce very different accounts. Use April 20 as your example.
+- Make an hour-by-hour timeline of April 20 using the lesson, and mark what you do not know.
+- Explain the role of the train in the escape. What does it show about how much of the day depended on chance?
+SOURCES:
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- Wikipedia: Louis Tikas | https://en.wikipedia.org/wiki/Louis_Tikas
+- National Park Service: War in the Coalfields | https://home.nps.gov/articles/000/war-in-the-coalfields-the-ludlow-massacre-and-its-impact-on-the-eight-hour-workday.htm
+
+=== LESSON 8 | Going deeper | The pit, the dead and Louis Tikas | 10
+IMAGE: wiki:Trinidad, Colorado
+TEXT:
+## The pit
+Four women and 11 children hid in a pit beneath a tent. When the tent above caught fire, two of the women and all the children suffocated. This accounts for most of the children's deaths at Ludlow.
+
+## Who died
+Counts differ. Contemporary reports listed about 20 dead, including 12 children and 8 adults. Modern estimates give at least 19 civilians, plus at least five strikers. The National Park Service says 21, including 11 children. Most accounts agree on the core facts: a camp burned, children died in a pit and several men were killed.
+
+On the militia side, only one Guardsman, Private Martin, is confirmed dead.
+
+> Key idea: Different sources can give different numbers. The differences show how hard it was to count in a chaotic event, and how much each side wanted its version believed.
+
+## Louis Tikas
+Louis Tikas was born Elias Anastasios Spantidakis in Loutra, Crete, on March 13, 1886. He emigrated to the United States in 1906 and filed citizenship papers in 1910. In 1910 he also led a walkout of 63 Greek workers at Frederick, Colorado. He was killed at Ludlow on April 20, 1914, aged 28.
+
+A statue of Tikas was dedicated in Trinidad, Colorado, on June 23, 2018.
+
+[image: wiki:Crete | Crete, the island where Tikas was born]
+
+## Why individual stories matter
+It is easy to remember Ludlow as a number. Naming people such as Tikas helps keep in view that the dead had lives and histories.
+QUIZ:
+Q: What happened in the pit?
+- Miners stored weapons
+* Two women and all the children who hid there suffocated when the tent above burned
+- The union held meetings
+- Militia hid from fire
+WHY: Four women and 11 children hid there. Two women and all the children died.
+Q: Which count does the National Park Service give?
+- 5
+- 55
+* 21, including 11 children
+- 199
+WHY: NPS gives 21 including 11 children. Others give slightly different counts.
+Q: How many Guardsmen are confirmed dead?
+- Four
+- Twenty
+* One, Private Martin
+- None
+WHY: Only Private Martin is confirmed.
+Q: Where was Louis Tikas born?
+- Athens
+* Crete
+- Denver
+- Trinidad
+WHY: He was born in Loutra, Crete, in 1886.
+Q: What did Tikas do in 1910?
+- He became governor
+* He led a walkout of 63 Greek workers at Frederick, Colorado
+- He left Colorado
+- He joined the Guard
+WHY: He was already a leader among Greek workers by then.
+HOMEWORK:
+- Write an essay on why the number of dead is hard to settle and why it matters.
+- Write a short biography of Louis Tikas in your own words and mark the three facts you think matter most.
+- Explain why naming individuals matters when remembering large events.
+SOURCES:
+- Wikipedia: Louis Tikas | https://en.wikipedia.org/wiki/Louis_Tikas
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- National Park Service: War in the Coalfields | https://home.nps.gov/articles/000/war-in-the-coalfields-the-ludlow-massacre-and-its-impact-on-the-eight-hour-workday.htm
+
+=== LESSON 9 | Going deeper | The Ten Days' War, federal troops and the courts | 10
+IMAGE: wiki:Colorado Army National Guard
+TEXT:
+## Fury
+News of Ludlow spread quickly. Fighting spread across the southern coalfields in what is called the **Ten Days' War**, from April 20 to 30, 1914. At least 50 people died.
+
+## Women at the Capitol
+On April 25, 1914, women staged a sit-in at the Colorado state Capitol.
+
+## Federal troops
+President Woodrow Wilson ordered federal troops to Colorado. Federal intervention began on April 29, 1914. Another source says Wilson ordered units on April 28, with troops arriving around April 30. Federal troops withdrew by January 10, 1915.
+
+> Key idea: The federal government stopped the open fighting, but it did not settle the strike.
+
+[image: wiki:Insurrection Act of 1807 | The Insurrection Act of 1807]
+
+## The strike ends
+The UMWA ended the strike on December 10, 1914, because it was out of money. The union was not recognized.
+
+## Trials
+Authorities arrested 408 strikers, and 332 were indicted for murder. Only the strike leader John R. Lawson was convicted, in 1915, and the Colorado Supreme Court overturned the conviction in 1917. Twenty-two Guardsmen were court-martialed. Lt. Karl Linderfelt was found responsible for the deaths of Tikas and others, but he and all the others were acquitted.
+QUIZ:
+Q: What was the Ten Days' War?
+- A 1913 election
+* Fighting across the coalfields after Ludlow
+- A trial
+- A railroad strike
+WHY: It followed Ludlow and ran April 20 to 30, 1914.
+Q: Who sent federal troops?
+- Governor Ammons
+* President Woodrow Wilson
+- Mother Jones
+- John Chase
+WHY: Wilson ordered troops to Colorado.
+Q: When did the strike end?
+- April 20, 1914
+- April 30, 1914
+* December 10, 1914
+- January 10, 1915
+WHY: It ended on December 10, 1914, when the union ran out of money.
+Q: What happened to the union's main demand for recognition?
+- It was granted
+* It was not granted
+- It was granted in Denver
+- It was granted by Rockefeller
+WHY: The union was not recognized.
+Q: What happened to Lt. Karl Linderfelt at court-martial?
+- He was hanged
+* He was found responsible for deaths but acquitted
+- He was sent to Washington
+- He was promoted
+WHY: He and all the others were acquitted.
+HOMEWORK:
+- Write an essay on why Ludlow led to more fighting rather than less.
+- Compare the trials of the strikers and of the Guardsmen. Use numbers from the lesson.
+- Explain why a strike can end even when the strikers' demands are not met.
+SOURCES:
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- Wikipedia: Colorado Coalfield War | https://en.wikipedia.org/wiki/Colorado_Coalfield_War
+
+=== LESSON 10 | Going deeper | Rockefeller and the Colorado Industrial Plan | 10
+IMAGE: wiki:Public relations
+TEXT:
+## A public relations crisis
+After Ludlow, John D. Rockefeller Jr. faced fierce criticism. He had not been in Colorado, but he ran the company that employed the guards. Rockefeller was quoted as saying his conscience would acquit him.
+
+## Ivy Lee
+Rockefeller took advice from the public relations expert **Ivy Lee**, who advised him to visit Colorado.
+
+## Mackenzie King and the plan
+In June 1914 Rockefeller hired W. L. Mackenzie King, who later became prime minister of Canada. King's work led to the **Colorado Industrial Plan**, also called the Colorado Industrial Representation Plan. It was a company union, a body for worker representation that the company created and controlled.
+
+> Key idea: The plan gave workers a voice, but only through a body the company created. The UMWA had not won recognition.
+
+[image: wiki:Company union | A company union]
+
+## Two views
+Supporters call the plan an improvement. Critics call it a way to keep an independent union out. Both views have evidence. Read the plan's goals and its limits side by side.
+
+## What to notice
+Compare what each side wanted. The union wanted to bargain as an independent organization. The company offered a plan it designed. That difference, not just money, shaped the dispute.
+QUIZ:
+Q: Whom did Rockefeller take advice from on public relations?
+- Mother Jones
+* Ivy Lee
+- Frank Walsh
+- Louis Tikas
+WHY: Lee advised him to visit Colorado.
+Q: Who designed the reform plan?
+- Woodrow Wilson
+* W. L. Mackenzie King
+- Elias Ammons
+- Karl Linderfelt
+WHY: King later became Canada's prime minister.
+Q: What was the Colorado Industrial Plan?
+- A railroad schedule
+* A company union for worker representation
+- A union contract
+- A Guard plan
+WHY: The company created and controlled it.
+Q: What did the plan not give the strikers?
+- A voice of any kind
+* Recognition of the UMWA
+- Any representation at all
+- A visit from Rockefeller
+WHY: The union remained unrecognized.
+Q: Why do critics doubt the plan?
+- It cost too much
+* They say it kept an independent union out
+- It was too short
+- It was in French
+WHY: A company union can limit workers' independent power.
+HOMEWORK:
+- Write an essay on whether a company union can truly represent workers.
+- Write a letter from a miner to Rockefeller Jr. in 1914 using facts from this course.
+- Explain why public relations became important to big companies.
+SOURCES:
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- Wikipedia: Colorado Coalfield War | https://en.wikipedia.org/wiki/Colorado_Coalfield_War
+
+=== LESSON 11 | Going deeper | Washington investigates | 10
+IMAGE: wiki:Commission on Industrial Relations
+TEXT:
+## Congress
+Public outcry led to congressional investigation. The House Committee on Mines and Mining issued its report in 1915. According to the National Park Service, it helped promote child labor laws and the eight-hour workday.
+
+## The Commission on Industrial Relations
+Congress created the Commission on Industrial Relations by an act in August 1912 (one page also gives April 1912). Frank P. Walsh chaired it, and it had nine commissioners. The commission held 154 days of hearings from 1913 to 1915, filed its findings on April 23, 1915, and published its report in 1916 in eleven volumes.
+
+The commission described the struggle in Colorado as primarily a struggle against arbitrary power.
+
+## Rockefeller questioned
+Walsh questioned John D. Rockefeller Jr. over three days. The testimony received national attention.
+
+> Key idea: The commission collected testimony and made recommendations. Its influence depended on Congress and the public.
+
+[image: wiki:United States Congress | The United States Congress]
+
+## Did it work?
+Historians disagree. Some credit the commission with helping to bring about federal labor measures such as the Adamson Act. Others say its influence has been exaggerated.
+
+## A skill
+When historians disagree about influence, ask what they are measuring. A law passed after a report is not proof the report caused it. Look for evidence of who read it and who cited it.
+QUIZ:
+Q: Who chaired the Commission on Industrial Relations?
+- Mother Jones
+* Frank P. Walsh
+- Ivy Lee
+- John Chase
+WHY: Walsh was the chair.
+Q: How many days of hearings did the commission hold?
+- 10
+- 54
+* 154
+- 1,154
+WHY: It held 154 days of hearings.
+Q: What did the House committee's 1915 report help promote, according to the National Park Service?
+- Coal exports
+* Child labor laws and the eight-hour workday
+- A new Guard
+- Company towns
+WHY: The National Park Service says so.
+Q: Which statement is accurate?
+- Historians all agree the commission changed everything
+* Historians disagree about how much influence it had
+- The commission passed laws
+- It had one member
+WHY: Views range from strong influence to exaggeration.
+Q: Why is a law passed after a report not proof of influence?
+- Laws are never passed after reports
+* Other causes may explain the law
+- Reports are secret
+- Laws are random
+WHY: Causation needs evidence beyond timing.
+HOMEWORK:
+- Write an essay on why a government investigation might matter even if it does not pass laws.
+- Imagine you are Walsh. List ten questions you would ask Rockefeller Jr.
+- Explain the difference between correlation and causation using the commission as an example.
+SOURCES:
+- Wikipedia: Commission on Industrial Relations | https://en.wikipedia.org/wiki/Commission_on_Industrial_Relations
+- National Park Service: War in the Coalfields | https://home.nps.gov/articles/000/war-in-the-coalfields-the-ludlow-massacre-and-its-impact-on-the-eight-hour-workday.htm
+
+=== LESSON 12 | Putting it to use | Comparing accounts: the numbers that do not agree | 15
+IMAGE: wiki:Ludlow massacre
+TEXT:
+## The exercise
+This lesson is a skills exercise. You will compare several accounts of Ludlow and decide how to handle the disagreements. You need a pencil and a page of notebook paper.
+
+## The sources and their numbers
+- The National Park Service: 21 dead, including 11 children.
+- Wikipedia's summary of contemporary reports: about 20 dead, 12 children and 8 adults.
+- Wikipedia's modern estimate: at least 19 civilians plus at least five strikers.
+- The University of Denver archaeology project: about two dozen killed.
+- A 1914 article in the magazine *Mother Earth* by Julia May Courtney: 55 women and children.
+
+## Draw a table
+Make a table with these columns: source, number, who wrote it, when, what they wanted.
+
+## Ask questions
+- Is the number a count of the dead at Ludlow only, or does it include the Ten Days' War?
+- Does it count children only, women and children, or all deaths?
+- Was it written to inform or to persuade?
+- Is the source recent, or from 1914?
+
+> Key idea: When sources disagree, do not just choose the one you like. Work out why they differ.
+
+## A fair way to write it
+You can say: "Sources give figures from about 19 to about 24 dead for the attack, with the National Park Service listing 21. A 1914 magazine article claimed 55 women and children." This is accurate and cautious.
+
+[image: wiki:Historical method | Historical method]
+
+## An official account
+The board of officers headed by Edward J. Boughton issued a report on May 2, 1914. It was written by officers connected to the Guard, so read it knowing who wrote it and what they stood to gain or lose.
+QUIZ:
+Q: Which source gives 21 dead including 11 children?
+- The 1914 magazine article
+* The National Park Service
+- The Boughton board
+- A novel
+WHY: NPS gives 21, 11 of them children.
+Q: Why might a total of 55 or more not match a count of 21?
+- The total may include different people or events
+- The total may come from a persuasive piece
+- Counts may differ in what they include
+* All of these could be reasons
+WHY: Always check what is being counted and why.
+Q: What is a careful way to summarize?
+- Pick the largest number
+- Pick the smallest number
+* Give a range and say which source gives which number
+- Ignore the numbers
+WHY: A range with sources is accurate.
+Q: Which question helps judge a source?
+- How long is it?
+* Was it written to inform or to persuade?
+- Is it pretty?
+- Is it online?
+WHY: Purpose affects what a source includes.
+Q: Why read the Boughton board report carefully?
+- It is unreadable
+* It was written by officers connected to the Guard
+- It was written by the union
+- It was written by children
+WHY: Authorship affects what a document emphasizes.
+HOMEWORK:
+- Write a short paragraph that summarizes the death toll at Ludlow in two careful sentences, naming your sources.
+- Fill in the table from the lesson on notebook paper and circle the number you trust most. Explain why.
+- Choose another historical event with disputed numbers and write how you would handle it.
+SOURCES:
+- National Park Service: War in the Coalfields | https://home.nps.gov/articles/000/war-in-the-coalfields-the-ludlow-massacre-and-its-impact-on-the-eight-hour-workday.htm
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- University of Denver: Ludlow Massacre Archaeological Project | https://www.du.edu/news/ludlow-massacre-archaeological-project-celebrates-20th-anniversary
+
+=== LESSON 13 | Putting it to use | Reading a site: the archaeology of Ludlow | 10
+IMAGE: wiki:Ludlow Tent Colony Site
+TEXT:
+## Why dig up a tent camp?
+Archaeologists can compare what written accounts say with what lies in the ground. The Ludlow Massacre Archaeological Project ran from 1997 to 2004, with Dean Saitta and Philip Duke as co-principal investigators. It surveyed, mapped and excavated Ludlow and the nearby mining town of Berwind. It received nearly $1 million from the Colorado State Historic Fund.
+
+## What they tested
+The researchers asked whether the colony was heavily armed and fortified, as some official accounts claimed.
+
+## What they found
+- Excavated ammunition and ground-penetrating radar searches for rifle pits suggested the strikers were not heavily armed and the camp was not heavily fortified.
+- No mass graves of unreported victims were found.
+- The strikers' diet included low-quality cuts of meat and price-regulated, national name-brand goods.
+- The colony was planned and built to impede direct observation by outsiders.
+
+> Key idea: Archaeology can test claims in documents. Here it contradicted some official accounts.
+
+## Landmark
+The site became a National Historic Landmark in 2009.
+
+[image: wiki:Archaeology | Archaeology]
+
+## Limits
+Archaeology cannot tell us everything. It cannot say who fired first, and it cannot name people from a shell casing. It gives clues to combine with documents.
+QUIZ:
+Q: Who were the co-principal investigators of the Ludlow Massacre Archaeological Project?
+- Mother Jones and Frank Walsh
+* Dean Saitta and Philip Duke
+- Ivy Lee and John Chase
+- Louis Tikas and John Lawson
+WHY: Saitta and Duke co-led the project.
+Q: What years did field work run?
+- 1913 to 1914
+- 1950 to 1960
+* 1997 to 2004
+- 2010 to 2020
+WHY: The project ran from 1997 to 2004.
+Q: What did the evidence suggest about the strikers' weapons?
+- They were heavily armed
+* They were not heavily armed and the camp was not heavily fortified
+- They had artillery
+- They had none at all
+WHY: Ammunition and radar searches did not show a fortress.
+Q: Were mass graves of unreported victims found?
+- Yes
+* No
+- Yes, in Berwind
+- They were not searched for
+WHY: The project reports there were none.
+Q: What can archaeology not do well?
+- Show where a camp stood
+* Say who fired first
+- Find ammunition
+- Map a site
+WHY: Physical evidence cannot settle intent or order of events.
+HOMEWORK:
+- Write an essay on how physical evidence and written accounts can check each other.
+- Draw a sketch of how a team might survey a tent colony.
+- Explain in your own words why a site that has not been built over is valuable to researchers.
+SOURCES:
+- University of Denver: Ludlow Massacre Archaeological Project | https://www.du.edu/news/ludlow-massacre-archaeological-project-celebrates-20th-anniversary
+- History Colorado: Ludlow Tent Colony Site | https://www.historycolorado.org/node/7534
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+
+=== LESSON 14 | Looking back | Monument and memory | 10
+IMAGE: wiki:Ludlow Monument
+TEXT:
+## The site
+The UMWA bought the tent colony site in 1916. In 1918 it put up the **Ludlow Monument**, a granite memorial made by the Jones Brothers Company of Barre, Vermont.
+
+## Vandalism and repair
+On May 7, 2003, vandals beheaded the male statue and removed an arm from the female statue. The repaired monument was unveiled on June 5, 2005.
+
+## Recognition
+The site was listed on the National Register of Historic Places in 1985 and was designated a National Historic Landmark on January 16, 2009. It was dedicated on June 28, 2009. The landmark parcel is 40 acres. In 2024 the National Park Service awarded a grant for restoration work at the site.
+
+> Key idea: Memory is made, not just kept. People chose to buy the land, build a monument, repair it and officially recognize the site.
+
+[image: wiki:National Historic Landmark | National Historic Landmark]
+
+## Books, verse and opera
+The historian Howard Zinn described Ludlow as "the culminating act" of one of the most violent struggles between corporate power and labor in American history. George McGovern's study was published in 1972 as *The Great Coalfield War*. David Mason wrote the verse novel *Ludlow* in 2007, and Lori Laitman wrote an opera based on it. On April 19, 2013, Governor John Hickenlooper signed an order creating the Ludlow Centennial Commemoration Commission.
+
+## Not everyone tells it the same way
+Interpretations differ. Reading several viewpoints is part of understanding.
+QUIZ:
+Q: When was the Ludlow Monument erected?
+- 1914
+* 1918
+- 1985
+- 2009
+WHY: The UMWA put it up in 1918.
+Q: What happened on May 7, 2003?
+- The monument was dedicated
+* Vandals damaged two statues
+- The site was sold
+- The strike ended
+WHY: One statue was beheaded and the other lost an arm.
+Q: When was the site designated a National Historic Landmark?
+- 1916
+- 1985
+* January 16, 2009
+- 2014
+WHY: It was designated January 16, 2009.
+Q: Who wrote The Great Coalfield War?
+- Howard Zinn
+* George McGovern
+- David Mason
+- Lori Laitman
+WHY: McGovern's study was published in 1972.
+Q: What does "memory is made, not just kept" mean?
+- Monuments appear by themselves
+* People choose what to preserve and how to mark it
+- Memory is always accurate
+- Only governments remember
+WHY: Memorials reflect decisions by people.
+HOMEWORK:
+- Write an essay on what a monument says and what it leaves out.
+- Design your own memorial for Ludlow in words or a sketch. Explain every choice.
+- Choose one book, poem or opera mentioned in this lesson and list the questions you would ask about how it tells the story.
+SOURCES:
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre
+- History Colorado: Ludlow Tent Colony Site | https://www.historycolorado.org/node/7534
+- CPR: Ludlow Massacre site receives restoration grant | https://cpr.org/2024/07/16/ludlow-massacre-site-receives-restoration-grant-national-park-service
+
+=== LESSON 15 | Looking back | What changed and what did not | 10
+IMAGE: wiki:Colorado Coalfield War
+TEXT:
+## What did not change right away
+The strikers did not win. The UMWA ended the strike on December 10, 1914, without recognition. The union spent about $870,000, CF&I lost about $1.6 million, and the Associated Press estimated the total cost at $18 million.
+
+## What did change
+- **Investigations:** Congress and a national commission examined labor conditions in public.
+- **Laws and ideas:** The House report of 1915 helped build support for child labor laws and the eight-hour workday, according to the National Park Service.
+- **Company practice:** The Colorado Industrial Plan became a model of company-run employee representation.
+- **Public attention:** Ludlow made industrial conflict a national issue.
+
+> Key idea: Ludlow changed attitudes and fed later reforms, but not by a single, direct line. The strike itself was lost.
+
+## The debate
+Historians still discuss how much Ludlow changed American labor relations. The honest summary: it was one important event among several.
+
+[image: wiki:United Mine Workers | United Mine Workers]
+
+## What you now know
+You can explain the causes of the strike, the tent colonies, the attack, the fighting that followed, the investigations and the monument. You also know that numbers and interpretations vary, and how to handle that.
+QUIZ:
+Q: What was the result of the strike?
+- The union won recognition
+* The union ended it in December 1914 without recognition
+- Rockefeller left Colorado
+- The strike continues
+WHY: The UMWA ended the strike on December 10, 1914.
+Q: What helped build support for child labor laws and the eight-hour workday, according to NPS?
+- A Rockefeller speech
+* The House committee's 1915 report
+- The monument
+- A film
+WHY: The National Park Service says the report did.
+Q: Which is an example of a change in company practice?
+- The Guard was abolished
+* The Colorado Industrial Plan
+- The mines closed
+- The company moved to New York
+WHY: It created a company union for worker representation.
+Q: What is a fair statement about Ludlow's influence?
+- It single-handedly changed all labor law
+* It was one important event among several that shaped reform
+- It had no effect
+- It was only a local story
+WHY: Historians point to many causes.
+Q: What did this course teach about sources?
+- Always pick one
+* Numbers and interpretations differ, and you must compare them
+- Ignore archaeology
+- Trust only newspapers
+WHY: Throughout the course, sources disagreed.
+HOMEWORK:
+- Write a final essay answering: was Ludlow a turning point in American labor history? Use at least four facts from the course.
+- Write a one-page letter to a student in 2114 about what they should know about Ludlow.
+- Choose one question that remains unanswered and describe how you would research it.
+SOURCES:
+- National Park Service: War in the Coalfields | https://home.nps.gov/articles/000/war-in-the-coalfields-the-ludlow-massacre-and-its-impact-on-the-eight-hour-workday.htm
+- Wikipedia: Colorado Coalfield War | https://en.wikipedia.org/wiki/Colorado_Coalfield_War
+- Wikipedia: Ludlow massacre | https://en.wikipedia.org/wiki/Ludlow_massacre

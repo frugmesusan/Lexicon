@@ -1,0 +1,967 @@
+TOPIC: The Gilded Age: Fortunes, Wages and the Progressive Response
+ID: gilded-age-progressive-laws
+REV: 1
+IMAGE: wiki:Standard Oil
+ABOUT: In the late 1800s a few American fortunes grew larger than anything seen before, while most workers earned very little and worked very long hours. This course looks at how big the tycoons got compared with ordinary people, how the economy worked, and the Progressive Era laws that tried to ease the problem. It ends by comparing then and now.
+OUTLINE:
+1 | Overview | What the Gilded Age and Progressive Era were
+2 | Overview | How big the fortunes got
+3 | Overview | How ordinary workers lived
+4 | Foundations | How the economy worked
+5 | Foundations | Money, tariffs and panics
+6 | Foundations | Workers push back
+7 | Foundations | Corruption, muckrakers and the call for reform
+8 | Going deeper | The first laws: railroads and trusts
+9 | Going deeper | Roosevelt and the laws of 1906
+10 | Going deeper | Money and taxes: the income tax and the Federal Reserve
+11 | Going deeper | Antitrust round two: the Clayton and FTC Acts
+12 | Putting it to use | Courts and workers: Lochner, Muller and workers' compensation
+13 | Putting it to use | The Triangle fire and child labor
+14 | Looking back | Who was left out
+15 | Looking back | Then and now
+
+=== LESSON 1 | Overview | What the Gilded Age and Progressive Era were | 10
+IMAGE: wiki:Gilded Age
+TEXT:
+## Two names, one story
+The **Gilded Age** is the name given to the decades after the Civil War when American industry, railroads and cities grew very fast. Mark Twain and Charles Dudley Warner gave the age its name with their 1873 novel *The Gilded Age: A Tale of Today*. Historians of the 1920s later applied the title to the whole period. "Gilded" means covered with a thin layer of gold, which hints that the shine on top may hide something else underneath.
+
+The **Progressive Era** is the reform period that followed and overlapped it. Wikipedia describes it as running from the 1890s to the 1920s, and as a response to industrialization, city growth, immigration, corruption and monopolies.
+
+> Key idea: Historians debate exactly when each era starts and ends. This course uses the years of the laws themselves, so you can see each date for yourself.
+
+## Three questions this course asks
+- **How big did the fortunes get, and how did that compare with the pay of ordinary people?** (Lessons 2 and 3)
+- **How did the economy work?** Railroads, factories, trusts, tariffs, gold and silver, and the panics. (Lessons 4 to 7)
+- **Which laws tried to ease the problem, and did they work?** (Lessons 8 to 14)
+
+Lesson 15 then compares that time with today, using the same kinds of numbers.
+
+## How to read the numbers
+Many figures in this period are estimates, and sources often disagree. Where they disagree, this course says so. That is part of the lesson, because a number you cannot trace to a source is a number you cannot trust.
+
+[image: wiki:Gilded Age | The Gilded Age]
+QUIZ:
+Q: Who gave the Gilded Age its name?
+- Theodore Roosevelt
+* Mark Twain and Charles Dudley Warner
+- Upton Sinclair
+- Andrew Carnegie
+WHY: Twain and Warner wrote the 1873 novel *The Gilded Age: A Tale of Today*. Later historians applied the name to the whole era.
+Q: What does "gilded" mean?
+- Made entirely of gold
+- Very old
+* Covered with a thin layer of gold
+- Taxed heavily
+WHY: Gilded means covered with a thin layer of gold, hinting that the shine may hide something else.
+Q: Which description of the Progressive Era does this lesson give?
+* A reform period from the 1890s to the 1920s
+- A period of war with Spain
+- A time with no new laws
+- The years before the Civil War
+WHY: Wikipedia describes the Progressive Era as a reform period from the 1890s to the 1920s.
+Q: What should you do when two sources give different numbers?
+- Choose the larger one
+* Say that they disagree and look for the source of each
+- Ignore both
+- Average them without checking
+WHY: This course treats disagreement as part of the lesson and asks you to trace each figure to its source.
+HOMEWORK:
+- In your notebook, copy the three questions from this lesson. Under each, write one thing you already think you know about it, so you can check yourself at the end.
+- Write one sentence of your own explaining why a thin layer of gold is a good picture for the Gilded Age.
+- List three things in your daily life that were not available to most Americans in 1873. Write one sentence on how you know.
+SOURCES:
+- Wikipedia, Gilded Age | https://en.wikipedia.org/wiki/Gilded_Age
+- Wikipedia, Progressive Era | https://en.wikipedia.org/wiki/Progressive_Era
+
+=== LESSON 2 | Overview | How big the fortunes got | 12
+IMAGE: wiki:Standard Oil
+TEXT:
+## John D. Rockefeller and Standard Oil
+Wikipedia says Standard Oil refined over 90 percent of American oil by the end of the 1870s. By 1911 it held about 70 percent of refined oil, but only 14 percent of the U.S. crude supply.
+
+Estimates of John D. Rockefeller's net worth:
+- About **$200 million** in a 1902 audit, roughly 1 percent of the U.S. economy, which was about $24 billion.
+- About **$900 million** in 1913, which Wikipedia gives as 2.3 percent of the economy.
+- About **$1.4 billion** at his death in 1937, largely held in family trusts. The New York Times obituary gave about $1.5 billion.
+
+Wikipedia calls all of these estimates. His giving was also large: about **$530 million** in total.
+
+## Andrew Carnegie and the steel sale
+In 1901 Carnegie Steel was sold to J. P. Morgan for **$303,450,000**, forming the basis of U.S. Steel. Carnegie's own share was **$225.64 million**, paid in 5 percent gold bonds. A Time magazine citation on the same page gives **$480 million** instead, and the page does not reconcile the two.
+
+Carnegie gave away about $350 million. In 1889 he wrote the essay later called "The Gospel of Wealth," arguing that the rich should use their wealth for society. He funded about 3,000 libraries, but only where local governments supplied land and operating money.
+
+> Key idea: Measuring a fortune against the size of the whole economy is more useful than comparing dollars across a century, because a dollar in 1913 bought a different amount than a dollar today.
+
+## Where sources disagree
+- Carnegie's giving: his own page says "nearly 90 percent" of his fortune, while the Gilded Age page says "over 90 percent."
+- Rockefeller's 1913 figure is described as 2.3 percent of GDP in the body and as one forty-fourth of GNP in a footnote. These are close but use different measures (GDP and GNP).
+
+[image: wiki:Standard Oil | Standard Oil]
+QUIZ:
+Q: What share of U.S. oil refining did Standard Oil hold by the end of the 1870s, according to Wikipedia?
+- About 10 percent
+- About 40 percent
+* Over 90 percent
+- Exactly half
+WHY: Wikipedia says Standard Oil refined over 90 percent of American oil by the end of the 1870s.
+Q: How much was Carnegie Steel sold for in 1901, according to the Carnegie page?
+- $3 million
+* $303,450,000
+- $5 billion
+- $30 million
+WHY: The page gives $303,450,000, and notes a conflicting $480 million figure from a Time citation.
+Q: Why compare a fortune with the size of the economy instead of comparing dollar amounts across a century?
+- Because the economy never changes
+* Because a dollar bought different amounts in different years
+- Because only the rich pay taxes
+- Because dollar amounts are never recorded
+WHY: Prices and wages change, so a share of the whole economy is a steadier yardstick than raw dollars.
+Q: How did Carnegie require libraries to be supported?
+- Carnegie paid all operating costs forever
+- Libraries were free to build anywhere
+* Local governments had to supply land and operating budgets
+- Only private clubs could own them
+WHY: The page says his method required local governments to supply land and operating budgets.
+HOMEWORK:
+- Copy the three Rockefeller net worth estimates into your notebook with their years. Next to each, write whether it is a share of the economy or a plain dollar figure.
+- Rockefeller's 1902 estimate was about $200 million and the economy was about $24 billion. Do the division by hand and write the percentage. Check it against the "roughly 1 percent" in the lesson.
+- Write two sentences on why the Carnegie sale price has two different figures, and what you would do to find out which is better supported.
+SOURCES:
+- Wikipedia, John D. Rockefeller | https://en.wikipedia.org/wiki/John_D._Rockefeller
+- Wikipedia, Andrew Carnegie | https://en.wikipedia.org/wiki/Andrew_Carnegie
+- Wikipedia, Gilded Age | https://en.wikipedia.org/wiki/Gilded_Age
+
+=== LESSON 3 | Overview | How ordinary workers lived | 12
+IMAGE: wiki:Great Railroad Strike of 1877
+TEXT:
+## Pay
+Sources give different pictures of wages:
+- Census figures show average industrial wages rising 48 percent, from **$380 in 1880 to $564 in 1890**.
+- Economist Clarence Long found non-farm incomes rising 53 percent from 1870 to 1900, from $375 to $573 in constant 1914 dollars.
+- Steve Fraser says most workers earned **under $800 a year** and worked about **60 hours a week**.
+- Real wage growth for 1860 to 1890 appears as 40 percent in one part of Wikipedia's Gilded Age page and 60 percent in another.
+
+So pay was rising, but it was low, and the sources do not agree on how fast it rose.
+
+## Danger and health
+In 1889 American railroads employed 704,000 men. About **20,000 were injured and 1,972 were killed**. Richard White estimates that a white ten-year-old boy in 1880 could expect to die at 48.
+
+## Conflict
+- The Great Railroad Strike of 1877 involved about 80,000 railroad workers, lasted 45 days and killed several hundred people.
+- There were about 37,000 strikes from 1881 to 1905.
+- The Knights of Labor peaked at about 700,000 members and fell below 100,000 by 1890.
+
+## Newcomers
+About 20 million immigrants arrived during the period, and farms tripled in number between 1860 and 1905.
+
+> Key idea: Wages rose and fortunes rose, but not at the same speed, and workers faced long hours and real risk of injury or death.
+
+## A comparison to try
+Carnegie's 1901 share of the steel sale ($225.64 million) divided by the 1890 average industrial wage ($564) gives about 400,000. The years differ, so this is a rough scale, not a measurement.
+
+[image: wiki:Great Railroad Strike of 1877 | The Great Railroad Strike of 1877]
+QUIZ:
+Q: According to census figures cited on the page, average industrial wages rose from $380 in 1880 to what in 1890?
+- $400
+- $800
+* $564
+- $1,000
+WHY: The census figures give $380 in 1880 and $564 in 1890, a 48 percent gain.
+Q: In 1889, about how many railroad workers were killed, according to the page?
+- 19
+* 1,972
+- 20,000
+- 704,000
+WHY: Of 704,000 railroad employees, about 20,000 were injured and 1,972 were killed.
+Q: How many strikes does the page say occurred from 1881 to 1905?
+- About 370
+- About 3,700
+* About 37,000
+- About 370,000
+WHY: The page gives about 37,000 strikes in that period.
+Q: What is the best way to describe the pay evidence?
+- All sources agree pay fell
+- All sources agree pay doubled
+* Pay rose, but sources disagree on how fast and wages stayed low
+- There is no pay evidence
+WHY: Several sources show gains of roughly 40 to 60 percent, but they disagree, and most workers earned little.
+Q: Why does the lesson call the Carnegie comparison a rough scale?
+- Because Carnegie never earned money
+* Because the two figures come from different years
+- Because wages are not counted
+- Because the sale never happened
+WHY: The sale was in 1901 and the wage is for 1890, so the comparison shows scale only.
+HOMEWORK:
+- In your notebook, divide 20,000 injuries by 704,000 railroad employees, and divide 1,972 deaths by the same number. Write both as percentages and say in one sentence what they mean.
+- List the three wage sources in this lesson (Census, Long, Fraser). Write what each measures and why they might differ.
+- Imagine you are a railroad worker in 1889. Write six sentences about one day, using only facts from this lesson.
+SOURCES:
+- Wikipedia, Gilded Age | https://en.wikipedia.org/wiki/Gilded_Age
+
+=== LESSON 4 | Foundations | How the economy worked | 12
+IMAGE: wiki:Union Pacific Railroad
+TEXT:
+## Railroads built the market
+The Gilded Age page reports that railway track grew **567 percent** from 1865 to 1898. In the same years output of coal rose 800 percent, wheat 256 percent and corn 222 percent. Railroad securities rose from $1.8 billion in 1860 to $10.6 billion in 1897. The page flags this last figure as needing clarification.
+
+Railroads connected farms, mines and factories to cities, and made large national companies possible.
+
+## Inventions and growth
+- About **500,000 patents** were issued from 1860 to 1890.
+- From 1869 to 1879 the economy grew about 6.8 percent a year, or about 4.5 percent per person.
+- In 1914 U.S. income per person was $377, compared with $244 in Britain and $184 in Germany.
+
+## Concentrated power
+In the oil business, Standard Oil came to refine over 90 percent of American oil. A **rebate** is a discount a railroad gives to a particular customer. The Interstate Commerce Act of 1887 made rebates illegal, and it also required railroads to publish their rates (Lesson 8).
+
+In 1886 the Supreme Court decided in the *Wabash* case that state laws regulating interstate railroads were unconstitutional under the Commerce Clause. That left a gap, and it helped push Congress to act in 1887, which Lesson 8 covers.
+
+> Key idea: The same railroads that built a national market also let a few companies grow so large that they could shape prices and crush rivals.
+
+## What this means for the poor
+About 20 million immigrants arrived during the era, and the farm population grew from 10 million to 31 million between 1860 and 1905. Workers who wanted a say in pay and hours often turned to unions (Lesson 6).
+
+[image: wiki:Union Pacific Railroad | Union Pacific Railroad]
+QUIZ:
+Q: By how much did railway track grow from 1865 to 1898, according to the Gilded Age page?
+- 56 percent
+* 567 percent
+- 5,670 percent
+- It did not grow
+WHY: The page gives a 567 percent increase in railway track from 1865 to 1898.
+Q: What is a rebate in this context?
+- A tax refund
+* A discount a railroad gives to a particular customer
+- A strike payment
+- A new railroad line
+WHY: The 1887 Interstate Commerce Act made rebates illegal.
+Q: What did the 1886 Wabash decision hold?
+- Railroads were illegal
+* State laws regulating interstate railroads were unconstitutional under the Commerce Clause
+- Workers could strike freely
+- Income was taxable
+WHY: Wabash left a gap in regulation and pushed Congress toward the 1887 act.
+Q: About how many patents were issued from 1860 to 1890?
+- 5,000
+- 50,000
+* 500,000
+- 5 million
+WHY: The page says about 500,000 patents were issued from 1860 to 1890.
+HOMEWORK:
+- Draw a simple chain in your notebook: farm or mine, railroad, factory, city. Add one arrow showing where a rebate would change the chain.
+- Calculate how many times larger U.S. income per person in 1914 ($377) was than Germany's ($184). Round to one decimal place.
+- In three sentences, explain how a national market could help both farmers and large companies. Use only facts from this lesson.
+SOURCES:
+- Wikipedia, Gilded Age | https://en.wikipedia.org/wiki/Gilded_Age
+- Wikipedia, Interstate Commerce Act of 1887 | https://en.wikipedia.org/wiki/Interstate_Commerce_Act_of_1887
+- Wikipedia, John D. Rockefeller | https://en.wikipedia.org/wiki/John_D._Rockefeller
+
+=== LESSON 5 | Foundations | Money, tariffs and panics | 12
+IMAGE: wiki:Panic of 1893
+TEXT:
+## Tariffs
+The Gilded Age page says Republicans favored high tariffs and Democrats favored low tariffs and free trade. A **tariff** is a tax on imported goods. When the Revenue Act of 1913 lowered rates, average import duties fell from about 40 percent to about 25 or 26 percent, the lowest since 1857. The sources give both figures.
+
+## Gold and silver
+Populists and William Jennings Bryan in 1896 backed a silver standard and opposed the gold standard. On July 9, 1896, Bryan gave his "Cross of Gold" speech at the Democratic convention in Chicago. He argued that farmers, miners and wage earners are business people as much as financiers. Republican William McKinley won the election, and the Gold Standard Act of 1900 formally adopted the gold standard.
+
+The page also describes falling prices for cotton and wheat and says farm protest grew in these years.
+
+## Panics
+The Gilded Age page says the Panics of 1873 and 1893 were nationwide depressions, each lasting several years, with high urban unemployment and low farm incomes.
+
+In 1893, the **Panic of 1893** began with railroad failures, including the Philadelphia and Reading, which went into receivership on February 20, 1893. More than 500 banks and more than 15,000 businesses failed. By February 1895 Treasury gold reserves had fallen to about $42 million, below the $100 million level required by the Resumption Act. The Treasury then arranged a gold loan through a syndicate that included J. P. Morgan's firm.
+
+## Disputed numbers
+Peak unemployment in the 1890s is disputed. The page gives a high estimate of 17 to 19 percent, while two national series peak at 18.4 percent (Lebergott, 1894) and 12.4 percent (Romer, 1897). The page also gives two different durations for the panic.
+
+> Key idea: Panics brought bank failures, business failures and unemployment. The Panic of 1907 was the main motivation for the Federal Reserve Act (Lesson 10).
+
+[image: wiki:Panic of 1893 | The Panic of 1893]
+QUIZ:
+Q: What is a tariff?
+* A tax on imported goods
+- A tax on wages
+- A kind of railroad rate
+- A bank loan
+WHY: A tariff is a tax on imported goods.
+Q: Which position did William Jennings Bryan take in 1896?
+- He backed the gold standard
+* He backed free silver and opposed the gold standard
+- He opposed all banks
+- He wanted no tariffs on anything
+WHY: Bryan backed silver and gave the Cross of Gold speech against the gold standard.
+Q: What did the Gold Standard Act of 1900 do?
+- Ended the gold standard
+* Formally adopted the gold standard
+- Created the income tax
+- Set the minimum wage
+WHY: The Cross of Gold page notes the Act formally adopted the gold standard after McKinley's win.
+Q: Why does the lesson call peak unemployment in the 1890s "disputed"?
+- No one measured unemployment
+* Different estimates range from about 12 to 19 percent
+- Everyone agreed it was zero
+- The panic never happened
+WHY: The page lists 17 to 19 percent as a high estimate, and two series peak at 18.4 and 12.4 percent.
+HOMEWORK:
+- In your notebook, make two columns headed Gold and Silver. Write who favored each in 1896 and one argument from the lesson.
+- Write the four 1893 numbers from this lesson (banks, businesses, gold reserve, required reserve) and what each tells you about the panic.
+- Explain in four sentences how a panic might affect a factory worker and a farmer differently.
+SOURCES:
+- Wikipedia, Panic of 1893 | https://en.wikipedia.org/wiki/Panic_of_1893
+- Wikipedia, Cross of Gold speech | https://en.wikipedia.org/wiki/Cross_of_Gold_speech
+- Wikipedia, Revenue Act of 1913 | https://en.wikipedia.org/wiki/Revenue_Act_of_1913
+- Wikipedia, Gilded Age | https://en.wikipedia.org/wiki/Gilded_Age
+
+=== LESSON 6 | Foundations | Workers push back | 12
+IMAGE: wiki:Haymarket affair
+TEXT:
+## Haymarket, 1886
+On May 4, 1886, a rally in Chicago's Haymarket Square supported the eight-hour workday. A bomb thrown at advancing police killed one officer, and police gunfire followed. Sources differ on the total: **seven police and at least four civilians** died, and dozens were wounded.
+
+Eight anarchists were tried for conspiracy. Only two had been at the square when the bomb exploded, and no one was proven to have thrown it. Seven were sentenced to death. Four were hanged on November 11, 1887. In 1893 Governor Altgeld pardoned the three survivors. Historians still disagree about the fairness of the trial and about who threw the bomb. The event later inspired International Workers' Day on May 1.
+
+## Homestead, 1892
+The Homestead conflict lasted 143 days. On July 6 a fight with Pinkerton agents killed ten men, seven strikers and three Pinkertons. Workers called it a **lockout**, not a strike. Henry Clay Frick led the response, and Carnegie was in Scotland.
+
+## Pullman, 1894
+Pullman cut wages 20 to 30 percent during the Panic of 1893 but did not lower rents or store prices. About 4,000 factory workers struck on May 11, 1894. The American Railway Union, led by Eugene V. Debs, then called a boycott of trains carrying Pullman cars. Federal judges issued an injunction, President Cleveland sent troops and Debs was sentenced to six months. Cleveland signed the law making Labor Day a federal holiday on June 28, 1894.
+
+## Numbers that disagree
+- Haymarket deaths: counts vary by source.
+- Pullman deaths: the infobox says about 70, and the text gives 30 in Chicago and about 40 elsewhere.
+- The Pullman boycott dates differ inside the same page (May 11 to July 20, or starting June 26).
+
+> Key idea: Large labor disputes in this era drew in courts, federal troops and Congress.
+
+[image: wiki:Haymarket affair | The Haymarket affair]
+QUIZ:
+Q: What did the Haymarket rally support?
+- Free silver
+- A national bank
+* The eight-hour workday
+- A tariff cut
+WHY: The May 4, 1886 rally in Chicago supported the eight-hour workday.
+Q: How many men were hanged for Haymarket?
+- Seven
+- Three
+* Four
+- None
+WHY: Seven were sentenced to death, and four were hanged on November 11, 1887.
+Q: What did workers call the Homestead conflict?
+* A lockout
+- A mutiny
+- A parade
+- A market
+WHY: Workers called Homestead a lockout, not a strike.
+Q: Who led the American Railway Union in the Pullman boycott?
+- Henry Clay Frick
+* Eugene V. Debs
+- Grover Cleveland
+- Andrew Carnegie
+WHY: Eugene V. Debs led the American Railway Union.
+Q: What date did Cleveland sign the law making Labor Day a federal holiday?
+- May 4, 1886
+- July 6, 1892
+* June 28, 1894
+- November 11, 1887
+WHY: Wikipedia gives June 28, 1894.
+HOMEWORK:
+- In your notebook, make a table with three rows (Haymarket, Homestead, Pullman) and columns for year, place, what workers wanted and one outcome.
+- Choose one number that sources disagree about in this lesson. Write both numbers and one reason they might differ.
+- Write six sentences from the point of view of a newspaper editor in 1894 explaining the Pullman boycott to readers. Use only facts from the lesson.
+SOURCES:
+- Wikipedia, Haymarket affair | https://en.wikipedia.org/wiki/Haymarket_affair
+- Wikipedia, Pullman Strike | https://en.wikipedia.org/wiki/Pullman_Strike
+- Wikipedia, Andrew Carnegie | https://en.wikipedia.org/wiki/Andrew_Carnegie
+
+=== LESSON 7 | Foundations | Corruption, muckrakers and the call for reform | 12
+IMAGE: wiki:The Jungle
+TEXT:
+## The spoils system and the Pendleton Act
+Under the spoils system, officeholders gave government jobs to political allies. After Charles Guiteau assassinated President James A. Garfield in 1881, reform gained momentum. President Chester A. Arthur signed the **Pendleton Civil Service Reform Act** on January 16, 1883. It required that most federal jobs be awarded by merit, allowed competitive exams and created the Civil Service Commission. Coverage began at about 10 percent of federal jobs, and by 1897 about 40 percent were protected.
+
+The vote counts differ in the same Wikipedia page: 39 to 5 in the Senate and 155 to 46 in the House in the infobox, and 38 to 5 and 155 to 47 in the body.
+
+## The muckrakers
+Journalists and writers exposed abuses:
+- **Ida Tarbell** wrote about Standard Oil.
+- **Upton Sinclair** published *The Jungle* in 1906. He said he aimed at the public's heart and hit its stomach by accident.
+- **Lincoln Steffens** wrote about corruption in city governments.
+
+## Reforms of how government works
+Oregon adopted the **initiative and referendum** in 1902, a **direct primary** in 1904 and the **recall** in 1908. The Seventeenth Amendment, which put the election of U.S. senators in the hands of voters, took effect April 8, 1913 when Connecticut became the 36th state to ratify. Reformers cited legislative corruption and deadlock. One example: in 1900 William A. Clark resigned after a Senate committee found he had bought votes in the Montana legislature. Critics argued the problem was exaggerated.
+
+## Hull House
+In 1889 Jane Addams and Ellen Gates Starr founded Hull House, a settlement house in Chicago.
+
+> Key idea: Progressive reformers believed that informed citizens and better rules could improve both government and daily life.
+
+[image: wiki:The Jungle | The Jungle]
+QUIZ:
+Q: What did the Pendleton Act of 1883 require for most federal jobs?
+- Payment by tariff
+- Selection by political allies
+* Selection by merit
+- Election by voters
+WHY: The Act required that most federal jobs be awarded on merit rather than political patronage.
+Q: Who wrote *The Jungle*?
+- Ida Tarbell
+* Upton Sinclair
+- Lincoln Steffens
+- Jane Addams
+WHY: Upton Sinclair published *The Jungle* in 1906.
+Q: What does the Seventeenth Amendment provide?
+- Women's suffrage
+- A national income tax
+* Direct election of U.S. senators
+- A federal bank
+WHY: The Seventeenth Amendment replaced selection by state legislatures with direct popular election.
+Q: Which state adopted the initiative and referendum in 1902?
+- Maine
+- Illinois
+* Oregon
+- New York
+WHY: Oregon adopted the initiative and referendum in 1902, a direct primary in 1904 and the recall in 1908.
+Q: What does the page show about the Pendleton Act's vote counts?
+- Everyone agrees on one exact count
+* Two sets of counts appear in the same page
+- No votes were taken
+- The vote was secret
+WHY: The infobox and the body of the page give slightly different counts.
+HOMEWORK:
+- In your notebook, write one sentence defining each: spoils system, muckraker, initiative, referendum, recall.
+- Pick one muckraker and write what they exposed and what law or change followed (use Lessons 8 and 9 for help).
+- Write four sentences arguing for or against letting voters, not legislatures, choose senators. Use at least one fact from this lesson.
+SOURCES:
+- Wikipedia, Pendleton Civil Service Reform Act | https://en.wikipedia.org/wiki/Pendleton_Civil_Service_Reform_Act
+- Wikipedia, Progressive Era | https://en.wikipedia.org/wiki/Progressive_Era
+- Wikipedia, Seventeenth Amendment | https://en.wikipedia.org/wiki/Seventeenth_Amendment_to_the_United_States_Constitution
+
+=== LESSON 8 | Going deeper | The first laws: railroads and trusts | 12
+IMAGE: wiki:Interstate Commerce Commission
+TEXT:
+## The Interstate Commerce Act, 1887
+President Grover Cleveland signed the Interstate Commerce Act on **February 4, 1887**. It created the Interstate Commerce Commission (ICC), the first independent regulatory agency in the United States. Its main rules:
+- Railroad rates had to be **reasonable and just**, though the government could not set specific rates.
+- Railroads had to **publish** their rates.
+- Discrimination between short-haul and long-haul rates was prohibited.
+- Rebates were made illegal.
+
+Its weaknesses showed quickly. The ICC covered only companies operating across state lines, and courts narrowed its authority. By 1906 the Supreme Court had ruled for a railroad in fifteen of sixteen cases. A 1897 ruling held that the 1887 Act gave the ICC no implied power to set rates.
+
+## The Sherman Antitrust Act, 1890
+President Benjamin Harrison signed the Sherman Antitrust Act on **July 2, 1890**. John Sherman of Ohio introduced it in the Senate. Wikipedia says the Senate passed it 52 to 1 on April 8, 1890, and the House passed it unanimously on June 20, 1890.
+
+- **Section 1** bans contracts, combinations and conspiracies in restraint of trade.
+- **Section 2** addresses monopolizing or attempting to monopolize trade.
+
+## How it was used
+- The first case holding that the Act applied to labor unions was *United States v. Workingmen's Amalgamated Council of New Orleans* (1893). In the Pullman case, government lawyers argued that the boycott violated the Act.
+- The Act was applied to unions until the 1930s. The Norris-La Guardia Act of 1932 exempted organized labor.
+- In 1904 the Supreme Court dissolved the Northern Securities company.
+- In 1911 the Court found Standard Oil of New Jersey in violation and ordered it split into **34 companies**.
+
+> Key idea: The first laws were broad and sometimes weak. Courts decided how much they could do, and early enforcement often fell on unions as well as companies.
+
+## Per se and rule of reason
+Some conduct, such as price-fixing among competitors, is illegal without further inquiry. Other conduct is judged by the **rule of reason**, which weighs the actual effect on competition.
+
+[image: wiki:Sherman Antitrust Act | The Sherman Antitrust Act]
+QUIZ:
+Q: What did the Interstate Commerce Act of 1887 create?
+- The Federal Reserve
+* The Interstate Commerce Commission
+- The income tax
+- The Civil Service Commission
+WHY: The Act created the ICC, the first independent U.S. regulatory agency.
+Q: When did Harrison sign the Sherman Antitrust Act?
+- February 4, 1887
+- January 16, 1883
+* July 2, 1890
+- October 15, 1914
+WHY: The Sherman Act was signed on July 2, 1890.
+Q: What does Section 1 of the Sherman Act ban?
+- Imports
+* Contracts, combinations and conspiracies in restraint of trade
+- Strikes of any kind
+- Income above a set amount
+WHY: Section 1 bans contracts, combinations and conspiracies in restraint of trade.
+Q: How many companies was Standard Oil split into in 1911?
+- 2
+- 7
+* 34
+- 100
+WHY: The Court ordered the trust split into 34 companies.
+Q: What problem did the ICC face in its early years?
+- It had too many members
+* Courts narrowed its authority
+- It had no rules to enforce
+- It was never created
+WHY: The Supreme Court ruled for railroads in fifteen of sixteen cases by 1906.
+HOMEWORK:
+- In your notebook, write the date, president, and main rule for each law: the Interstate Commerce Act and the Sherman Act.
+- Wikipedia gives the Senate vote as 52 to 1. Write one sentence explaining how you would check this number against a second source.
+- Write four sentences explaining why a law that covers "restraint of trade" might be hard to apply to a real company.
+SOURCES:
+- Wikipedia, Interstate Commerce Act of 1887 | https://en.wikipedia.org/wiki/Interstate_Commerce_Act_of_1887
+- Wikipedia, Sherman Antitrust Act | https://en.wikipedia.org/wiki/Sherman_Antitrust_Act
+- Wikipedia, Hepburn Act | https://en.wikipedia.org/wiki/Hepburn_Act
+- Wikipedia, Pullman Strike | https://en.wikipedia.org/wiki/Pullman_Strike
+
+=== LESSON 9 | Going deeper | Roosevelt and the laws of 1906 | 12
+IMAGE: wiki:The Jungle
+TEXT:
+## The Square Deal
+Theodore Roosevelt's **Square Deal** reflected three goals: conservation of natural resources, corporate law and consumer protection. He helped negotiate a compromise to end the coal strike of 1902, which threatened the nation's energy supply. The page says newspapers used "square deal" as early as 1871, and that Roosevelt used the phrase in 1899 and again in 1901. It also notes that conservative Republicans in Congress blocked his expanded agenda in his second term.
+
+## Three laws on June 29 and 30
+**June 29, 1906: the Hepburn Act.** It gave the ICC the power to set **maximum rates** under a just-and-reasonable standard and extended its reach to bridges, terminals, ferries, sleeping cars, express companies and oil pipelines. It passed with only three dissenting votes. Historians debate whether it harmed railroads.
+
+**June 30, 1906: the Federal Meat Inspection Act.** It required:
+- inspection of livestock before slaughter,
+- inspection of every carcass afterward,
+- sanitary standards for plants,
+- ongoing USDA inspection.
+
+It applied to plants doing business across state lines. The law was partly a response to *The Jungle*. The page says Sinclair meant to draw attention to working conditions, but readers were more alarmed about bad meat. Roosevelt commissioned the Neill-Reynolds report, whose investigators found conditions appalling. One historian cited on the page, Libecap, emphasizes that big packers backed a law that protected them against unsanitary local packers.
+
+**June 30, 1906: the Pure Food and Drug Act.** It took effect January 1, 1907. It banned interstate trade in adulterated or mislabeled food and drugs, and defined those terms for the first time. Chemist Harvey Wiley's "Poison Squad" trials tested preservatives on volunteers. Penalties were modest, and the law set no federal food standards. The 1938 Federal Food, Drug, and Cosmetic Act largely replaced it.
+
+> Key idea: Public outrage, journalism and presidential support together passed three laws in two days. Historians still argue about motives, including whether big companies wanted some of these rules.
+
+[image: wiki:The Jungle | The Jungle]
+QUIZ:
+Q: What were the three goals of the Square Deal?
+- Tariffs, taxes and banking
+* Conservation, corporate law and consumer protection
+- Railroads, steel and oil
+- Voting, education and housing
+WHY: The page says the Square Deal reflected conservation, corporate law and consumer protection.
+Q: What new power did the Hepburn Act give the ICC?
+- To tax railroads
+- To own railroads
+* To set maximum rates
+- To end strikes
+WHY: The Hepburn Act let the ICC set maximum rates under a just-and-reasonable standard.
+Q: What did the Meat Inspection Act require before slaughter?
+- Nothing
+* Inspection of livestock
+- A new tax
+- A government-owned slaughterhouse
+WHY: It required inspection of livestock before slaughter and of every carcass afterward.
+Q: What was Sinclair's intention in *The Jungle*, according to the page?
+- To expose bad meat only
+* To draw attention to terrible working conditions
+- To pass a tariff
+- To promote a political party
+WHY: The page says Sinclair meant to draw attention to working conditions, but the public was more alarmed by the prospect of bad meat.
+Q: What did the Pure Food and Drug Act set no federal rules for?
+- Interstate commerce
+- Labeling of drugs
+* Food standards
+- Penalties
+WHY: The page says the law set no federal food standards.
+HOMEWORK:
+- In your notebook, make a table with the three 1906 laws. For each, write the date, what it required and one limit.
+- Look at the Libecap point. Write three sentences explaining how a law can help the public and also help large companies.
+- Write a one-paragraph letter from a 1906 reader of *The Jungle* to a senator asking for a law. Use only facts from this lesson.
+SOURCES:
+- Wikipedia, Square Deal | https://en.wikipedia.org/wiki/Square_Deal
+- Wikipedia, Hepburn Act | https://en.wikipedia.org/wiki/Hepburn_Act
+- Wikipedia, Meat Inspection Act | https://en.wikipedia.org/wiki/Meat_Inspection_Act
+- Wikipedia, Pure Food and Drug Act | https://en.wikipedia.org/wiki/Pure_Food_and_Drug_Act
+
+=== LESSON 10 | Going deeper | Money and taxes: the income tax and the Federal Reserve | 12
+IMAGE: wiki:Marriner S. Eccles Federal Reserve Board Building
+TEXT:
+## The income tax
+In 1895 the Supreme Court decided *Pollock v. Farmers' Loan & Trust*. It held that taxes on income from rents, dividends and interest were unapportioned direct taxes, which struck down the income tax in the 1894 Wilson-Gorman Tariff Act.
+
+Congress proposed the **Sixteenth Amendment** on July 12, 1909. It was ratified on **February 3, 1913**, with Delaware as the 36th state. It lets Congress tax incomes "from whatever source derived" without dividing the tax among the states by population. Conservative leaders expected it to fail, and it passed partly because Republicans were divided.
+
+## The Revenue Act of 1913
+President Woodrow Wilson signed the Revenue Act of 1913, also called the Underwood Tariff, on **October 3, 1913**.
+- A **1 percent** normal tax applied to income above $3,000 for single filers and $4,000 for married couples.
+- Additional tax rose with income, to a combined top rate of **7 percent** on incomes above $500,000.
+- About **3 percent** of the population was subject to the income tax.
+- Average tariff rates fell from about 40 percent to about 25 or 26 percent.
+
+## The Federal Reserve
+Wilson signed the **Federal Reserve Act** on **December 23, 1913**. It created the Federal Reserve System, with twelve regional Federal Reserve Banks and a Board of Governors whose members the president appoints. It also created the Federal Reserve Note as a single national currency. The Panic of 1907 is the main motivation the page cites. Progressives distrusted the Aldrich Plan because they feared bankers would control it. Carter Glass and Senator Robert Owen wrote a compromise: private banks would run the regional banks, but presidential appointees would hold a controlling interest on the central board.
+
+> Key idea: Two big changes arrived in 1913: a federal tax on incomes, and a central bank meant to provide reserves during panics.
+
+## Disputes
+Critics called the Fed a "public cartel" of private banks. Historians debate whether its actions worsened later downturns.
+
+[image: wiki:Federal Reserve Act | The Federal Reserve Act]
+QUIZ:
+Q: What did *Pollock v. Farmers' Loan & Trust* (1895) do?
+- Created the income tax
+* Struck down the 1894 income tax
+- Created the Federal Reserve
+- Banned the gold standard
+WHY: It held certain income taxes to be unapportioned direct taxes, striking down the 1894 income tax.
+Q: When was the Sixteenth Amendment ratified?
+- December 23, 1913
+- October 3, 1913
+* February 3, 1913
+- July 12, 1909
+WHY: Delaware became the 36th state on February 3, 1913.
+Q: What was the top combined rate in the Revenue Act of 1913?
+- 1 percent
+* 7 percent
+- 37 percent
+- 70 percent
+WHY: A combined top rate of 7 percent applied above $500,000.
+Q: How many regional Federal Reserve Banks did the Act create?
+- Five
+- Eight
+* Twelve
+- Fifty
+WHY: The Act created twelve regional Federal Reserve Banks.
+Q: What did Glass and Owen's compromise do?
+- Gave bankers total control
+* Let private banks run regional banks while presidential appointees hold a controlling interest on the central board
+- Banned all banks
+- Made the Fed part of the Army
+WHY: It balanced private banking with public appointees on the board.
+HOMEWORK:
+- In your notebook, write the three 1913 dates (February 3, October 3, December 23) and what happened on each.
+- Write two sentences explaining why a 1 percent tax on income above $3,000 would affect only a small share of people.
+- Compare the Aldrich Plan with the Glass-Owen compromise in a short table: who would control the bank, and why progressives cared.
+SOURCES:
+- Wikipedia, Sixteenth Amendment | https://en.wikipedia.org/wiki/Sixteenth_Amendment_to_the_United_States_Constitution
+- Wikipedia, Revenue Act of 1913 | https://en.wikipedia.org/wiki/Revenue_Act_of_1913
+- Wikipedia, Federal Reserve Act | https://en.wikipedia.org/wiki/Federal_Reserve_Act
+
+=== LESSON 11 | Going deeper | Antitrust round two: the Clayton and FTC Acts | 10
+IMAGE: wiki:Clayton Antitrust Act
+TEXT:
+## Why a second round
+The Sherman Act banned broad categories, such as restraint of trade. The 1914 laws added more specific rules and a new agency.
+
+## The Federal Trade Commission Act
+President Wilson signed it on **September 26, 1914**. It created the **Federal Trade Commission (FTC)** and prohibited unfair methods of competition and unfair or deceptive acts or practices affecting commerce. The Commission can:
+- investigate,
+- issue cease-and-desist orders,
+- make rules for industry,
+- seek redress for consumers.
+
+A final-order violation can bring a civil penalty of up to $10,000 per violation. Appeals go to a U.S. Court of Appeals.
+
+## The Clayton Antitrust Act
+Wilson signed the Clayton Act on **October 15, 1914**. It prohibits:
+- price discrimination that substantially lessens competition (Section 2),
+- exclusive dealing and tying that substantially lessen competition (Section 3),
+- mergers that may substantially lessen competition (Section 7),
+- serving as a director of two or more competing corporations (Section 8).
+
+It also lets private parties sue for **treble damages**, which means three times the damages proven.
+
+## Labor
+Section 6 says that the labor of a human being is not a commodity. It exempts unions and agricultural organizations, so peaceful strikes and picketing are not regulated by that statute. Injunctions in labor disputes were limited. Samuel Gompers, head of the AFL, called the law "Labor's Magna Charta."
+
+> Key idea: The 1914 laws moved from broad bans to specific conduct and an agency that could act before a monopoly was complete.
+
+[image: wiki:Federal Trade Commission | The Federal Trade Commission]
+QUIZ:
+Q: What did the FTC Act of 1914 create?
+- The Federal Reserve
+* The Federal Trade Commission
+- The ICC
+- The Civil Service Commission
+WHY: The FTC Act created the Federal Trade Commission.
+Q: What does Section 7 of the Clayton Act cover?
+- Child labor
+* Mergers that may substantially lessen competition
+- The income tax
+- Pure food
+WHY: Section 7 covers mergers that may substantially lessen competition.
+Q: What are treble damages?
+- Half the proven damages
+- Exactly the proven damages
+* Three times the proven damages
+- A refund of taxes
+WHY: The Clayton Act lets private parties sue for treble damages.
+Q: What did Gompers call the Clayton Act?
+- A failure
+* Labor's Magna Charta
+- A tax on unions
+- A new railroad law
+WHY: AFL head Samuel Gompers called it "Labor's Magna Charta."
+HOMEWORK:
+- In your notebook, write a one-line definition of each: price discrimination, exclusive dealing, tying, interlocking directors. Use the lesson and one outside dictionary if you need help.
+- Make a table comparing the Sherman Act, the Clayton Act and the FTC Act: date, president, one main idea each.
+- Write four sentences on why Congress might want an agency in addition to court cases.
+SOURCES:
+- Wikipedia, Clayton Antitrust Act | https://en.wikipedia.org/wiki/Clayton_Antitrust_Act
+- Wikipedia, Federal Trade Commission Act of 1914 | https://en.wikipedia.org/wiki/Federal_Trade_Commission_Act_of_1914
+- Wikipedia, Sherman Antitrust Act | https://en.wikipedia.org/wiki/Sherman_Antitrust_Act
+
+=== LESSON 12 | Putting it to use | Courts and workers: Lochner, Muller and workers' compensation | 12
+IMAGE: wiki:Lochner v. New York
+TEXT:
+## Lochner v. New York, 1905
+On April 17, 1905, the Supreme Court decided 5 to 4 that New York's Bakeshop Act was unconstitutional. The Act barred employing bakers for more than 10 hours a day or 60 hours a week. Justice Rufus Peckham's majority said the law interfered with **freedom of contract** under the Fourteenth Amendment. Joseph Lochner, a bakery owner, had been fined $50. Justice Harlan dissented, joined by Justices White and Day. Justice Holmes dissented separately, objecting that the Court was enforcing a particular economic theory.
+
+Wikipedia says the decision was "effectively overturned" but not explicitly overruled. Scholars across the political spectrum have criticized it, and others have defended it.
+
+## Muller v. Oregon, 1908
+On February 24, 1908, the Court unanimously upheld an Oregon law limiting women's work in laundries to ten hours a day. Curt Muller had been fined $10. Justice Brewer wrote that women's physical structure and maternal role put them at a disadvantage. Louis Brandeis argued the case, and the "Brandeis brief" had two pages of legal argument and over 100 pages of social science evidence. The page credits Josephine Goldmark with preparing most of it, though that is contested.
+
+Feminists were divided. Alice Kessler-Harris called the ruling an attack on women as workers disguised as protection. The protections also excluded some groups of workers.
+
+## Workers' compensation
+Before these laws, injured workers who sued faced three employer defenses:
+- **fellow servant rule**: the employer is not liable for injury caused by a coworker,
+- **contributory negligence**: the worker's own fault blocks a claim,
+- **assumption of risk**: the worker accepted the dangers of the job.
+
+Early state compensation laws were struck down as unconstitutional until Wisconsin's 1911 law was not. By 1920, 42 states had passed workers' compensation laws, and by 1949 every state had. The "compensation bargain": workers give up the right to sue for negligence and pain-and-suffering awards, and employers are protected from large damage awards.
+
+> Key idea: Courts could block labor laws, as in Lochner, or allow them, as in Muller. The reasons they gave mattered as much as the results.
+
+[image: wiki:Lochner v. New York | Lochner v. New York]
+QUIZ:
+Q: What did Lochner v. New York (1905) strike down?
+- The income tax
+* A New York law limiting bakers' hours
+- The Meat Inspection Act
+- A railroad rate
+WHY: The Court struck down the Bakeshop Act, which limited bakers' hours.
+Q: What was the vote in Lochner?
+- 9 to 0
+- 7 to 2
+* 5 to 4
+- 6 to 3
+WHY: The vote was 5 to 4.
+Q: Which case upheld an Oregon law limiting women's work hours in laundries?
+- Plessy v. Ferguson
+- Lochner v. New York
+* Muller v. Oregon
+- Pollock v. Farmers' Loan & Trust
+WHY: Muller v. Oregon was decided February 24, 1908, unanimously.
+Q: What does the "compensation bargain" mean?
+- Workers pay for insurance
+* Workers give up the right to sue for negligence and employers are protected from large damage awards
+- Employers pay no costs
+- Courts set wages
+WHY: The page calls this the trade-off in workers' compensation.
+Q: By 1920 how many states had workers' compensation laws?
+- 5
+- 20
+* 42
+- 50
+WHY: By 1920, 42 states had passed such laws, and every state by 1949.
+HOMEWORK:
+- In your notebook, write a two-column comparison of Lochner and Muller: year, who was affected, the reason the Court gave, and the result.
+- Pick one of the three employer defenses. Write a short example of a worker's injury that the defense would block.
+- Write four sentences about why feminists were divided over Muller, using only facts from the lesson.
+SOURCES:
+- Wikipedia, Lochner v. New York | https://en.wikipedia.org/wiki/Lochner_v._New_York
+- Wikipedia, Muller v. Oregon | https://en.wikipedia.org/wiki/Muller_v._Oregon
+- Wikipedia, Workers' compensation | https://en.wikipedia.org/wiki/Workers%27_compensation
+
+=== LESSON 13 | Putting it to use | The Triangle fire and child labor | 12
+IMAGE: wiki:Brown Building
+TEXT:
+## The Triangle Shirtwaist Factory fire
+On Saturday, **March 25, 1911**, a fire broke out at the Asch Building (later the Brown Building) in Manhattan, where the Triangle Waist Company occupied floors 8 to 10. **146 garment workers died** (123 women and girls and 23 men), and 78 were injured. Most were young Italian and Jewish immigrants aged 14 to 23. The stairwell and exit doors were locked, the single fire escape collapsed, ladders reached only the seventh floor, and the building had no sprinklers.
+
+The owners, Max Blanck and Isaac Harris, were acquitted of manslaughter in 1911 but found liable in a 1913 civil suit, with $75 paid per deceased victim. The New York State Factory Investigating Commission, chaired by Robert Wagner with Al Smith as co-chair, led to **38 new labor laws**.
+
+Where sources disagree:
+- Early estimates of deaths ranged from 141 to 148, but later references agree on 146.
+- The Fire Marshal concluded a discarded match or cigarette likely started the fire. A New York Times article suggested sewing machine engines.
+- The page says doors were locked partly to prevent theft, but some historians argue anti-union bias played a role.
+
+## Child labor
+- The National Child Labor Committee formed in 1904 to push for state laws.
+- In 1906 Senator Albert Beveridge introduced the first national child labor bill. Roosevelt did not support it.
+- The **Keating-Owen Act (1916)** banned interstate trade in goods made by children under 14, 15 or 16, depending on the work.
+- In **Hammer v. Dagenhart (1918)** the Court struck it down because it regulated commerce that did not cross state lines.
+- A second law used a 10 percent tax on businesses using child labor. The Court struck it down in 1923.
+- Congress approved a constitutional amendment in 1924. Only five states ratified it in the 1920s, and 28 had by 1937.
+- The **Fair Labor Standards Act of 1938** regulated employment of minors, and the Court upheld it. Agricultural labor was excluded.
+
+> Key idea: A disaster could move a state legislature quickly. A lasting national law on child labor took more than three decades, and the Supreme Court struck down two earlier federal attempts.
+
+[image: wiki:Triangle Shirtwaist Factory fire | The Triangle Shirtwaist Factory fire]
+QUIZ:
+Q: How many people died in the Triangle fire, according to the page?
+- 46
+- 123
+* 146
+- 1,460
+WHY: The page says 146 garment workers died, and later references agree on this number.
+Q: What happened to the owners in 1911?
+- They were hanged
+* They were acquitted of manslaughter
+- They went to prison for life
+- They were never charged
+WHY: Blanck and Harris were acquitted of manslaughter in 1911 and found liable in a 1913 civil suit.
+Q: How many new labor laws did the Factory Investigating Commission lead to?
+- 3
+- 12
+* 38
+- 138
+WHY: The page says the Commission led to 38 new labor laws.
+Q: Which case struck down the Keating-Owen Act?
+- Lochner v. New York
+* Hammer v. Dagenhart
+- Muller v. Oregon
+- Plessy v. Ferguson
+WHY: Hammer v. Dagenhart (1918) struck down the 1916 law.
+Q: What did the Fair Labor Standards Act of 1938 leave out of its protections?
+- Factory work
+- Mining
+* Agricultural labor
+- Retail work
+WHY: Agricultural labor was excluded from the 1938 law.
+HOMEWORK:
+- In your notebook, write a timeline of child labor laws using the dates in this lesson: 1904, 1906, 1916, 1918, 1923, 1924, 1938.
+- Add up the number of men and women in the Triangle toll and check that it equals 146. Write the sum.
+- Write five sentences explaining why a disaster could produce state laws faster than national laws on child labor.
+SOURCES:
+- Wikipedia, Triangle Shirtwaist Factory fire | https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire
+- Wikipedia, Child labor laws in the United States | https://en.wikipedia.org/wiki/Child_labor_laws_in_the_United_States
+
+=== LESSON 14 | Looking back | Who was left out | 12
+IMAGE: wiki:Plessy v. Ferguson
+TEXT:
+## Plessy v. Ferguson, 1896
+On May 18, 1896, the Supreme Court decided *Plessy v. Ferguson* by a 7 to 1 vote. Justice Brown wrote the majority opinion, and Justice Harlan dissented. The case challenged the 1890 Louisiana Separate Car Act. Homer Plessy acted with the Comité des Citoyens. The ruling is known for allowing "separate but equal" facilities. Wikipedia says the case was never explicitly overruled, but is "effectively dead as a precedent" after *Brown v. Board of Education* (1954) and later rulings.
+
+Jim Crow laws followed the end of Reconstruction in 1877. From 1890 to 1908 Southern states disenfranchised many Black and poor white voters.
+
+## The Chinese Exclusion Act, 1882
+President Chester Arthur signed the Act on **May 6, 1882**. It barred Chinese laborers from immigrating for 10 years. The Geary Act extended it in 1892, and it was made permanent in 1902. It was repealed in 1943. *Chae Chan Ping v. United States* (1889) upheld it. The Gilded Age page says the Chinese population had risen from 63,000 in 1870 to 106,000 in 1880. The House vote appears as 202 to 37 in one place and 201 to 37 in another.
+
+## Votes for women
+The Nineteenth Amendment was approved by the House on May 21, 1919 and the Senate on June 4, 1919. Tennessee became the 36th state to ratify on **August 18, 1920**, and it was certified on August 26. It did not fully enfranchise Black, Asian American, Hispanic American and Native American women. Poll taxes and literacy tests kept many women from voting, and some states barred Native Americans until 1957.
+
+## The Progressive Era's own limits
+Wikipedia says the Progressive Era was within the "nadir of American race relations." Many reformers backed segregation, Woodrow Wilson segregated federal employment and Roosevelt held racist views and supported eugenics. The protective laws of the era also excluded some workers, such as agricultural workers.
+
+> Key idea: Many of the reforms in this course helped some Americans and left others out. Both facts belong in the same story.
+
+[image: wiki:Plessy v. Ferguson | Plessy v. Ferguson]
+QUIZ:
+Q: What was the vote in Plessy v. Ferguson?
+- 9 to 0
+- 5 to 4
+* 7 to 1
+- 6 to 3
+WHY: The Court decided 7 to 1, with Justice Harlan dissenting.
+Q: How long did the original Chinese Exclusion Act bar Chinese laborers?
+- 1 year
+* 10 years
+- 50 years
+- Forever
+WHY: The 1882 Act barred them for 10 years. It was extended and then made permanent in 1902.
+Q: When did Tennessee ratify the Nineteenth Amendment as the 36th state?
+- June 4, 1919
+- May 6, 1882
+* August 18, 1920
+- May 18, 1896
+WHY: Tennessee's approval on August 18, 1920 was the 36th and final state needed.
+Q: Which statement about the Nineteenth Amendment is supported?
+- It fully enfranchised every woman immediately
+* It did not fully enfranchise many women of color
+- It repealed Jim Crow
+- It created the income tax
+WHY: The page says it did not fully enfranchise Black, Asian American, Hispanic American and Native American women.
+HOMEWORK:
+- In your notebook, make a table of the three groups or laws in this lesson: year, what happened, and who was affected.
+- Find one law from Lessons 8 to 13 that excluded or did not cover some workers, and write which workers.
+- Write five sentences on why a reform can be both a real gain and a real exclusion. Use at least two facts from this lesson.
+SOURCES:
+- Wikipedia, Plessy v. Ferguson | https://en.wikipedia.org/wiki/Plessy_v._Ferguson
+- Wikipedia, Chinese Exclusion Act | https://en.wikipedia.org/wiki/Chinese_Exclusion_Act
+- Wikipedia, Nineteenth Amendment | https://en.wikipedia.org/wiki/Nineteenth_Amendment_to_the_United_States_Constitution
+- Wikipedia, Progressive Era | https://en.wikipedia.org/wiki/Progressive_Era
+
+=== LESSON 15 | Looking back | Then and now | 15
+IMAGE: wiki:Gilded Age
+TEXT:
+## The rule for comparing
+You can only compare two numbers if they measure the same thing. A fortune in 1913 and a fortune today are not directly comparable in dollars. A share of total wealth, or a share of the economy, is a better yardstick. This lesson sets figures side by side and says where they do not match.
+
+## Fortunes
+- **Then:** Rockefeller's wealth was about $900 million in 1913, about 2.3 percent of the U.S. economy (an estimate).
+- **Now:** Forbes ranks Elon Musk first at an estimated $890 billion as of December 1, 2026, and the ten richest people at a combined $2.8 trillion. Forbes' March 2026 list counted a record 3,428 billionaires worldwide worth $20.1 trillion. These are world figures and change with stock prices.
+
+A fair comparison with Rockefeller would divide a current fortune by the current U.S. economy. That is a number you can look up yourself in the homework.
+
+## Wealth shares
+- **Then:** Steve Fraser says the top 2 percent of households owned over a third of wealth from 1860 to 1900, and the top 10 percent about three-quarters. Richard Sutch disputes this and says the top 0.1 percent held 9.4 percent.
+- **Now:** The Federal Reserve's distributional accounts, as reported on Wikipedia, show the top 1 percent holding **32.5 percent** of wealth in the second quarter of 2026, up from 22.8 percent in 1989. The top 10 percent held 68.9 percent, and the bottom 50 percent held 2.3 percent. A second table on the same page gives 23.3 percent for 1989.
+
+These are not the same measure as the 1800s figures, so do not subtract one from the other.
+
+## Wages and taxes
+- **Then:** Most workers earned under $800 a year (Fraser). The 1913 income tax began at 1 percent above $3,000, with a top rate of 7 percent above $500,000, reaching about 3 percent of the population.
+- **Now:** The federal minimum wage is **$7.25 an hour**, unchanged since July 24, 2009. It started at 25 cents in 1938. About 30 states and Washington, D.C. have set higher state minimums. For 2026 the top federal income tax rate is **37 percent**, above $640,600 for a single filer or $768,700 for a married couple filing jointly.
+
+## Laws that are still here
+- The **Sherman** and **Clayton** Acts remain the base of U.S. antitrust law, and the **FTC** still issues cease-and-desist orders.
+- By 1949 every state had a **workers' compensation** program.
+- The **Federal Reserve** has twelve regional banks.
+- The **Sixteenth Amendment** remains the basis of the income tax.
+- The Pure Food and Drug Act was largely replaced by the Federal Food, Drug, and Cosmetic Act of 1938.
+
+## What is different
+- Agriculture was left out of the 1938 child labor law, and the page reports a figure of about 500,000 children doing farm work. The page presents the related Human Rights Watch claims as one side's account.
+
+> Key idea: The same questions come back: how large can private fortunes grow, who sets the rules for work, and how much the government should do. Numbers only help when you know exactly what they measure.
+
+[image: wiki:Gilded Age | The Gilded Age]
+QUIZ:
+Q: Why shouldn't you subtract 1800s wealth shares from the Federal Reserve's current shares?
+- The numbers are secret
+* They are not the same measure
+- Wealth is never measured
+- The top 1 percent has not changed
+WHY: The older figures come from different methods and data than the Fed's accounts.
+Q: What is the federal minimum wage today, according to the Department of Labor?
+- $0.25
+- $15.00
+* $7.25
+- $25.00
+WHY: The Department of Labor lists $7.25 an hour, effective July 24, 2009.
+Q: What was the top income tax rate in the 1913 law?
+- 1 percent
+* 7 percent
+- 37 percent
+- 90 percent
+WHY: The 1913 combined top rate was 7 percent on incomes above $500,000.
+Q: What is the top federal income tax rate for 2026?
+- 7 percent
+- 20 percent
+* 37 percent
+- 50 percent
+WHY: The top rate is 37 percent above $640,600 for single filers.
+Q: What should you do before comparing a 1913 fortune to a 2026 fortune?
+- Convert only the dollar amounts
+* Compare each to the size of the economy in its own year
+- Ignore the year
+- Choose the larger one
+WHY: A share of the economy is a steadier yardstick than raw dollars across a century.
+HOMEWORK:
+- In your notebook, look up the current size of the U.S. economy (GDP) from a source you trust and write the source. Divide $890 billion by it and write the percentage. Then compare with Rockefeller's 2.3 percent. Write one sentence on what you learned and one on what the numbers do not tell you.
+- Write a two-column then-and-now chart for four of the topics in this lesson (wealth, wages, taxes, antitrust, child labor, workers' compensation). Use a fact from the lesson in every cell.
+- Write one page: what is the same and what is different between the Gilded Age and today? Use at least five facts from this course and mark any figure that comes from a disputed source.
+SOURCES:
+- Wikipedia, Wealth inequality in the United States | https://en.wikipedia.org/wiki/Wealth_inequality_in_the_United_States
+- Federal Reserve, Distributional Financial Accounts | https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/table/
+- Nairametrics, Top 10 richest people in the world, December 2026 | https://nairametrics.com/2026/12/01/top-10-richest-people-in-the-world-as-of-december-2026/
+- Lovemoney, The richest people in the world, ranked | https://www.lovemoney.com/gallerylist/469607/the-richest-people-in-the-world-ranked
+- U.S. Department of Labor, Minimum wage questions | https://www.dol.gov/whd/minwage/q-a.htm
+- Center on Budget and Policy Priorities, The minimum wage | https://www.cbpp.org/research/policy-basics-the-minimum-wage
+- CNBC, 2026 tax brackets | https://www.cnbc.com/select/tax-brackets-and-standard-deductions-2026/
+- Tax Foundation, 2026 tax brackets | https://taxfoundation.org/data/all/federal/2026-tax-brackets/
+- Wikipedia, Child labor laws in the United States | https://en.wikipedia.org/wiki/Child_labor_laws_in_the_United_States

@@ -1,0 +1,890 @@
+TOPIC: Paul Ogorzow and the Berlin S-Bahn Murders, 1939 to 1941
+ID: ogorzow-s-bahn
+REV: 1
+IMAGE: wiki:Berlin S-Bahn
+ABOUT: A factual, non-graphic study of the Berlin S-Bahn murders of 1939 to 1941, committed by a railway worker and Nazi Party member. The course covers the wartime city, the investigation, censorship, the arrest and the execution, and teaches how to compare sources on a case where they disagree.
+OUTLINE:
+1 | Overview | Who was the S-Bahn Murderer
+2 | Overview | Berlin at war: trains, blackouts and women at work
+3 | Foundations | Paul Saga becomes Paul Ogorzow
+4 | Foundations | A railway uniform
+5 | Foundations | The assaults of 1939 and 1940
+6 | Foundations | October 1940 to July 1941
+7 | Foundations | The women he attacked
+8 | Going deeper | The Kripo and Wilhelm Lüdtke
+9 | Going deeper | Wrong suspects and a regime's blind spot
+10 | Going deeper | Silence in the newspapers
+11 | Going deeper | The arrest
+12 | Putting it to use | Comparing dates and counts
+13 | Putting it to use | Reading true crime responsibly
+14 | Looking back | The police and the regime
+15 | Looking back | What the case teaches
+
+=== LESSON 1 | Overview | Who was the S-Bahn Murderer | 10
+IMAGE: wiki:Berlin S-Bahn
+TEXT:
+## The short version
+Paul Ogorzow, born Paul Saga, was a German railway worker who attacked women in Berlin between 1939 and 1941. He became known as the **S-Bahn Murderer** because he used the S-Bahn, Berlin's commuter rail system, and its stations and lines to find lone women. He was convicted of eight murders, six attempted murders and 31 assaults, and was executed in July 1941.
+
+## How this course is written
+This course is a factual history. It names the women he killed with respect and does not describe the attacks in detail. Its aim is to understand how the crimes were possible, how the police caught him and how a state at war handled the case.
+
+> Key idea: The case matters to historians because it happened inside Nazi Germany, where official ideology made it hard for investigators to imagine that a German "Aryan" could be the culprit. Ogorzow was a Party member.
+
+## Basic facts to hold on to
+- **Born:** September 29, 1912, in Muntowen, East Prussia (now Muntowo, Poland).
+- **Active:** August 1939 to July 1941.
+- **Place:** Berlin, mostly the eastern districts along the S-Bahn.
+- **Arrested:** July 12, 1941.
+- **Executed:** July 1941 at Plötzensee Prison, Berlin. Sources differ slightly on the exact day, and Lesson 12 returns to that.
+
+## Sources
+Most English accounts rest on two books: Roger Moorhouse's *Berlin at War* (2010) and Scott Andrew Selby's *A Serial Killer in Nazi Berlin* (2014). The course also uses Wikipedia and a few web articles, and it flags where they differ.
+
+[image: wiki:Plötzensee Prison | Plötzensee Prison in Berlin]
+QUIZ:
+Q: What was Paul Ogorzow's nickname?
+- The Berlin Ripper
+* The S-Bahn Murderer
+- The Rail Strangler
+- The Blackout Killer
+WHY: He is known as the S-Bahn Murderer.
+Q: How many murders was he convicted of?
+- 3
+- 5
+* 8
+- 31
+WHY: He was convicted of eight murders, six attempted murders and 31 assaults.
+Q: What is the S-Bahn?
+- A prison
+* Berlin's commuter rail system
+- A newspaper
+- A police unit
+WHY: S-Bahn is the commuter rail network.
+Q: Why does the case interest historians of Nazi Germany?
+- It was solved in one day
+* It involved a Party member in a state that claimed such crimes came from outsiders
+- It happened in peacetime
+- It involved no police
+WHY: The case clashed with Nazi ideas about "Aryan" Germans.
+Q: Where was he executed?
+- Berlin Alexanderplatz
+- Dachau
+* Plötzensee Prison, Berlin
+- Hamburg
+WHY: He was executed at Plötzensee.
+HOMEWORK:
+- Write a paragraph on why a history of a crime should name victims with respect and avoid unneeded detail.
+- Write down three questions you hope this course will answer. Revisit them after Lesson 15.
+- List the sources named in this lesson and note which are books and which are web pages.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+- Roger Moorhouse: Ogorzow | https://www.rogermoorhouse.com/?p=2259
+
+=== LESSON 2 | Overview | Berlin at war: trains, blackouts and women at work | 10
+IMAGE: wiki:Blackout (wartime)
+TEXT:
+## A city in wartime
+Germany invaded Poland in September 1939, and the Second World War began. The first assaults in this story began in late August 1939, just before the war. By 1940 Berlin was a capital at war, with many men conscripted and the city under blackout rules.
+
+## Blackouts
+Wartime blackouts and Allied air raids reduced visibility and street lighting. Historian Roger Moorhouse argues the blackouts were a key factor that enabled the crimes, because darkness gave cover for stalking and escape.
+
+## Women at work
+Many German women worked outside the home in 1940 because men were away in the military. Women worked in factories, and they also took jobs such as selling train tickets. Women often rode the S-Bahn alone at night after shifts. According to Selby, the Nazis would have preferred women in traditional homemaker roles, but the war required women's labor.
+
+> Key idea: The crimes depended on conditions the war created: darkness, empty trains and women traveling alone while men were away.
+
+## The S-Bahn
+The S-Bahn was Berlin's rapid transit network. Many of the attacks happened on the line east of the city center, between Rummelsburg and Friedrichshagen.
+
+[image: wiki:Karlshorst | Karlshorst, a district in eastern Berlin]
+QUIZ:
+Q: What made the streets and trains darker during the war?
+- Rain
+* Blackouts and air raid precautions
+- Moonlight
+- Snow
+WHY: Blackout rules reduced lighting.
+Q: Who argues the blackouts were a key factor?
+- Scott Selby
+* Roger Moorhouse
+- Joseph Goebbels
+- Wilhelm Lüdtke
+WHY: Moorhouse emphasizes the blackouts.
+Q: Why were so many women out alone at night?
+- It was a holiday
+* Many worked shifts while men were away in the military
+- Curfews had ended
+- The trains were free
+WHY: Women worked in factories and other jobs during the war.
+Q: Which stretch of line saw many attacks?
+- Between Hamburg and Berlin
+* Between Rummelsburg and Friedrichshagen
+- Between Potsdam and Dresden
+- Around Munich
+WHY: Many attacks were on the eastern S-Bahn line.
+Q: What did the Nazis prefer for women, according to Selby?
+- Factory work
+* Traditional homemaker roles
+- Military service
+- Politics
+WHY: The war required female labor, in spite of the ideology.
+HOMEWORK:
+- Write an essay on how a war can create conditions for crime that peacetime does not.
+- Draw a simple map of Berlin's eastern S-Bahn line with the places named in the course so far.
+- Explain why the lesson calls the blackout a "factor" and not a "cause."
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Daily Beast: excerpt from Selby, A Serial Killer in Nazi Berlin | https://thedailybeast.com/a-serial-killer-on-the-loose-in-nazi-berlin
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+
+=== LESSON 3 | Foundations | Paul Saga becomes Paul Ogorzow | 10
+IMAGE: wiki:Muntowo
+TEXT:
+## Early life
+Paul Saga was born on September 29, 1912, in Muntowen, East Prussia. He was the illegitimate son of a farm worker. In 1924 he was adopted by Johann Ogorzow, a farmer in the Havelland region, and took his surname. He worked as a farm laborer and in a steel foundry before settling in Berlin.
+
+## The Party and the SA
+Wikipedia says he joined the Nazi Party at 18 and later the SA, the Party's paramilitary organization. Another account gives 1931 for the Party and 1932 for the SA. He reached the SA rank of Scharführer, a squad leader. He was expelled from the Party days before his indictment.
+
+> Key idea: Sources agree on the outline of his early life but differ on small details such as the years he joined the Party. Do not treat a single source as final.
+
+## Marriage
+He married Gertrude Ziegelmann in 1937, and they had two children. His wife testified at his trial that he was often violent and made unfounded accusations of infidelity. Colleagues regarded him as a reliable worker.
+
+## A note on explanation
+Biographies of criminals often look for a cause in childhood. This course reports what sources say and avoids guessing at causes. Many people with hard childhoods do not harm anyone.
+QUIZ:
+Q: Where was Paul Saga born?
+- Berlin
+* Muntowen, East Prussia
+- Hamburg
+- Vienna
+WHY: Muntowen is now Muntowo, Poland.
+Q: Why did he take the name Ogorzow?
+- He chose it as a Party member
+* He was adopted in 1924 by Johann Ogorzow
+- It was his wife's name
+- It was an alias
+WHY: Adoption gave him the surname.
+Q: What was the SA?
+- A railway union
+* The Nazi Party's paramilitary organization
+- A police unit
+- A Berlin newspaper
+WHY: He rose to Scharführer.
+Q: What happened to his Party membership?
+- Nothing
+* He was expelled days before his indictment
+- He resigned in 1930
+- He was promoted
+WHY: Wikipedia reports the expulsion.
+Q: Why does the lesson avoid guessing at causes?
+- Sources are always wrong
+* Many people with hard childhoods do not harm anyone, and sources do not prove a cause
+- Causes are secret
+- The case is fiction
+WHY: Careful history reports evidence and avoids unsupported explanations.
+HOMEWORK:
+- Write a short paragraph explaining why two sources might give different years for the same event.
+- Make a timeline of his life from 1912 to 1937 using only dates in this lesson.
+- Explain in your own words why an expulsion from the Party is a notable detail.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+
+=== LESSON 4 | Foundations | A railway uniform | 10
+IMAGE: wiki:Deutsche Reichsbahn
+TEXT:
+## The job
+In 1934 Ogorzow was hired by the Deutsche Reichsbahn, the German national railway, which ran Berlin's S-Bahn. He began as a platelayer, who maintains and installs track, and later became an assistant signalman at the Rummelsburg depot, near Karlshorst. He was often sent to work at various S-Bahn locations, always in uniform.
+
+## Why the uniform mattered
+According to one account, he used his uniform and staff pass to approach lone women, sometimes offering to check their tickets. A uniform made him an ordinary presence on the railway. Passengers did not find a railway worker unusual.
+
+## A public offer
+The same account says he volunteered for an escort scheme meant to protect women traveling alone at night. Wikipedia likewise says he volunteered to escort women. This detail shows how fully his trusted role covered his actions.
+
+> Key idea: An institution's uniform can create trust. The case shows how that trust can be abused and why checks on access matter.
+
+## Place in the railway
+Rummelsburg was the depot where he worked, and several attacks occurred along the line near it. This helped investigators narrow their search, as the next lessons describe.
+
+[image: wiki:Berlin-Rummelsburg station | Rummelsburg in eastern Berlin]
+QUIZ:
+Q: When was Ogorzow hired by the Reichsbahn?
+- 1924
+* 1934
+- 1939
+- 1941
+WHY: He was hired in 1934.
+Q: Which depot did he work at?
+- Hamburg
+- Potsdam
+* Rummelsburg
+- Dresden
+WHY: He was an assistant signalman at Rummelsburg.
+Q: What role did his uniform play?
+- It had no role
+* It made him an unremarkable presence to lone women
+- It was a disguise he stole
+- It was required by police
+WHY: A railway uniform created trust.
+Q: What scheme did he volunteer for?
+- A fundraising drive
+* An escort scheme for women traveling at night
+- A police training scheme
+- An air raid scheme
+WHY: Sources say he volunteered to escort women.
+Q: What is the key idea of the lesson?
+- Uniforms should be abolished
+* An institution's uniform can create trust that can be abused
+- Railways are dangerous
+- Depots are unsafe
+WHY: The lesson emphasizes how trust enabled the crimes.
+HOMEWORK:
+- Write an essay on what protects the public from a person who abuses a trusted role.
+- Make a list of the jobs that give people access to others, and note what checks exist.
+- Explain why one account's detail about ticket checks and another's about an escort scheme both point to the same idea.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+
+=== LESSON 5 | Foundations | The assaults of 1939 and 1940 | 10
+IMAGE: wiki:Friedrichsfelde
+TEXT:
+## The first assaults
+The assaults began in late August 1939 in the Friedrichsfelde area of Berlin. Wikipedia says the targets were isolated women whose husbands had been conscripted. He also attacked women on S-Bahn trains and at stations. The documented total over the two years is 31 assaults.
+
+## Police and the early cases
+According to one account, police at first treated some cases as accidents or suicide. Survivors later gave statements that helped link the cases. Between August 1939 and July 1940, three women were attacked and survived, and later gave evidence against him, according to one source.
+
+## A change of approach
+After one failed attack at a station, when a victim's relatives intervened, he changed his approach. That shift is one reason investigators struggled to see a pattern.
+
+> Key idea: Early on, the crimes looked like separate incidents. A serial pattern only becomes visible when someone connects the cases.
+
+## Why this matters
+Police work depends on connecting cases. Records, witnesses and survivors made that possible here, even in wartime when the police had many other duties.
+QUIZ:
+Q: When did the assaults begin?
+- 1934
+* Late August 1939
+- October 1940
+- July 1941
+WHY: The first assaults date to August 1939.
+Q: Where did the first assaults take place?
+- Munich
+* The Friedrichsfelde area of Berlin
+- Hamburg
+- Dresden
+WHY: Friedrichsfelde is in eastern Berlin.
+Q: How many assaults are documented in total?
+- 8
+- 14
+* 31
+- 100
+WHY: The courts counted 31 assaults.
+Q: What helped link the cases?
+- Newspaper reports
+* Survivors' statements
+- A confession in 1939
+- A radio broadcast
+WHY: Survivors gave evidence.
+Q: What does the lesson say a serial pattern requires?
+- A newspaper
+* Someone connecting the cases
+- A confession
+- A trial
+WHY: Cases look separate until connected.
+HOMEWORK:
+- Write an essay on why a serial pattern is hard to see in separate cases.
+- Draw a chart showing how three separate reports could be linked by place, time and method.
+- Explain why survivors' statements matter to investigators.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+
+=== LESSON 6 | Foundations | October 1940 to July 1941 | 10
+IMAGE: wiki:Berlin Ringbahn
+TEXT:
+## The killings
+The murders began on October 4, 1940, when Gerda Ditter was killed in her home in eastern Berlin. Over the next nine months, seven more women were killed. In all, eight women died.
+
+According to Wikipedia, the eight women were:
+- Gerda Ditter, October 1940
+- Elfriede Franke, Irmgard Freese and Elisabeth Bungener, December 1940
+- Gertrude Siewert, December 1940
+- Hedwig Ebauer, January 1941
+- Johanna Voigt, February 1941
+- Frieda Koziol, July 1941
+
+## Methods
+Sources describe the methods in general terms: strangling, stabbing and battering, and in several cases throwing victims from moving trains. This course does not go further.
+
+> Key idea: Naming the women is a way of remembering them as people, not as entries in a case file.
+
+## The pattern
+Most of the attacks took place on the S-Bahn line between Rummelsburg and Friedrichshagen, a stretch of about nine kilometers, or near the victims' homes.
+
+[image: wiki:Friedrichshagen | Friedrichshagen, the eastern end of the line]
+QUIZ:
+Q: When did the murders begin?
+- 1939
+* October 4, 1940
+- December 1941
+- July 1941
+WHY: Gerda Ditter was killed on October 4, 1940.
+Q: How many women were killed?
+- 3
+- 5
+* 8
+- 31
+WHY: Eight women were killed.
+Q: Who was killed in July 1941?
+- Johanna Voigt
+- Hedwig Ebauer
+* Frieda Koziol
+- Gerda Ditter
+WHY: Frieda Koziol was the last victim named.
+Q: Why does the course name the women?
+- To add detail
+* To remember them as people
+- To list evidence
+- To rank them
+WHY: The course treats the victims with respect.
+Q: Where did most attacks occur?
+- On the Hamburg line
+* On the line between Rummelsburg and Friedrichshagen, or near homes
+- At the airport
+- In Potsdam
+WHY: This was a stretch of about nine kilometers in eastern Berlin.
+HOMEWORK:
+- Write the names of the eight women on notebook paper, with the month of each death.
+- Write a short paragraph on why a history can name victims without describing the violence.
+- Explain what the phrase "a case file" leaves out about a person.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Roger Moorhouse: Ogorzow | https://www.rogermoorhouse.com/?p=2259
+
+=== LESSON 7 | Foundations | The women he attacked | 10
+IMAGE: wiki:Friedrichshagen
+TEXT:
+## Ordinary lives
+The victims were ordinary women with jobs and families. Selby's book opens with a ticket seller finishing a shift at Friedrichshagen station in 1940 and waiting for a train home. Many of the victims were married women whose husbands were away serving in the military, according to one profile.
+
+## How the state saw one victim
+Moorhouse reports that Gerda Ditter was already under the scrutiny of Nazi officials, who labeled her way of living "parasitic." A welfare office representative found her body when he arrived to take her children to an orphanage. This detail shows how the state viewed some women.
+
+> Key idea: In Nazi Germany, a woman's social standing could affect how officials judged her. Historians note this when they study how the state responded to crimes.
+
+## Survivors
+Several women survived and later gave evidence. Their statements were important to the investigation and to the trial.
+
+## Remembering
+The case is often told through the killer. A fuller telling begins with the women who lived and the women who died.
+QUIZ:
+Q: Who were most of the victims, according to one profile?
+- Soldiers
+* Married women whose husbands were away in the military
+- Railway workers
+- Police officers
+WHY: Many husbands were serving.
+Q: What does Moorhouse say about Gerda Ditter?
+- She was a police officer
+* She was already under scrutiny from Nazi officials
+- She was a nurse
+- She was a teacher
+WHY: Officials labeled her life "parasitic."
+Q: Who found her body?
+- A railway worker
+* A welfare office representative
+- A policeman
+- A neighbor
+WHY: He had come to take her children to an orphanage.
+Q: What role did survivors play?
+- None
+* Their statements were important to the investigation and trial
+- They were never questioned
+- They wrote the verdict
+WHY: Survivors gave evidence.
+Q: What does the lesson suggest about telling the case?
+- Focus only on the killer
+* A fuller telling begins with the women
+- Skip the victims
+- Avoid names
+WHY: The course centers the women.
+HOMEWORK:
+- Write an essay on how a society's attitudes about women affect how crimes are investigated.
+- Write a short note of remembrance for one of the eight women, using only facts from the course.
+- Explain why the phrase "parasitic" tells us about the state that used it.
+SOURCES:
+- Roger Moorhouse: Ogorzow | https://www.rogermoorhouse.com/?p=2259
+- Daily Beast: excerpt from Selby, A Serial Killer in Nazi Berlin | https://thedailybeast.com/a-serial-killer-on-the-loose-in-nazi-berlin
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+
+=== LESSON 8 | Going deeper | The Kripo and Wilhelm Lüdtke | 10
+IMAGE: wiki:Kriminalpolizei
+TEXT:
+## The Kripo
+The **Kriminalpolizei**, or Kripo, was the criminal police. In the Nazi state it was part of the security police. Wikipedia says the Berlin homicide unit was led by SS-Hauptsturmführer Wilhelm Lüdtke, who ran a covert investigation.
+
+## What the police did
+- They interviewed about 5,000 of Berlin's 8,000 railway workers.
+- They doubled S-Bahn patrols.
+- They used policewomen, and male officers disguised as women, as decoys on trains.
+- According to one account, they offered a reward of 13,000 Reichsmarks and ran a chaperone scheme.
+
+## Evidence
+The police linked the cases through survivor testimony. One account also mentions a telephone cable traced to the Rummelsburg yard and forensic work by Dr. Waldemar Weimann.
+
+> Key idea: Lüdtke's team did slow, systematic work: interviews, patrols and forensic examination. It was police work in a dictatorship, but the methods were recognizable.
+
+## Counting the workers
+Interviewing 5,000 of 8,000 railway workers means about 62 percent were questioned. That shows how wide the search was and how long it took.
+QUIZ:
+Q: What was the Kripo?
+- The army
+* The criminal police
+- The railway
+- A newspaper
+WHY: Kripo is short for Kriminalpolizei.
+Q: Who led the Berlin homicide investigation?
+- Joseph Goebbels
+* Wilhelm Lüdtke
+- Georg Heuser
+- Paul Ogorzow
+WHY: Wikipedia names Lüdtke.
+Q: How many railway workers were interviewed?
+- About 500
+* About 5,000 of 8,000
+- About 80
+- About 50,000
+WHY: About 5,000 of Berlin's 8,000 railway workers were interviewed.
+Q: Which method used disguised officers?
+- Interviews
+* Decoys on trains
+- Press conferences
+- Radio
+WHY: Policewomen and male officers disguised as women were used as decoys.
+Q: What share of railway workers were interviewed?
+- About 12 percent
+- About 30 percent
+* About 62 percent
+- About 99 percent
+WHY: 5,000 divided by 8,000 is 0.625, or about 62 percent.
+HOMEWORK:
+- Write an essay on why wide interviews are slow but useful in a case like this.
+- Make a table of the investigative methods in this lesson and what each could and could not find.
+- Calculate what percentage of workers were not interviewed and explain what that means.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+
+=== LESSON 9 | Going deeper | Wrong suspects and a regime's blind spot | 10
+IMAGE: wiki:Nazi Germany
+TEXT:
+## The wrong suspects
+Wikipedia says investigators at first suspected foreign forced laborers and local Jews. Both suspicions were wrong. Official ideology made it hard for investigators to consider that a German "Aryan" could be the culprit.
+
+## A shoeprint lead
+According to one account, a shoeprint lead led to a wrongly suspected man named W. Heimann, who was held and questioned before being released.
+
+## The ideology problem
+A review of Selby's book says that Lüdtke's persistence brought Nazi ideology into question, because the crimes had been committed by someone of the supposed "superior race."
+
+> Key idea: A belief system can distort an investigation. When a theory says who a criminal must be, investigators may look in the wrong place.
+
+## Blame
+Ogorzow himself later blamed alcoholism and a Jewish doctor's treatment for an illness. Investigators did not accept these excuses as the cause of his crimes. The course notes this because it shows how scapegoating appeared even in the confession.
+QUIZ:
+Q: Whom did investigators first wrongly suspect?
+- Railway managers
+* Foreign forced laborers and local Jews
+- Soldiers
+- Teachers
+WHY: Wikipedia reports these suspicions.
+Q: Why was it hard to suspect a German?
+- No German lived nearby
+* Official ideology said such crimes came from outsiders
+- Germans were never police
+- The trains were foreign
+WHY: Ideology shaped the search.
+Q: Who was W. Heimann?
+- The killer
+* A man wrongly suspected and later released
+- A policeman
+- A judge
+WHY: One account says he was questioned and released.
+Q: What does a review say Lüdtke's persistence did?
+- Closed the case at once
+* Brought Nazi ideology into question
+- Ended the war
+- Changed the law
+WHY: A "superior race" member was the culprit.
+Q: What lesson about investigation does this teach?
+- Always trust official theories
+* A belief system can distort an investigation
+- Avoid interviews
+- Ignore evidence
+WHY: Ideology pointed police at the wrong people.
+HOMEWORK:
+- Write an essay on how assumptions about who commits crimes can mislead a search.
+- Explain why scapegoating is a risk even when a person has confessed.
+- Give a modern example, without names, where an assumption could mislead an investigation.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+- Arizona Daily Wildcat: review of A Serial Killer in Nazi Berlin | https://wildcat.arizona.edu/141482/uncategorized/review-nazi-narrative-chills-readers-to-the-bone/
+
+=== LESSON 10 | Going deeper | Silence in the newspapers | 10
+IMAGE: wiki:Reich Ministry of Public Enlightenment and Propaganda
+TEXT:
+## Controlled press
+In Nazi Germany the press was controlled by the Reich Ministry of Public Enlightenment and Propaganda, led by Joseph Goebbels. Wikipedia says the ministry restricted press coverage of the case in order to protect morale.
+
+## What the public knew
+Because of the restrictions, most coverage was suppressed. According to one account, the Berliner Morgenpost ran a front-page story only on July 18, 1941, after the arrest.
+
+> Key idea: When a government controls the press, the public receives less information about events that may affect it.
+
+## Why it mattered
+The stated aim was to protect morale. One reading is that a serial killer among Germans did not fit the image of an orderly home front, though the sources reviewed here do not say so directly.
+
+## A skill
+When an event is censored, look for what the censors worried about. Their concerns tell you what the state feared.
+QUIZ:
+Q: Who led the propaganda ministry?
+- Wilhelm Lüdtke
+* Joseph Goebbels
+- Johann Ogorzow
+- Georg Heuser
+WHY: Goebbels led the ministry.
+Q: Why was press coverage restricted?
+- To help the police
+* To protect morale
+- To save paper
+- To sell newspapers
+WHY: Wikipedia says the restriction was to protect morale.
+Q: When did the Berliner Morgenpost run a front-page story, according to one account?
+- October 4, 1940
+- January 1941
+* July 18, 1941
+- July 26, 1941
+WHY: The story came after the arrest.
+Q: What was the effect of the restrictions on newspapers?
+- All coverage was printed in full
+* Most coverage was suppressed until after the arrest
+- The press ran daily updates
+- Newspapers named the killer in 1940
+WHY: A front-page story appeared only on July 18, 1941.
+Q: What does censorship tell historians?
+- Nothing
+* What the state feared
+- What the weather was
+- Who won the war
+WHY: Censors reveal concerns.
+HOMEWORK:
+- Write an essay on how a controlled press changes what citizens can do to protect themselves.
+- Explain why a state at war might hide a crime from its public.
+- List three questions you would ask about a censored event.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+
+=== LESSON 11 | Going deeper | The arrest | 10
+IMAGE: wiki:Berlin-Rummelsburg station
+TEXT:
+## July 12, 1941
+Ogorzow was arrested by the Kriminalpolizei on July 12, 1941. Wikipedia says this followed two findings: his uniforms were found to be bloodstained, and a coworker reported his unauthorized absences from the depot. Lüdtke personally inspected the uniforms. Another account says a coworker's tip led to the arrest, and that blood on his clothing and survivor identifications led to a confession.
+
+## The confession
+He confessed. He blamed alcoholism and a Jewish doctor's treatment, which investigators did not accept as an excuse. Wikipedia lists the police's view of his motives in terms of an excessive sex drive, sexual sadism and misogyny.
+
+> Key idea: A coworker's report and physical evidence, not any single clever trick, brought the case to an end. Ordinary people noticing something unusual often make the difference.
+
+## The charges
+He pleaded guilty to eight murders, six attempted murders and 31 sexual assaults.
+
+## Why a coworker?
+The tip about his absences is a reminder that those closest to a workplace routine can notice what outsiders cannot.
+QUIZ:
+Q: When was he arrested?
+- October 4, 1940
+* July 12, 1941
+- July 26, 1941
+- December 1940
+WHY: The arrest was July 12, 1941.
+Q: What evidence did Wikipedia cite?
+- A diary
+* Bloodstained uniforms and a coworker's report of absences
+- A radio recording
+- A photograph
+WHY: Both are reported.
+Q: Who inspected the uniforms?
+- Joseph Goebbels
+* Wilhelm Lüdtke
+- A railway manager
+- A priest
+WHY: Lüdtke inspected them.
+Q: What did he plead guilty to?
+- Theft
+* Eight murders, six attempted murders and 31 sexual assaults
+- Treason
+- Fraud
+WHY: These were the counts.
+Q: What does the lesson say made the difference?
+- A clever trick
+* Physical evidence and a coworker's observation
+- A newspaper
+- A confession in 1939
+WHY: Ordinary observation mattered.
+HOMEWORK:
+- Write an essay on how ordinary workplace observations can help solve a case.
+- Make a timeline from August 1939 to July 12, 1941, using dates from the course.
+- Explain why the lesson avoids repeating the excuses he gave in detail.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+
+=== LESSON 12 | Putting it to use | Comparing dates and counts | 15
+IMAGE: wiki:Kammergericht
+TEXT:
+## The exercise
+This lesson is a skills exercise on conflicting sources. You need a pencil and a page of notebook paper.
+
+## Dates for the end of the case
+- **Arrest:** July 12, 1941. Wikipedia and Berlin Experiences agree.
+- **Press story:** July 18, 1941, according to Berlin Experiences.
+- **Sentence:** July 24, 1941 by the Berlin Kammergericht, according to Wikipedia.
+- **Execution:** July 26, 1941 at Plötzensee, according to Wikipedia.
+- **Alternative timeline:** Berlin Experiences says he was tried four days after the press story and executed the next morning. That would put the execution around July 23, before the date Wikipedia gives for the sentence.
+
+## Counts that differ in wording
+- Wikipedia's infobox says "8+" victims, but its text confirms eight murders.
+- Wikipedia's infobox lists "Assault x 31," but the text says "dozens" of women were assaulted in 1939 before it lists 31 documented attacks.
+- Berlin Experiences says 31 "cases" of rape and sexual assault.
+
+## Draw a table
+Make columns for event, date, source and your confidence. Mark where sources agree and where they conflict.
+
+> Key idea: When two sources give dates that cannot both be true, say so. Do not silently choose one.
+
+## A fair way to write it
+"He was arrested on July 12, 1941 and executed in late July at Plötzensee. Wikipedia gives July 26, while another source implies an earlier date."
+QUIZ:
+Q: On which date do the sources agree?
+- The execution
+* The arrest, July 12, 1941
+- The sentence
+- The first assault
+WHY: Both agree on the arrest date.
+Q: What date does Wikipedia give for the execution?
+- July 12, 1941
+- July 18, 1941
+- July 24, 1941
+* July 26, 1941
+WHY: Wikipedia gives July 26.
+Q: What does the alternative timeline imply?
+- A later execution
+* An earlier execution, around July 23
+- No execution
+- A pardon
+WHY: Berlin Experiences implies a date before July 26.
+Q: What should you do when sources conflict?
+- Choose one silently
+* State the conflict and give both dates
+- Remove the dates
+- Guess
+WHY: Honest writing reports the conflict.
+Q: What does "8+" in an infobox suggest?
+- Exactly eight
+* A possible larger or unclear total, while the text confirms eight
+- Zero
+- Eighty
+WHY: Infobox notation can differ from the confirmed text.
+HOMEWORK:
+- Fill in the table from the lesson on notebook paper and mark your confidence in each date.
+- Write two careful sentences about the execution date that name both sources.
+- Choose another event with conflicting dates and write how you would present it.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin
+
+=== LESSON 13 | Putting it to use | Reading true crime responsibly | 10
+IMAGE: wiki:Historical method
+TEXT:
+## The source landscape
+Sources on this case include:
+- scholarly or popular history books, such as Moorhouse's *Berlin at War* and Selby's *A Serial Killer in Nazi Berlin*
+- encyclopedia articles, which can be useful but vary in quality
+- web articles and ranking sites, which often repeat and simplify
+
+## Checking a source
+- Who wrote it, and what are their sources?
+- Does it separate confirmed facts from guesses?
+- Does it dwell on violence, or does it explain?
+- Does it sensationalize the killer or respect the victims?
+
+> Key idea: A source that dwells on shock details is usually less reliable than one that explains and cites.
+
+## A flag on Wikipedia
+The English Wikipedia article on Ogorzow has carried notices asking for better citations. That is a signal to check other sources before relying on details.
+
+## Your own standard
+Decide in advance what level of detail serves understanding. You can learn how the investigation worked without reading descriptions of the attacks.
+QUIZ:
+Q: Which are examples of book sources on this case?
+- Daily newspapers from 1941
+* Moorhouse's Berlin at War and Selby's A Serial Killer in Nazi Berlin
+- Ranking websites
+- Social media
+WHY: These are the books cited in the course.
+Q: Which question helps check a source?
+- Is it long?
+* Does it separate confirmed facts from guesses?
+- Is it new?
+- Is it colorful?
+WHY: Good sources distinguish fact from speculation.
+Q: What does a notice about citations on a Wikipedia page suggest?
+- The page is perfect
+* Check other sources before relying on details
+- Delete the page
+- Ignore everything
+WHY: Notices mark weaker sourcing.
+Q: What is a sign of a less reliable source?
+- It cites sources
+* It dwells on shock details
+- It gives dates
+- It names authors
+WHY: Sensational sources often skip careful evidence.
+Q: What can you decide in advance?
+- The verdict
+* The level of detail that serves understanding
+- The date
+- The weather
+WHY: You can choose to focus on analysis.
+HOMEWORK:
+- Write a one-page standard you would use before trusting a true crime article.
+- Pick one web source about any historical crime and apply the four questions from the lesson.
+- Explain how respectful writing about victims is different from sensational writing.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Roger Moorhouse: Ogorzow | https://www.rogermoorhouse.com/?p=2259
+
+=== LESSON 14 | Looking back | The police and the regime | 10
+IMAGE: wiki:Einsatzgruppen
+TEXT:
+## The officers
+The Kripo officers who investigated this case worked inside a state that also carried out mass crimes. Wikipedia notes that Georg Heuser, a Kripo officer involved in the investigation, was later convicted for his role in Einsatzgruppen atrocities in the Soviet Union. He served six years of a fifteen-year sentence.
+
+Wilhelm Lüdtke held the SS rank of Hauptsturmführer, as Wikipedia notes.
+
+## A hard fact
+The same police institution that caught a killer of women was part of a regime that murdered millions. Both are true, and neither cancels the other. The case does not make the regime look better.
+
+> Key idea: Competent police work and a criminal state can coexist. A case like this must be understood alongside the larger history.
+
+## Where the sources stop
+The Wikipedia page does not specify Heuser's exact role in the investigation. This is a point where more research would be needed.
+
+## How to hold it
+A careful historian can credit the investigators' persistence without excusing the system they served.
+QUIZ:
+Q: Who is noted as an officer involved in the investigation who was later convicted?
+- Wilhelm Lüdtke
+* Georg Heuser
+- Joseph Goebbels
+- Paul Ogorzow
+WHY: Wikipedia notes Heuser's later conviction.
+Q: What was he convicted for?
+- Theft
+* His role in Einsatzgruppen atrocities in the Soviet Union
+- Fraud
+- Traffic offenses
+WHY: Wikipedia reports this.
+Q: What does the lesson say about the police institution?
+- It was blameless
+* It both caught a killer and served a regime that murdered millions
+- It had no connection to the regime
+- It did not exist
+WHY: Both facts are true.
+Q: What do we not know about Heuser from the page?
+- His birthday
+* His exact role in the investigation
+- His rank
+- His country
+WHY: The page does not specify his role.
+Q: What can a historian do?
+- Excuse the regime
+* Credit persistence without excusing the system
+- Ignore the investigation
+- Ignore the regime
+WHY: Both facts can be held at once.
+HOMEWORK:
+- Write an essay on how a person or institution can do something useful while serving a harmful system.
+- Write a short paragraph on where the sources stop and what you would want to look up next.
+- Explain why this lesson avoids saying the case "redeems" the police.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+
+=== LESSON 15 | Looking back | What the case teaches | 10
+IMAGE: wiki:Plötzensee Prison
+TEXT:
+## What happened in the end
+Ogorzow pleaded guilty and was sentenced to death by the Kammergericht in Berlin. He was executed by guillotine at Plötzensee Prison in July 1941 and was declared an "enemy of the people."
+
+## The books
+Roger Moorhouse wrote about the case in *Berlin at War* (2010) and a 2009 BBC History article. He says he rediscovered the story in Berlin archives in 2008. Scott Andrew Selby's *A Serial Killer in Nazi Berlin* was published in 2014.
+
+> Key idea: The case teaches three things: how war creates conditions for crime, how ideology can distort an investigation and how censorship affects public safety.
+
+## Questions that remain
+The sources give different dates and details. The wider records, such as archives in Berlin, hold more than the popular accounts report.
+
+## What you now know
+You can explain the wartime setting, the man's background, the investigation, the censorship, the arrest and the sources. You can also name the eight women and explain why they matter.
+
+## What to do next
+If you want to continue, read the sources listed in each lesson and compare how each handles the victims.
+QUIZ:
+Q: Where was Ogorzow executed?
+- Dachau
+* Plötzensee Prison, Berlin
+- Hamburg
+- Moabit
+WHY: He was executed at Plötzensee.
+Q: How was he described in the sentence?
+- A soldier
+* An "enemy of the people"
+- A hero
+- A prisoner of war
+WHY: Wikipedia reports this description.
+Q: Which book did Moorhouse write about the case?
+- A Serial Killer in Nazi Berlin
+* Berlin at War
+- The Rise and Fall
+- Berlin Alexanderplatz
+WHY: Selby wrote A Serial Killer in Nazi Berlin.
+Q: Which of these is one of the three lessons of the case?
+- Trains are unsafe
+* How ideology can distort an investigation
+- Police are always right
+- Blackouts are good
+WHY: The key idea lists three lessons.
+Q: What do the sources tell us about details?
+- They always agree
+* They sometimes differ, so check more than one
+- They are secret
+- They are perfect
+WHY: Lesson 12 showed disagreements.
+HOMEWORK:
+- Write a final essay: what does this case show about how a state at war handles crime? Use at least four facts from the course.
+- Write a one-page note to a student about how to read a case like this respectfully.
+- Choose one question that remains unanswered and describe how you would research it.
+SOURCES:
+- Wikipedia: Paul Ogorzow | https://en.wikipedia.org/wiki/Paul_Ogorzow
+- Roger Moorhouse: Ogorzow | https://www.rogermoorhouse.com/?p=2259
+- Berlin Experiences: The S-Bahn Murderer | https://berlinexperiences.com/s-bahn-murderer-a-serial-killer-in-berlin

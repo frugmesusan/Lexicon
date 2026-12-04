@@ -1,5 +1,5 @@
 // Caches the app so it opens offline. Topics and progress are in localStorage, not here.
-const CACHE = 'curriculum-c0332837';
+const CACHE = 'curriculum-80eba5aa';
 const IMG = 'curimg-v1';
 const SHELL = ['./', 'index.html', 'curriculum.js', 'curriculum.css', 'curriculum.webmanifest', 'curriculum-icon-180.png', 'curriculum-icon-192.png', 'curriculum-icon-512.png'];
 const MAX_IMG = 300;

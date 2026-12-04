@@ -1,16 +1,29 @@
 {
-  "name": "Study Plan",
-  "short_name": "Study Plan",
-  "description": "Study Plan puzzles of classic paintings.",
+  "name": "Susan University",
+  "short_name": "Susan U",
+  "description": "Private courses of study with lessons, quizzes and homework.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#f6f1e7",
-  "theme_color": "#f6f1e7",
+  "background_color": "#1d3a2c",
+  "theme_color": "#1d3a2c",
   "icons": [
-    { "src": "curriculum-icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "curriculum-icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "curriculum-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "curriculum-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "curriculum-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "curriculum-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

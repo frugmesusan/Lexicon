@@ -2,47 +2,22 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://upload.wikimedia.org https://commons.wikimedia.org; connect-src 'self' https://en.wikipedia.org https://commons.wikimedia.org; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6f1e7">
+<meta name="theme-color" content="#1d3a2c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Study Plan">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Susan U">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="curriculum.webmanifest">
 <link rel="apple-touch-icon" href="curriculum-icon-180.png">
 <link rel="icon" href="curriculum-icon-192.png">
 <link rel="stylesheet" href="curriculum.css">
-<title>Study Plan</title>
+<title>Susan University</title>
 </head>
 <body>
 <main id="app">
-  <section id="home">
-    <header class="bar">
-      <h1>Study Plan</h1>
-      <span class="grow"></span>
-      <button class="icon" id="home-more" aria-label="More"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></button>
-    </header>
-    <div class="scroll">
-      <button class="primary big" id="new-btn">New plan</button>
-      <h2 class="sect">My plans</h2>
-      <div id="plans"></div>
-    </div>
-  </section>
-
-  <section id="plan" hidden>
-    <header class="bar">
-      <button class="icon" id="pl-back" aria-label="Back to my plans"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-      <div class="titles"><h2 id="pl-title"></h2><p class="muted small" id="pl-sub"></p></div>
-      <button class="icon" id="pl-more" aria-label="More"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></button>
-    </header>
-    <div class="scroll" id="pl-body"></div>
-    <nav id="tabs" aria-label="Sections">
-      <button data-tab="today" aria-current="true">Today</button>
-      <button data-tab="plan" aria-current="false">Plan</button>
-      <button data-tab="cards" aria-current="false">Cards</button>
-    </nav>
-  </section>
+  <div id="view"></div>
   <div id="toast" role="status" aria-live="polite"></div>
 </main>
 <script src="curriculum.js"></script>

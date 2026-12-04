@@ -1,27 +1,51 @@
-# Study Plan
+# Susan University
 
-A self-study curriculum maker. Tell it a topic, how many weeks, which days you study and for how long. It builds a week-by-week schedule of sessions that move from orienting, to core study, to deepening, to applying, to review. Everything runs on your phone. There is no account, no AI call and no network use. Your plans stay in this browser.
+Private courses of study on your phone. Runs from this repo on GitHub Pages and needs no subscription.
 
-## Install on the iPhone
+Open: https://frugmesusan.github.io/Lexicon/curriculum/
 
-1. Open `https://frugmesusan.github.io/Lexicon/curriculum/` in Safari.
-2. Tap Share, then Add to Home Screen.
-3. Use only the Home Screen icon from then on. It keeps its own storage, separate from Safari.
+## How it works
 
-## Making a plan
+- Up to 5 topics (courses) at a time. The first screen lists each one with where you are and what is next.
+- Each topic is about 15 lessons of 20 minutes or less, in 5 phases: Overview, Foundations, Going deeper, Putting it to use, Looking back.
+- Each lesson has teaching text with pictures, a 5 question quiz, three homework prompts (choose one and write it in your notebook), and sources.
+- No dates. Finish a lesson (answer every quiz question, then choose Finish) to open the next. Finished lessons can be read again. Later lessons are shown grayed with their titles.
+- Progress is saved on the device only. Use the menu on the first screen to back up and restore.
+- Pictures load from Wikipedia and Wikimedia Commons the first time you view them, then are kept on the phone.
 
-- Choose New plan. Type the topic and, if you like, your goal.
-- Pick the kind of subject (general, art, language, skill, science or book), your level, your study days, the number of weeks and the minutes per session.
-- Optional: type your own units, one per line (chapters, artists, topics). The core weeks cycle through them in order. Leave it blank for numbered units you can rename.
+## Adding topics
 
-## Using a plan
+- Topics in the `topics/` folder of this repo are added automatically when the app opens online. List each one in `topics/index.json` as `{"id": "...", "file": "....txt", "rev": 1}`. Raising `rev` updates the lessons and keeps your progress.
+- Or choose Add a topic in the app. Choose Make one in a free Claude chat to copy a prompt, paste it into claude.ai, then paste the reply back in the app. Claude sends 3 lessons at a time. Paste each later batch with Add lessons to this topic.
 
-- **Today** shows what is due, items to recall without looking, and cards due for review.
-- **Plan** lists every week. Tap a session to edit its title, date, minutes, notes and links, or mark it done. Add your books, videos and sites under Resources.
-- **Cards** holds question and answer cards you write. Cards you get right come back later (1, 3, 7, 14, 30, 60 days). Missed cards return tomorrow.
-- Finishing a learning session schedules a "review without looking" prompt at the same spacing.
-- Menu: share the plan as text, add the sessions to Calendar (.ics file), move remaining sessions to start today, back up, delete.
+## Topic file format
 
-## Backups
+```
+TOPIC: Title
+ID: short-id
+REV: 1
+IMAGE: wiki:Article title
+ABOUT: Two sentences.
+OUTLINE:
+1 | Overview | Lesson title
 
-Plans are stored in this browser only. Use More, then Back up all plans, and save the file to iCloud Drive or Files. Restore a backup from the same menu.
+=== LESSON 1 | Overview | Lesson title | 15
+IMAGE: wiki:Article title
+TEXT:
+## Heading
+Paragraph with **bold**.
+- bullet
+> Key idea
+[image: wiki:Article title | Caption]
+QUIZ:
+Q: Question?
+- wrong
+* right
+WHY: Explanation.
+HOMEWORK:
+- prompt
+SOURCES:
+- Name | https://example.org
+```
+
+Picture specs: `wiki:Article title` (lead picture of that Wikipedia article), `file:Name.jpg` (Wikimedia Commons file), `commons:search words`.

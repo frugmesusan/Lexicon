@@ -1,0 +1,944 @@
+TOPIC: Mary Holland, Chicago's Woman Sherlock Holmes
+ID: mary-holland
+REV: 1
+IMAGE: wiki:Mary E. Holland
+ABOUT: Mary E. Holland ran a private detective agency in Chicago in the early 1900s and became one of the first people in America to teach fingerprint identification. This course follows her life, the science she championed, and the Chicago of 1906 around her.
+OUTLINE:
+1 | Overview | Meet Mary E. Holland
+2 | Overview | Chicago in 1906
+3 | Foundations | Before fingerprints: Pinkerton and the first women detectives
+4 | Foundations | Measuring criminals: the Bertillon system
+5 | Foundations | The two Wests: a prison mix-up
+6 | Foundations | How fingerprinting began
+7 | Foundations | Classes at the 1904 World's Fair
+8 | Going deeper | A magazine, an agency and a business
+9 | Going deeper | Women and the law in Chicago
+10 | Going deeper | Cases: a car, a saloon and the limits of sources
+11 | Going deeper | The Jennings trial of 1910
+12 | Putting it to use | Classifying fingerprints with pencil and paper
+13 | Putting it to use | Reading old newspapers critically
+14 | Looking back | Fame and fiction: Madelyn Mack
+15 | Looking back | Her death and what she left behind
+
+=== LESSON 1 | Overview | Meet Mary E. Holland | 10
+IMAGE: wiki:Mary E. Holland
+TEXT:
+## A detective's daughter in spirit
+Mary E. Troxel was born on February 25, 1868, in Galena, Illinois. Her father, Elias Daniel Troxel, was a Methodist minister who had met the famous detective Allan Pinkerton while serving in the military, and he admired Pinkerton's work. He collected detective books at home, and Mary read them. Those books are the story's first clue to how she ended up with her career.
+
+In 1888 she married Philip Cosmore Holland. From then on she is known as **Mary Holland**, or Mrs. Holland in the newspapers of her day.
+
+## What she became
+Over the next twenty-five years she was at once a magazine editor, a private detective, a fingerprint instructor and a seller of police equipment and training. Newspapers gave her nicknames. One was "Chicago's Woman Sherlock Holmes." Her publisher called her "The Mistress of Mysteries." A Cedar Rapids, Iowa, paper in 1909 called her "the most noted woman criminologist in the world," which tells you how she was seen, though it is a boast and not a measurement.
+
+She died on March 27, 1915, in Chicago, at age 47, of pneumonia after surgery. She was buried at Mount Hope Cemetery.
+
+> Key idea: Holland's career joined three things that rarely met in 1900s America: detective work, police science and a business that sold both.
+
+## How this course works
+We will not follow her life in a straight line. We will first learn the world she worked in: Chicago in 1906, the old methods of detection, and the new science of fingerprints. Then we will look at her business, her cases and her trial testimony, and finally how she was remembered.
+
+[image: wiki:Galena, Illinois | Galena, Illinois, where Mary Troxel was born in 1868]
+
+## A word about sources
+Much of what is known about Holland comes from newspapers, a magazine article by a fingerprint historian and a few modern books. Newspapers of her time liked big claims. When a source here is thin or disputed, the lesson will say so. Learning to notice that is part of this course.
+QUIZ:
+Q: Where and when was Mary E. Holland born?
+* Galena, Illinois, on February 25, 1868
+- Chicago, Illinois, on March 27, 1915
+- Cedar Rapids, Iowa, in 1888
+- London, England, in 1904
+WHY: She was born in Galena in 1868. 1915 is the year she died, 1888 is her marriage, and 1904 is when she studied fingerprints.
+Q: What did her father do for a living?
+- He was a Chicago police captain
+- He was a magazine publisher
+* He was a Methodist minister
+- He was a Scotland Yard sergeant
+WHY: Elias Daniel Troxel was a Methodist minister. He admired Allan Pinkerton and collected detective books.
+Q: Whom did Mary Troxel marry in 1888?
+- Allan Pinkerton
+* Philip Cosmore Holland
+- Hugh C. Weir
+- John K. Ferrier
+WHY: Philip Cosmore Holland published the magazine The Detective, and Mary worked with him on it.
+Q: Which nickname did the press give her?
+- The Duchess of Detection
+- Miss Madelyn Mack
+* Chicago's Woman Sherlock Holmes
+- The Iowa Pinkerton
+WHY: "Chicago's Woman Sherlock Holmes" was a press nickname. Miss Madelyn Mack was a fictional detective based on her.
+Q: Why does the lesson warn you about the "most noted woman criminologist in the world" line?
+- It was said by a judge under oath
+- It was said by Scotland Yard
+* It was a boast in a newspaper, not a measured fact
+- It was written long after her death
+WHY: A 1909 Iowa paper printed it. It shows how she was seen, but newspapers of the time made large claims.
+HOMEWORK:
+- Write a page on how a childhood habit, such as reading detective books, can steer a career. Use Mary Troxel as your example and add a habit of your own.
+- Imagine you are a reporter in 1909. Write a short profile of Mary Holland using only the facts in this lesson, then list three questions you would still want to ask her.
+- Make a one-page timeline of her life from this lesson, then circle the two dates you are least sure of and say why.
+SOURCES:
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+- Time Out Chicago: Looking back on Chicago's female Sherlock Holmes | https://www.timeout.com/chicago/blog/looking-back-on-chicagos-female-sherlock-holmes-021716
+
+=== LESSON 2 | Overview | Chicago in 1906 | 10
+IMAGE: wiki:Union Stock Yards
+TEXT:
+## A city of railroads and meat
+By 1906 Chicago was one of the busiest rail hubs in the country, and its most famous industry was meatpacking. After the Civil War ended in 1865, the city's scattered livestock markets were gathered into one huge market, the **Union Stock Yards** on the South Side. A public television report describes it as about a square mile of livestock pens, packing plants, slaughterhouses and railroads.
+
+Thousands of immigrant workers lived in the neighborhood around the yards, known as Packingtown or Back of the Yards. Money, crowding and danger all sat side by side there.
+
+## The book that shook the country
+In November and December of 1904 the writer Upton Sinclair spent seven weeks in Packingtown gathering material. His novel *The Jungle* was serialized in 1905 in a socialist newspaper, then published as a book on February 26, 1906. Sinclair wanted to show how workers suffered. Readers were more disturbed by what he described about the meat itself.
+
+Congress acted fast. On June 30, 1906, President Theodore Roosevelt signed the **Meat Inspection Act** and the **Pure Food and Drug Act**, the first comprehensive federal food safety laws in the United States.
+
+> Key idea: In 1906 Chicago was both a center of American industry and the place where the public's trust in industry was shaken.
+
+[image: wiki:The Jungle | The Jungle, published in book form in 1906]
+
+## Where a detective fits
+A city like that produced work for investigators: theft from railroads and businesses, missing people, disputes over property, fraud, and violent crime. Allan Pinkerton had built his famous agency in Chicago, so private detectives already had a place in the city's life. Police departments, meanwhile, were learning new methods of identifying criminals. In 1906 Mary Holland trained U.S. Navy personnel in fingerprinting, and the Navy adopted the system.
+
+This is the world our course returns to again and again: a crowded industrial city, a growing police force and a few private detectives using new science to sell their services.
+
+## One more date to remember
+1906 is also the year the French court cleared Alfred Dreyfus, whose case had made the French police expert Alphonse Bertillon famous and, later, doubted. You will meet Bertillon in lesson 4.
+QUIZ:
+Q: What was the Union Stock Yards?
+- A Chicago police headquarters
+* A huge livestock market and meatpacking district on Chicago's South Side
+- A railroad station for passenger trains
+- A fingerprint bureau
+WHY: It consolidated Chicago's livestock markets after the Civil War and was surrounded by Packingtown.
+Q: On what date was The Jungle published as a book?
+- June 30, 1906
+- November 1904
+* February 26, 1906
+- March 27, 1915
+WHY: The book appeared February 26, 1906. June 30, 1906 is when the food laws were signed.
+Q: Which two laws did Roosevelt sign on June 30, 1906?
+* The Meat Inspection Act and the Pure Food and Drug Act
+- The Sherman Act and the Clayton Act
+- The Henry Act and the Bertillon Act
+- The Chicago Police Act and the Navy Act
+WHY: These were the first comprehensive federal food safety laws.
+Q: How long did Upton Sinclair spend gathering material in Packingtown in 1904?
+- Two days
+- One year
+* Seven weeks
+- Ten years
+WHY: He spent seven weeks in November and December of 1904.
+Q: What did Mary Holland do in 1906 that this lesson mentions?
+- She wrote The Jungle
+- She became chief of the Chicago police
+* She trained U.S. Navy personnel in fingerprinting
+- She moved to London
+WHY: In 1906 she trained Navy personnel, who adopted the fingerprint system.
+HOMEWORK:
+- Write a page describing Chicago in 1906 as a person arriving by train would see and smell it. Use only details from this lesson and be honest about what you are imagining.
+- Explain why The Jungle led to a food safety law even though Sinclair mainly wanted to help workers. Then say whether you think a writer can control what readers take from a book.
+- List five kinds of jobs a private detective in a city like Chicago might have been hired for. For each, say who would have paid and why.
+SOURCES:
+- Newberry Library: Upton Sinclair and Packingtown | https://dcc.newberry.org/?p=14384
+- WTTW: How The Jungle Spurred Food Safety Laws | https://www.wttw.com/node/31116
+- History.com: The Jungle and U.S. food safety reforms | https://www.history.com/articles/upton-sinclair-the-jungle-us-food-safety-reforms
+- Wikipedia: The Jungle | https://en.wikipedia.org/wiki/The_Jungle
+
+=== LESSON 3 | Foundations | Before fingerprints: Pinkerton and the first women detectives | 10
+IMAGE: wiki:Kate Warne
+TEXT:
+## Detectives for hire
+Before fingerprints, detection meant watching, following, questioning and persuading. In America the model was Allan Pinkerton, a Scottish immigrant who arrived in 1842, became Chicago's first police detective, and then helped found the agency that grew into the Pinkerton National Detective Agency. It was based in Chicago, so Mary Holland's city was also the home of the most famous detective firm in the country. Her father, as we saw, admired Pinkerton.
+
+## Kate Warne walks in
+On August 22, 1856, a young widow named Kate Warne walked into Pinkerton's Chicago office. He assumed she had come about a clerk's job. She asked to be a detective. Pinkerton thought it over that evening and hired her the next morning as his agency's first female detective, according to one account of the day.
+
+Warne gave a practical reason for hiring women: they could win the confidence of other women, where men could not. In 1860 Pinkerton put her in charge of a new Female Detective Bureau based in Chicago, and she recruited women such as Hattie Lawton and Elizabeth Baker. Warne is also credited with helping uncover the 1861 Baltimore Plot to assassinate president-elect Abraham Lincoln.
+
+She died in Chicago on January 28, 1868. She is buried at Graceland Cemetery in the Pinkerton family plot.
+
+> Key idea: Women entered detective work not by invitation but by making an argument about what they could do that men could not.
+
+[image: wiki:Allan Pinkerton | Allan Pinkerton, founder of the agency]
+
+## Why this matters for Holland
+When Holland started, a woman detective was no longer unheard of, but she still had to prove herself. Another Chicago woman, Cora M. Strayer, advertised a private detective agency in the 1905 Chicago city directory. Holland did not invent the idea of a woman detective. Her contribution was different: she attached herself to the new science.
+
+## Method of the time
+Old detective methods were slow and depended on reputation. Agencies kept files, used informants and recruited operatives who could blend in. Identification of a person was often just a name and a description, which is easy to fake. That weakness is what the next lessons are about.
+QUIZ:
+Q: Who hired Kate Warne as the first woman detective at a Chicago agency?
+- Mary Holland
+* Allan Pinkerton
+- Alphonse Bertillon
+- Francis Galton
+WHY: Warne walked into Pinkerton's Chicago office in 1856 and he hired her.
+Q: What reason did Warne give for hiring women detectives?
+- Women are better at paperwork
+- Women are cheaper to employ
+* Women could win the confidence of other women
+- Women had more free time
+WHY: Her argument was that women could get information from other women in ways men could not.
+Q: What did Pinkerton put Warne in charge of in 1860?
+- The Baltimore police
+- A fingerprint bureau
+- The Chicago Tribune
+* The Female Detective Bureau
+WHY: The bureau was based in Chicago, and Warne recruited its agents.
+Q: Where is Kate Warne buried?
+- Mount Hope Cemetery
+* Graceland Cemetery
+- Galena
+- Cedar Rapids
+WHY: She is buried at Graceland Cemetery in Chicago, in the Pinkerton family plot. Mount Hope Cemetery is where Mary Holland is buried.
+Q: Which woman advertised a private detective agency in the 1905 Chicago directory?
+- Marie Owens
+- Hattie Lawton
+* Cora M. Strayer
+- Alice Joyce
+WHY: Cora M. Strayer's agency ad appeared in the 1905 Chicago directory.
+HOMEWORK:
+- Write an essay on Kate Warne's argument for hiring women. Is it a good argument, or does it also limit women? Take a side.
+- Compare how a detective in 1856 and one in 1906 would try to confirm a stranger's identity. What could go wrong with each method?
+- Write a short dialogue between Warne and Pinkerton on the afternoon of August 22, 1856, using only what the lesson states, and mark which lines you invented.
+SOURCES:
+- National Park Service: Kate Warne, Private Detective | https://www.nps.gov/foth/learn/historyculture/kate-warne-private-detective.htm
+- Wikipedia: Kate Warne | https://en.wikipedia.org/wiki/Kate_Warne
+- PBS Masterpiece: History's trailblazing female detectives | https://www.pbs.org/wgbh/masterpiece/specialfeatures/miss-scarlet-and-the-duke-meet-historys-early-female-detectives
+
+=== LESSON 4 | Foundations | Measuring criminals: the Bertillon system | 10
+IMAGE: wiki:Alphonse Bertillon
+TEXT:
+## The problem of "who is this?"
+Imagine arresting a man who gives a false name. How do you find out whether he has been arrested before? In the 1800s police relied on memory, descriptions and, increasingly, photographs. None of that was reliable.
+
+## A clerk's idea
+Alphonse Bertillon was born in Paris on April 22, 1853, and died there on February 13, 1914. He began working for the Paris Prefecture of Police on March 15, 1879, as a low-level copyist. From that desk he developed a system of identification based on measurement. It used five main body measurements: head length, head breadth, length of the middle finger, length of the left foot, and length of the forearm from the elbow, called the **cubit**. Photographs were added to complete each record.
+
+Bertillon is also credited with standardizing the police photo in 1888, so mug shots were taken the same way every time: a front view and a profile.
+
+> Key idea: Bertillon made identification a matter of numbers and filing, not just memory.
+
+## Spreading the method
+Police departments in many countries adopted the system. Mary Holland studied under Bertillon and became the American agent for his system, training others in it and selling it to local police departments.
+
+## Cracks in the system
+The system had weaknesses. It was designed for fully grown men with short hair and did not fit children or women well. It also depended on the skill of the person doing the measuring, and measuring errors were common. In 1904 a committee of three French scientists, Poincare, Darboux and Appell, concluded that his methods had no real scientific value. Bertillon also testified in the Dreyfus affair in 1894 and 1899, claiming that handwriting on a key document was Dreyfus's, though the lesson source notes that he was not a handwriting expert. Dreyfus was cleared in 1906.
+
+Fingerprinting would eventually take over the work of identification. But in 1906 it was still a rival, and Holland could sell both.
+
+[image: wiki:Fingerprint | A fingerprint, the method that replaced body measurements]
+QUIZ:
+Q: What did Bertillon's system mainly use to identify people?
+- Handwriting
+- Fingerprints
+* Body measurements plus photographs
+- Voice recordings
+WHY: The system used five body measurements, and photographs were added to complete the record.
+Q: Which of these was one of Bertillon's five measurements?
+- Weight
+* Length of the left foot
+- Hair color
+- Height of the nose
+WHY: The five are head length, head breadth, middle finger length, left foot length and cubit length.
+Q: What was Bertillon's first job at the Paris Prefecture of Police?
+- Chief detective
+* Copyist
+- Photographer
+- Commissioner
+WHY: He started on March 15, 1879, as a department copyist.
+Q: What role did Mary Holland have with the Bertillon system?
+- She invented it
+- She rejected it entirely
+* She was its American agent and sold and taught it
+- She wrote a French dictionary
+WHY: She studied under him and sold and taught it to local police departments.
+Q: In 1904 what did three French scientists decide about his methods?
+- They were perfect
+* They had no real scientific value
+- They should be used on children
+- They were invented by Pinkerton
+WHY: A 1904 review by Poincare, Darboux and Appell found no scientific value in the system.
+HOMEWORK:
+- Write an essay on why a system based on measurements can seem scientific and still be flawed. Use Bertillon's five measurements as your evidence.
+- Stand with a friend or family member and try measuring one body part twice. Write about how much your two numbers differed and what that means for the system.
+- Explain in your own words why Holland might have chosen to sell both the Bertillon system and fingerprinting.
+SOURCES:
+- Wikipedia: Alphonse Bertillon | https://en.wikipedia.org/wiki/Alphonse_Bertillon
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+
+=== LESSON 5 | Foundations | The two Wests: a prison mix-up | 10
+IMAGE: wiki:United States Penitentiary, Leavenworth
+TEXT:
+## A famous story
+The story goes like this. On May 1, 1903, a man named Will West arrived at the federal penitentiary in Leavenworth, Kansas. A clerk took his Bertillon measurements, went to the files, and pulled a card for a man named William West, who had a life sentence for murder from 1901. The card had the same measurements and a very similar photograph. Will West said he had never been in the prison. Then the clerk found William West was already inside Leavenworth. The two men looked startlingly alike. Their fingerprints did not match.
+
+## Why it mattered
+The tale has been used to show that body measurements could not separate two people and that fingerprints could. It is often said that this one case persuaded American police to switch. Some historians doubt that this one case did so much. A fact check by a major newspaper says the West case did not start the practice of fingerprinting in the United States and that fingerprints were in use elsewhere before 1903.
+
+> Key idea: A famous story can be true in its outline and still exaggerated in its importance.
+
+## Details that do not agree
+Different accounts disagree on details. One says Will West was serving a sentence for manslaughter, others do not mention it. Another article argues the real problem was that the clerk overlooked a difference of seven millimeters in foot length, which was more than the Bertillon rules allowed. Records show a Will West with prisoner number 927 and a William West with number 9372, according to a news fact check citing the FBI.
+
+## What to take from it
+The point of this lesson is not whether the story is entirely true. It is to practice looking at how a story is told. Ask: who is telling it, how long after the events, and what do they want it to prove? Fingerprint advocates such as Mary Holland used cases like this in their sales pitch to police.
+
+[image: wiki:Bertillon system | Alphonse Bertillon, whose measurement system the Wests exposed]
+QUIZ:
+Q: Where did the Will West case happen?
+- Chicago police headquarters
+* The federal penitentiary in Leavenworth, Kansas
+- Scotland Yard
+- The 1904 World's Fair
+WHY: Will West arrived at Leavenworth in 1903.
+Q: What was the story used to show?
+- That fingerprints are never unique
+* That body measurements could fail to separate two people
+- That women make better detectives
+- That photographs are always accurate
+WHY: The two men had nearly the same measurements, but different fingerprints.
+Q: Does the lesson say the West case alone started fingerprinting in the United States?
+- Yes, it did
+* No, a fact check says it did not
+- It does not mention this question
+- Only in Illinois
+WHY: Fingerprints were already in use elsewhere before 1903.
+Q: Which of these is an example of accounts disagreeing?
+* Whether Will West was serving a sentence for manslaughter
+- The year 1903
+- The state of Kansas
+- The use of the Bertillon system
+WHY: Sources differ on what Will West was in prison for and on how decisive the case was.
+Q: Which question does the lesson suggest asking about any famous story?
+- How long is it?
+- Is it popular?
+* Who is telling it and what do they want it to prove?
+- Is it in a movie?
+WHY: Checking the teller, the timing and the purpose is the skill the lesson teaches.
+HOMEWORK:
+- Write an essay on why a good story can spread faster than the facts. Use the West case as your example and add one story from your own life that grew in the retelling.
+- Make a chart of what the two Wests shared and what differed. Then write a paragraph on what that proves and what it does not.
+- Explain to a younger person why fingerprints can separate two people with the same face. Use only what this course has taught you so far.
+SOURCES:
+- KCUR: How look-alike Leavenworth prisoners led to fingerprinting | https://www.kcur.org/show/central-standard/2015-12-15/how-look-alike-leavenworth-prisoners-led-to-the-forensic-use-of-fingerprinting
+- USA Today fact check on the West case | https://news.yahoo.com/fact-check-claim-linking-widespread-031743558.html
+- Dickinson College: Fingerprints and racism | https://itech.dickinson.edu/dh-archive/digitalmuseum/node/34.html
+
+=== LESSON 6 | Foundations | How fingerprinting began | 10
+IMAGE: wiki:Francis Galton
+TEXT:
+## The idea
+Everyone's fingertips are covered in tiny ridges, and the patterns can be recorded and compared. The basic types of pattern are **arches**, **loops** and **whorls**. The question for police was whether the patterns are different for every person and stay the same through life, and whether they can be filed in a way that lets you find a match quickly.
+
+## Galton and the numbers
+The English scientist Francis Galton published a book called *Finger Prints* in 1892 with a statistical model of fingerprint analysis. He calculated that the chance of a false match was about one in 64 billion. Today experts question how well such numbers hold in real casework, but his book was a landmark.
+
+## Argentina, 1892
+In the same year, an Argentine police officer named Juan Vucetich created the first method of keeping individuals' fingerprints on file. That year a bloody thumb mark on a door matched the thumb of a woman named Francisca Rojas, who then confessed to killing her sons. It is described as the first known murder case solved with fingerprint analysis.
+
+## India and Scotland Yard
+Edward Richard Henry developed a filing system in what is now Kolkata, India, where a fingerprint bureau was established in 1897. Azizul Haque and Hem Chandra Bose are credited with much of the main development. Henry wrote *Classification and Uses of Finger Prints* in 1900. Scotland Yard began fingerprinting individuals in 1901. This system, the **Henry Classification System**, is the one Mary Holland learned and taught.
+
+> Key idea: Fingerprinting became useful to police only when someone built a system for filing and finding prints, not just noticing that they differ.
+
+[image: wiki:Edward Henry (police officer) | Edward Henry, whose classification system spread to Scotland Yard]
+
+## Why a filing system matters
+A single print is not helpful if you have 100,000 cards to search. Henry's system sorted prints into groups by pattern so that a clerk could narrow the search quickly. This is why training in the system mattered, and why people like Holland, who could teach it, were in demand.
+QUIZ:
+Q: Which are the three basic fingerprint pattern types?
+- Circles, squares and lines
+* Arches, loops and whorls
+- Dots, dashes and curves
+- Ridges, valleys and pores
+WHY: The basic types are arches, loops and whorls.
+Q: What did Francis Galton publish in 1892?
+- Classification and Uses of Finger Prints
+* Finger Prints
+- The Detective
+- The Jungle
+WHY: Galton's 1892 book was Finger Prints. Henry's book of 1900 had a different title.
+Q: What happened in Argentina in 1892?
+- Scotland Yard began fingerprinting
+- Henry opened a bureau in Kolkata
+* A thumb mark helped solve a murder case involving Francisca Rojas
+- Mary Holland arrived in London
+WHY: It is described as the first known murder solved with fingerprint analysis.
+Q: When did Scotland Yard start fingerprinting individuals?
+- 1892
+- 1897
+* 1901
+- 1910
+WHY: Scotland Yard began in 1901. The Kolkata bureau opened in 1897.
+Q: Why did a filing system matter?
+- It made prints more beautiful
+* It let clerks narrow a search among many cards quickly
+- It replaced photographs
+- It made prints permanent
+WHY: Sorting by pattern lets a clerk find possible matches without checking every card.
+HOMEWORK:
+- Write an essay on why a good idea sometimes needs a system before it becomes useful. Use fingerprinting as your example and add another invention.
+- Put the dates in this lesson, 1892, 1897, 1900 and 1901, on a timeline. Then write what you think would have changed for a police officer between each pair.
+- Explain the difference between a scientific idea (prints are unique) and a practical tool (a filing system for prints).
+SOURCES:
+- Wikipedia: Fingerprint | https://en.wikipedia.org/wiki/Fingerprint
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+
+=== LESSON 7 | Foundations | Classes at the 1904 World's Fair | 10
+IMAGE: wiki:Louisiana Purchase Exposition
+TEXT:
+## A world's fair classroom
+In 1904 the World's Fair was held in St. Louis, Missouri. Scotland Yard sent Sergeant John K. Ferrier to show its fingerprint system. He taught classes on the Henry Classification System, and among his students was Mary Holland. She attended his classes for seven and a half months.
+
+One account says the St. Louis police were persuaded by this display and by the West case, and that it became the first United States police force to use fingerprints in suspect identification, beginning in October 1904. Treat that as a claim from a popular source, not a proven first.
+
+## London
+Holland did not stop at St. Louis. She traveled to London for further training and passed proficiency tests given by Scotland Yard. A credential like that was uncommon for a private detective of any sex, and it gave her authority when she approached American police departments.
+
+## A teacher
+She began training police departments across the United States. In 1906 she trained U.S. Navy personnel, and the Navy adopted the fingerprint system. A Time Out Chicago article says she also made her own dusting powders for revealing prints, which she used in training. One historian called her one of the strongest champions of the Henry system, at a time when rival systems competed for the same customers.
+
+> Key idea: Holland's authority came from training, not from rank: Ferrier's classes, Scotland Yard's tests and her ability to teach others.
+
+[image: wiki:Metropolitan Police Service | The Metropolitan Police of London, home of Scotland Yard]
+
+## Competing systems
+In the early 1900s there was no single national fingerprint system in the United States. Different people pushed different ways of classifying prints. That is why a respected teacher mattered: police chiefs wanted to know whom to trust.
+QUIZ:
+Q: Who taught the Henry Classification System at the 1904 World's Fair?
+- Alphonse Bertillon
+- Allan Pinkerton
+* Sergeant John K. Ferrier of Scotland Yard
+- Hugh C. Weir
+WHY: Ferrier represented Scotland Yard at the fair and taught the classes.
+Q: How long did Holland attend his classes?
+- One week
+- Two weeks
+* Seven and a half months
+- Five years
+WHY: She attended for seven and a half months.
+Q: What did Holland do after St. Louis?
+- She gave up detective work
+* She went to London and passed Scotland Yard proficiency tests
+- She joined the Pinkertons
+- She ran for office
+WHY: The tests gave her a credential that police departments respected.
+Q: What happened in 1906 according to the lesson?
+- The Navy refused fingerprinting
+* She trained Navy personnel and the Navy adopted the system
+- She moved to Kolkata
+- The Jungle was banned
+WHY: In 1906 she trained U.S. Navy personnel, who adopted the fingerprint system.
+Q: How does the lesson treat the claim that St. Louis police were the first to use fingerprints?
+- As proven fact
+* As a claim from a popular source, not a proven first
+- As a joke
+- As a government ruling
+WHY: It comes from a popular news article. Other sources point to earlier uses.
+HOMEWORK:
+- Write an essay on what gives a person authority to teach a new skill when there are no official rules yet. Use Holland as your example.
+- Imagine you are a police chief in 1905 deciding between Bertillon measuring and fingerprints. Write a memo to your city council that explains your choice.
+- Explain why a world's fair was a good place to demonstrate a new technique.
+SOURCES:
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+- Time Out Chicago: Looking back on Chicago's female Sherlock Holmes | https://www.timeout.com/chicago/blog/looking-back-on-chicagos-female-sherlock-holmes-021716
+- ABC10: Fingerprints, the fair and police investigations | https://www.abc10.com/article/news/nation-world/fingerprint-crime-history-fair-police-investigations/507-ea373a25-97c3-4dba-b470-e2f511b23d73
+
+=== LESSON 8 | Going deeper | A magazine, an agency and a business | 10
+IMAGE: wiki:Cedar Rapids, Iowa
+TEXT:
+## The Detective
+Beginning in the 1880s in Cedar Rapids, Iowa, Philip Holland published *The Detective*, a magazine for police and other law enforcement readers. It ran photographs of wanted criminals and listed equipment that crime fighters could buy. Mary was co-editor, and one Chicago writer describes her as assistant editor. When the magazine succeeded, the Hollands moved their offices to Chicago.
+
+Think of the magazine as a bulletin board and a catalog at the same time. A police chief in a small town might see a photograph of a wanted man and, on the next page, an advertisement for the tools to catch the next one.
+
+## The agency
+Mary Holland also ran the Holland Detective Agency, with offices in the Schiller Building in Chicago. As a private detective she sometimes consulted with the Chicago police. A private agency like hers could take jobs for clients, and she also helped the police when they asked.
+
+## A business with several legs
+Holland made her living in more than one way:
+- publishing a magazine for law enforcement readers
+- running a private detective agency
+- teaching fingerprint classification
+- selling the Bertillon system and training others to use it
+
+> Key idea: Holland's career looks less like a lone adventure and more like a small modern business with four sources of income that supported each other.
+
+## What we do not know
+We know from a few sources that her agency existed and where it was. We do not have a ledger or client list. Our picture of how much money she made, how large the agency was, or how many cases she took is thin. This is common for small businesses of the period and for women's work in particular.
+QUIZ:
+Q: What was The Detective?
+- A novel by Hugh C. Weir
+* A magazine for law enforcement readers
+- A police department in Iowa
+- A fingerprint card
+WHY: Philip Holland published it, and Mary was co-editor.
+Q: In what city did the Hollands first publish it?
+- Chicago
+- London
+- St. Louis
+* Cedar Rapids, Iowa
+WHY: They began in Cedar Rapids and moved to Chicago when it became successful.
+Q: Where were the Holland Detective Agency's offices?
+- The Stock Yards
+* The Schiller Building in Chicago
+- Galena, Illinois
+- Leavenworth
+WHY: Holland's agency had offices in the Schiller Building.
+Q: Which of these is NOT listed as a source of income?
+- Publishing the magazine
+- Running the agency
+- Teaching fingerprint classification
+* Selling cars
+WHY: The four listed are magazine, agency, fingerprint teaching and Bertillon system sales.
+Q: What is true of our knowledge of her business?
+- We have her complete ledgers
+* We know it existed but have little detail about size or income
+- It was owned by Pinkerton
+- It closed in 1904
+WHY: The lesson notes that the evidence is thin.
+HOMEWORK:
+- Write an essay on why Holland's business had several legs. What are the advantages of mixing publishing, detective work and teaching?
+- Design a one-page ad for the Holland Detective Agency as it might have appeared in The Detective in 1906. Use only services mentioned in this lesson.
+- List five questions a historian would want answered about the agency and where you might look for answers.
+SOURCES:
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+- Time Out Chicago: Looking back on Chicago's female Sherlock Holmes | https://www.timeout.com/chicago/blog/looking-back-on-chicagos-female-sherlock-holmes-021716
+
+=== LESSON 9 | Going deeper | Women and the law in Chicago | 10
+IMAGE: wiki:Marie Owens
+TEXT:
+## The first woman on the force
+Chicago has a claim to an early first in American policing. Marie Owens, born Marie Connolly in Ottawa on December 21, 1853, joined the Chicago Police Department in 1891 and is believed to be the first female police officer in the United States. Before that, in 1889, she had worked as one of five female health inspectors for the city. She married gas fitter Thomas Owens in 1879. When he died of typhoid in February 1888, she was left to raise five children.
+
+As a sergeant, known as Sergeant No. 97, she enforced child labor and welfare laws and reported to Captain O'Brien. She served until 1923. She died in New York City in June 1927 and is buried in Evanston, Illinois.
+
+## Two different paths
+Owens worked inside the police department on laws about children and families. Holland worked outside it, as a private business owner and trainer who sold to the police. Both were women doing law enforcement work in Chicago, but their jobs were very different, and so were their risks and freedoms.
+
+> Key idea: In 1906 a woman could work in law enforcement in Chicago, but the kind of work she was allowed or expected to do was narrow.
+
+## What Holland said
+In a 1908 interview with the Detroit Free Press she said that there was no work a man did that a woman could not do as well. She did not say this as a theory only. She had trained police departments, passed Scotland Yard tests and run an agency.
+
+[image: wiki:Chicago Police Department | The Chicago Police Department]
+
+## Reading the evidence carefully
+Be careful of "first" claims. Owens is "believed" to be the first female police officer in the United States. Kate Warne is described as the first female private detective. Each statement carries a qualifier. When you see "first," ask: first by whose count?
+QUIZ:
+Q: Who is believed to be the first female police officer in the United States?
+- Mary Holland
+- Kate Warne
+* Marie Owens
+- Cora Strayer
+WHY: Marie Owens joined the Chicago Police Department in 1891.
+Q: What laws did Owens enforce?
+- Traffic laws
+- Customs laws
+* Child labor and welfare laws
+- Food safety laws
+WHY: She enforced child labor and welfare laws.
+Q: Which description fits Holland's work best?
+- Official police sergeant
+* Private business owner and trainer who sold to police
+- Court judge
+- Schoolteacher
+WHY: She ran a private agency and magazine and trained police.
+Q: What did the 1908 Detroit Free Press interview report her saying?
+- Women should not be detectives
+* That no work a man did was beyond a woman
+- That fingerprints were worthless
+- That she planned to retire
+WHY: She argued women could do any work men could do.
+Q: Why does the lesson tell you to be careful with "first" claims?
+- They are always false
+* Each one depends on who is counting and what counts
+- They are only used for men
+- They are illegal
+WHY: Claims like "believed to be the first" carry qualifiers because definitions of "first" vary.
+HOMEWORK:
+- Write an essay comparing Marie Owens and Mary Holland. What did each gain and lose by working where she did?
+- Pick one "first" claim from this course and write a paragraph on how you would check it.
+- Write a letter from a young woman in Chicago in 1906 asking Holland how to become a detective. Then write Holland's reply using only facts from this lesson.
+SOURCES:
+- Wikipedia: Marie Owens | https://en.wikipedia.org/wiki/Marie_Owens
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+- PBS Masterpiece: History's trailblazing female detectives | https://www.pbs.org/wgbh/masterpiece/specialfeatures/miss-scarlet-and-the-duke-meet-historys-early-female-detectives
+
+=== LESSON 10 | Going deeper | Cases: a car, a saloon and the limits of sources | 10
+IMAGE: wiki:Chicago
+TEXT:
+## The Bate murder
+One of her better-known cases, as told by a Chicago writer, involved a man named Billy Bate, who was found slumped over the steering wheel of a 1904 touring car. The man who had hired the car, a "Mr. Dove," had disappeared. Holland examined the automobile and wrote notes for a Chicago newspaper. From the bloodstains, prints and fibers she concluded that a third person had been in the car. The case was never solved.
+
+In 1913, near the end of her life, she wrote a fictionalized account of her part in the case as one of a series of short detective stories. Some of these have since been republished.
+
+## The saloon
+Another case, reported in 1912, shows a different side of the work. Holland was hired to help with a dispute over a lease. It ended with a gunfight over who held a saloon. A Kansas newspaper ran it under the headline "Armed Women Hold A Chicago Saloon." For a detective, a lease dispute might be an ordinary job. For newspapers, it was a story.
+
+> Key idea: Private detective work was often ordinary business, such as leases and records, and the newspapers decided which jobs became stories.
+
+## What we can and cannot say
+For both cases our information comes from short summaries of newspaper accounts and a modern writer's retelling. We do not have the case files. That means:
+- We can say that these accounts exist and what they claim.
+- We cannot say they are complete or fully correct.
+- We should be careful about claims such as "never solved," which depend on the sources the writer checked.
+
+[image: wiki:Sherlock Holmes | Sherlock Holmes, the fictional detective to whom Holland was compared]
+
+## Why the car mattered
+Early automobiles were new and rare in 1904, and a car was a new kind of crime scene. Looking for prints, fibers and stains in it was a good fit for Holland's training.
+QUIZ:
+Q: What did Holland conclude from the evidence in the car?
+- That Billy Bate had acted alone
+* That a third person had been in the car
+- That the car was stolen
+- That the death was accidental
+WHY: She based it on bloodstains, prints and fibers.
+Q: What was the status of the Bate case?
+- Solved by Holland
+- Solved by Scotland Yard
+* Never solved, according to the account used here
+- Dismissed in court
+WHY: The writer says the case was never solved.
+Q: How was the saloon case described in the Kansas newspaper?
+- As a trial
+* Under the headline "Armed Women Hold A Chicago Saloon"
+- As a fingerprint case
+- As a bank robbery
+WHY: A May 1912 paper ran that headline.
+Q: What does the lesson say about the sources for these cases?
+- They are complete official files
+* They are summaries and retellings, not case files
+- They were written by Holland herself only
+- They are all from 1906
+WHY: We rely on newspaper summaries and a modern writer.
+Q: Why was a car a good fit for her training?
+- Cars have no fingerprints
+* Prints, fibers and stains in a car are the kind of evidence she was trained to examine
+- Cars were common in 1904
+- The police banned dusting
+WHY: Her training was in physical evidence.
+HOMEWORK:
+- Write an essay on the difference between how an ordinary detective job and a newspaper story might describe the same events.
+- Retell the Bate case as a short newspaper article in 1904 style, then add a note listing what you had to guess.
+- List three questions about the Bate case that the sources cannot answer.
+SOURCES:
+- Time Out Chicago: Looking back on Chicago's female Sherlock Holmes | https://www.timeout.com/chicago/blog/looking-back-on-chicagos-female-sherlock-holmes-021716
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+
+=== LESSON 11 | Going deeper | The Jennings trial of 1910 | 10
+IMAGE: wiki:Murder of Clarence Hiller
+TEXT:
+## The night of September 19, 1910
+Just after 2 a.m. on September 19, 1910, Clarence Hiller woke to the screams of his wife and daughter at their home on West 104th Street in Chicago. Hiller was the chief clerk in the freight department of the Chicago, Rock Island and Pacific Railroad. An intruder, a recently paroled man named Thomas Jennings, struggled with him and shot him dead. Jennings had been released from prison, according to one account, about six weeks earlier.
+
+## The railing
+The intruder had gripped a porch railing that had just been painted. Police removed the railing the next morning, photographed it and enlarged the pictures. Four fingerprints from the left hand were compared with the prints Jennings had given at the prison. One report said 33 similar points of identification were counted.
+
+## The trial
+The trial began in November 1910. Fingerprint evidence had been used to keep criminal records and identify prison inmates, but it had never before been used in an American court to convict a defendant of murder. Several fingerprint experts testified. Mary Holland was one of those who verified the fingerprint evidence. The jury found Jennings guilty and fixed the penalty at death. Judgment was entered on February 1, 1911.
+
+> Key idea: The Jennings trial made fingerprint testimony a normal part of American courtrooms.
+
+## The appeal
+Jennings appealed. In *People v. Jennings*, decided on December 21, 1911, the Illinois Supreme Court affirmed the conviction and held that people experienced in fingerprint identification could testify to their opinion. Jennings was hanged on February 16, 1912.
+
+[image: wiki:Henry Classification System | The Henry classification system]
+
+## Questions the case still raises
+Thomas Jennings was African American, and writers have asked whether race affected the outcome. The victim's wife did not pick him out of a police lineup. The fingerprint evidence became central because other evidence was thin. Accounts also disagree on one date: one state court history says he broke into houses on the night of September 9, while the court opinion and most sources say September 19.
+QUIZ:
+Q: What did Jennings leave behind that was used as evidence?
+- A signed letter
+* Fingerprints on a freshly painted porch railing
+- A boot print
+- A photograph
+WHY: Police removed the railing and enlarged photographs of the prints.
+Q: What was special about this trial?
+- It was the first murder trial in Chicago
+* It was the first U.S. murder conviction based on fingerprint evidence
+- It was held in London
+- It had no jury
+WHY: Sources describe it as the first conviction of its kind in the United States.
+Q: What was Holland's role?
+- She was the judge
+- She was the victim's wife
+* She was one of several experts who verified the fingerprint evidence
+- She was Jennings's lawyer
+WHY: She testified as one of several experts.
+Q: What did the Illinois Supreme Court decide on December 21, 1911?
+- It threw out the conviction
+* It affirmed the conviction and allowed expert fingerprint testimony
+- It banned fingerprints
+- It sent the case to Congress
+WHY: People v. Jennings upheld the verdict.
+Q: What date disagreement does the lesson note?
+- The year of the trial
+* Whether the break-in was on September 9 or September 19
+- The name of the victim
+- The street name
+WHY: One summary gives September 9, but the opinion and most sources say September 19.
+HOMEWORK:
+- Write an essay on what makes expert testimony reliable. Use the Jennings trial and ask what the jury needed to understand.
+- Draw a diagram of the case: the porch railing, the prints and the experts, labeling who did what.
+- Explain why it matters that other evidence was thin. Should a conviction rest mostly on one kind of evidence?
+SOURCES:
+- Smithsonian Magazine: The first criminal trial that used fingerprints as evidence | https://www.smithsonianmag.com/history/first-case-where-fingerprints-were-used-evidence-180970883/
+- Illinois Supreme Court history: Fingerprints | https://illinoiscourts.gov/News/999/Illinois-Supreme-Court-History-Fingerprints/news-detail
+- People v. Jennings, 252 Ill. 534 (1911) | https://case-law.vlex.com/vid/96-n-1077-ill-613164642
+- Discover Magazine: The first criminal conviction based on fingerprint evidence | https://www.discovermagazine.com/the-first-criminal-conviction-based-on-fingerprint-evidence-44755
+
+=== LESSON 12 | Putting it to use | Classifying fingerprints with pencil and paper | 20
+IMAGE: wiki:Fingerprint
+TEXT:
+## What you need
+This lesson is a hands-on one. You need a soft pencil, a sheet of white paper, clear tape and a magnifying glass if you have one.
+
+## Making a print
+- Rub the pencil on the paper until you have a dark patch of graphite.
+- Press one fingertip into the patch and roll it gently.
+- Press a piece of clear tape onto the fingertip, lift it off and stick it to a clean piece of paper.
+- Do this for all ten fingers and label each one: right thumb, right index and so on.
+
+## Looking at the patterns
+Hold the magnifying glass over each print. Find the center and decide which type of pattern you see:
+- **Arch:** ridges enter on one side, rise like a hill and leave on the other. There is no loop and no whorl.
+- **Loop:** ridges enter on one side, curve around and leave on the same side.
+- **Whorl:** ridges form circles, spirals or ovals around a center.
+
+Most people have more loops than other patterns.
+
+> Key idea: Classification is about sorting by pattern first. That is what let a clerk in 1906 search a large file quickly.
+
+## What the Henry system added
+Henry's system groups prints using the whole set of ten fingers, not one, and gives them a formula. You do not need that formula to practice the first step. Count how many of your ten fingers are loops, whorls and arches and write it down.
+
+[image: wiki:Henry Classification System | The Henry classification system]
+
+## Thinking like Holland
+When Holland taught, she was teaching people to do exactly this, many times, carefully. A mistake would not just make a puzzle harder. It could put the wrong person in a courtroom. As you work, notice how easy it is to be unsure. When you cannot decide, say so on your card.
+QUIZ:
+Q: What are the three basic fingerprint patterns?
+- Spiral, square and loop
+* Arch, loop and whorl
+- Circle, line and dot
+- Delta, tent and curve
+WHY: The basic types are arches, loops and whorls.
+Q: Which pattern forms circles or spirals around a center?
+- Arch
+- Loop
+* Whorl
+- Tent
+WHY: A whorl forms circles, spirals or ovals around a center.
+Q: Which pattern enters on one side, curves, and leaves on the same side?
+- Arch
+* Loop
+- Whorl
+- Delta
+WHY: That is what defines a loop.
+Q: Why is it important to label each finger?
+- It looks neat
+* The Henry system uses all ten fingers in a set, so each print must be matched to its finger
+- Labels are required by law
+- It prevents smudging
+WHY: Henry's system works from the whole set of ten prints.
+Q: What should you do when you are unsure about a pattern?
+- Guess
+* Say so on your card
+- Throw the card away
+- Ask a friend to decide
+WHY: A careful examiner records uncertainty. A wrong match could have serious consequences.
+HOMEWORK:
+- Write a page describing what you found when you classified your own prints: how many loops, whorls and arches, and what was hard to decide.
+- Compare your ten prints with those of someone in your household. Write about the similarities and differences.
+- Explain why sorting by pattern first helps with a very large file of cards.
+SOURCES:
+- Wikipedia: Fingerprint | https://en.wikipedia.org/wiki/Fingerprint
+
+=== LESSON 13 | Putting it to use | Reading old newspapers critically | 10
+IMAGE: wiki:Chicago Police Department
+TEXT:
+## Newspapers as raw material
+Most of what we know about Mary Holland comes from newspapers: a Detroit paper's 1908 interview, a Cedar Rapids paper in 1909, a Buffalo paper in 1913, an obituary in a California paper in 1915 and a Chicago paper's notice in 1915. That is wide coverage for a woman of her time, but newspapers are not neutral records.
+
+## Five questions to ask
+- **Who wrote it?** A staff reporter, a wire service, an interview with the subject, or an advertisement dressed as news?
+- **When was it written?** A report from the day of the event differs from a profile written years later.
+- **Who benefits?** Did Holland sell fingerprint training? Then a story praising fingerprinting helped her business.
+- **Can it be checked?** Is there a court record, a second paper or a government document that agrees?
+- **How big is the claim?** "Most noted woman criminologist in the world" is much bigger than "attended classes for seven and a half months."
+
+> Key idea: A claim gets more reliable as more independent sources agree and as the wording gets smaller and more specific.
+
+## Practice with this course
+Remember the Jennings date problem: one source said September 9, while the court opinion said September 19. Which should you trust? The court opinion, because it was written as part of the legal record and gives a specific statement of the date, while the other is a summary written long afterward. You can still note the disagreement.
+
+[image: wiki:Theodore Roosevelt | Theodore Roosevelt, president in 1906, whose era was full of newspaper crusades]
+
+## Where to look
+The Library of Congress runs a free searchable collection of old American newspapers called Chronicling America. Many local libraries offer newspaper databases too. When you search, try the person's name, an address, the name of a magazine or the date of an event.
+QUIZ:
+Q: Which is an example of a very large claim?
+- She attended classes for seven and a half months
+* She was the most noted woman criminologist in the world
+- She trained the Navy in 1906
+- She had offices in the Schiller Building
+WHY: The first is a boast. The others are specific and checkable.
+Q: Why ask who benefits from a story?
+- To find out the cost of the paper
+* Because a story may serve the interests of someone selling something
+- To see who printed it first
+- To find the editor
+WHY: Holland sold fingerprint training, so praise for fingerprinting could help her business.
+Q: Which source did the lesson say to trust more about the Jennings date?
+- The summary written long afterward
+* The court opinion
+- A rumor
+- An advertisement
+WHY: The opinion was part of the legal record and specific.
+Q: What makes a claim more reliable?
+- It is repeated many times by one source
+* More independent sources agree and the wording is specific
+- It is printed in large type
+- It is shocking
+WHY: Independent agreement and specificity are signs of reliability.
+Q: What is Chronicling America?
+- A fingerprint bureau
+* A free searchable Library of Congress collection of old newspapers
+- A magazine Holland edited
+- A police report
+WHY: It lets you search historic American newspapers.
+HOMEWORK:
+- Write an essay on one claim in this course that you think is least reliable, and explain why using the five questions.
+- Find one old newspaper page in Chronicling America or at your library and write down the five-question analysis of one story on it.
+- Rewrite a big claim from this course as a smaller, checkable claim.
+SOURCES:
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+- Library of Congress: Chronicling America | https://chroniclingamerica.loc.gov/
+
+=== LESSON 14 | Looking back | Fame and fiction: Madelyn Mack | 10
+IMAGE: wiki:Sherlock Holmes
+TEXT:
+## A detective in a book
+In 1914 the writer Hugh C. Weir published a collection called *Miss Madelyn Mack, Detective*. It contained five stories about a young woman who sets up as a private detective in New York City, becomes rich and famous and works with a loyal friend named Nora. Weir was born in 1884 and died in 1934. He dedicated the book to Mary Holland, and he based the character loosely on her.
+
+## On the screen
+The Madelyn Mack stories were turned into two short silent films, *The Riddle of the Tin Soldier* (1913) and *The Riddle of the Green Umbrella* (1914). Alice Joyce, a star of the day, played Madelyn Mack. They were made by the Kalem Company. Both films are believed lost.
+
+## What fiction changes
+The real Holland ran an agency, published a magazine and taught fingerprinting. The fictional Mack is a solitary genius with a sidekick. Fiction made the job look more like adventure and less like business, which is why we remember the books and often forget the businesswoman.
+
+> Key idea: A real person who inspires a fictional one often gets remembered through the fiction, and the real work can fade.
+
+[image: wiki:Alice Joyce | Alice Joyce, who played Madelyn Mack on screen]
+
+## Real detectives and the fictional age
+The years around 1906 were a high point for detective fiction. Sherlock Holmes, created by Arthur Conan Doyle, had millions of readers. Newspapers compared real detectives to him, and Holland got the nickname "Chicago's Woman Sherlock Holmes." The comparison flattered her and also helped sell her services.
+
+## Why it matters
+When you study a real person who inspired fiction, treat the fiction as a clue to how the public saw her, not as evidence of what she did.
+QUIZ:
+Q: Who wrote Miss Madelyn Mack, Detective?
+- Arthur Conan Doyle
+* Hugh C. Weir
+- Upton Sinclair
+- Philip Holland
+WHY: Weir published the collection in 1914.
+Q: To whom was the book dedicated?
+- Alice Joyce
+- Kate Warne
+* Mary Holland
+- Marie Owens
+WHY: Weir dedicated it to Holland and based Mack loosely on her.
+Q: Where does Madelyn Mack work in the stories?
+- Chicago
+* New York City
+- London
+- Leavenworth
+WHY: In the stories she sets up as a private detective in New York.
+Q: Who played Madelyn Mack in the films?
+- Mary Holland
+* Alice Joyce
+- Kate Warne
+- Cora Strayer
+WHY: Alice Joyce starred in the two silent films.
+Q: How should you treat fiction when studying a real person?
+- As proof of her deeds
+* As a clue to how the public saw her
+- As worthless
+- As her diary
+WHY: Fiction shows public image, not documented fact.
+HOMEWORK:
+- Write an essay on how a fictional version of a real person can change how we remember her.
+- Compare Madelyn Mack to Mary Holland using only facts from this course, in two columns.
+- Write the opening paragraph of a Madelyn Mack story set in Chicago in 1906.
+SOURCES:
+- Goodreads author blog: Miss Madelyn Mack, Detective | https://www.goodreads.com/author_blog_posts/14469482-ffb-miss-madelyn-mack-detective?tab=author
+- Thrilling Detective: Miss Madelyn Mack | https://thrillingdetective.com/2019/01/22/miss-madelyn-mack/
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+
+=== LESSON 15 | Looking back | Her death and what she left behind | 10
+IMAGE: wiki:Mary E. Holland
+TEXT:
+## The end
+Mary Holland died in Chicago on March 27, 1915, at age 47. The cause was pneumonia following surgery. She was buried at Mount Hope Cemetery. Newspapers across the country noted her death. A California paper ran the headline "Noted Woman Detective, Mrs. Holland, Dies" on April 13, 1915, and a Chicago paper published a notice on March 31.
+
+## Her legacy
+- **Teaching:** She helped spread the Henry fingerprint system through police departments, including the U.S. Navy.
+- **The courtroom:** She was one of the experts in the Jennings trial, the first U.S. murder conviction based on fingerprint evidence, upheld in 1911.
+- **Fiction:** She inspired Madelyn Mack.
+- **Example:** She showed a woman could run a detective business in 1906.
+
+> Key idea: Her main legacy is a change in method: identification by fingerprints, taught to police by someone outside the force.
+
+## The questions fingerprints still face
+Fingerprints went on to dominate police identification for a century. Later scholars have asked harder questions about how experts claim certainty. A 1998 article by Simon Cole studied how fingerprint evidence gained courtroom authority, and national scientific reviews in later decades asked for more research on error rates. Studying Holland's era helps you see where that authority started.
+
+## What you now know
+You can now explain who Holland was, what Chicago was like in 1906, how fingerprinting overtook measuring, why the Jennings case mattered and how to read the sources critically. The most useful skill may be the last one.
+
+## Still unknown
+We do not know many things: how many clients she had, what her records said or what she thought privately. A good historian is comfortable with that and keeps looking.
+QUIZ:
+Q: When did Mary Holland die?
+- 1906
+- 1910
+* March 27, 1915
+- 1920
+WHY: She died March 27, 1915, aged 47.
+Q: What was the cause of death?
+- A gunfight
+- A car accident
+* Pneumonia after surgery
+- Unknown
+WHY: Sources say pneumonia following surgery.
+Q: Where was she buried?
+- Graceland Cemetery
+* Mount Hope Cemetery
+- Calvary Cemetery
+- Galena
+WHY: Mount Hope Cemetery in Chicago.
+Q: Which is part of her legacy listed in the lesson?
+* She helped spread the Henry fingerprint system among police departments
+- She invented the Bertillon system
+- She wrote The Jungle
+- She founded Scotland Yard
+WHY: Teaching fingerprint classification is her main legacy.
+Q: What kind of questions do later scholars ask about fingerprint evidence?
+- Whether fingers exist
+* How experts claim certainty and what the error rates are
+- Whether Holland was real
+- Whether the Navy exists
+WHY: Later work questioned how certain the evidence really is and asked for more research on error rates.
+HOMEWORK:
+- Write a final essay answering this question: what was Mary Holland's most important contribution and why? Use at least three facts from the course.
+- Write your own obituary notice for Holland that is accurate, short and avoids exaggeration. Then mark each sentence with the lesson it comes from.
+- Choose one unanswered question about her life and plan how you would research it, including which records you would look for.
+SOURCES:
+- Wikipedia: Mary E. Holland | https://en.wikipedia.org/wiki/Mary_E._Holland
+- Time Out Chicago: Looking back on Chicago's female Sherlock Holmes | https://www.timeout.com/chicago/blog/looking-back-on-chicagos-female-sherlock-holmes-021716
+- Smithsonian Magazine: The first criminal trial that used fingerprints as evidence | https://www.smithsonianmag.com/history/first-case-where-fingerprints-were-used-evidence-180970883/

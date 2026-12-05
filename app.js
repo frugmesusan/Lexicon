@@ -68,30 +68,69 @@
   function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
   // ---------- Puzzle generation ----------
-  // Diagonals are favored and start positions are drawn only from spots where the word fits.
-  // Without this, long diagonal words rarely fit and puzzles come out mostly across and down.
-  const DIAG_SHARE = 0.6; // about half of placed words end up diagonal
-  const STRAIGHT = DIRS.filter(d => !(d[0] && d[1])), DIAGONAL = DIRS.filter(d => d[0] && d[1]);
+  // The range of start rows or columns where a word of this length fits going in direction d.
   const startRange = (d, len, size) => d > 0 ? [0, size - len] : d < 0 ? [len - 1, size - 1] : [0, size - 1];
-  function tryPlace(grid, W, size) {
-    for (let t = 0; t < 250; t++) {
-      const set = Math.random() < DIAG_SHARE ? DIAGONAL : STRAIGHT;
-      const [dr, dc] = set[rand(set.length)];
-      const [rLo, rHi] = startRange(dr, W.length, size), [cLo, cHi] = startRange(dc, W.length, size);
+  // To keep the finished grid looking like a random jumble, every legal spot for a word is
+  // scored and the least patterned one wins. A spot costs more for each letter that lies
+  // alongside another word on the same line (stripes), for touching other words at all
+  // (clumps), for repeating a direction already used, and for running straight instead of
+  // diagonal. A little random noise keeps puzzles from looking alike.
+  const axisOf = (dr, dc) => (dr < 0 || (dr === 0 && dc < 0)) ? (-dr) * 3 - dc : dr * 3 + dc;
+  function tryPlace(grid, own, placed, W, size) {
+    const len = W.length, used = {};
+    placed.forEach(p => { const k = p.dr + ',' + p.dc; used[k] = (used[k] || 0) + 1; });
+    let best = null;
+    for (const [dr, dc] of DIRS) {
+      const [rLo, rHi] = startRange(dr, len, size), [cLo, cHi] = startRange(dc, len, size);
       if (rHi < rLo || cHi < cLo) continue;
-      const r0 = rLo + rand(rHi - rLo + 1), c0 = cLo + rand(cHi - cLo + 1);
-      const r1 = r0 + dr * (W.length - 1), c1 = c0 + dc * (W.length - 1);
-      if (r1 < 0 || r1 >= size || c1 < 0 || c1 >= size) continue;
-      let ok = true;
-      for (let i = 0; i < W.length; i++) {
-        const ch = grid[r0 + dr * i][c0 + dc * i];
-        if (ch && ch !== W[i]) { ok = false; break; }
+      const axis = axisOf(dr, dc);
+      const base = (used[dr + ',' + dc] || 0) * 6 + (dr && dc ? 0 : 5);
+      for (let r0 = rLo; r0 <= rHi; r0++) for (let c0 = cLo; c0 <= cHi; c0++) {
+        let cost = base + Math.random() * 4, ok = true;
+        for (let i = 0; i < len; i++) {
+          const ch = grid[r0 + dr * i][c0 + dc * i];
+          if (ch && ch !== W[i]) { ok = false; break; }
+          if (ch) cost -= 1;
+        }
+        if (!ok || (best && cost >= best.cost + 4)) continue;
+        for (let i = 0; i < len; i++) {
+          const r = r0 + dr * i, c = c0 + dc * i;
+          for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) {
+            const R = r + a, C = c + b;
+            if ((!a && !b) || R < 0 || C < 0 || R >= size || C >= size) continue;
+            for (const j of own[R][C]) {
+              if (own[r][c].includes(j)) continue;
+              cost += axisOf(placed[j].dr, placed[j].dc) === axis ? 6 : 1;
+            }
+          }
+        }
+        if (!best || cost < best.cost) best = { cost, r0, c0, dr, dc };
       }
-      if (!ok) continue;
-      for (let i = 0; i < W.length; i++) grid[r0 + dr * i][c0 + dc * i] = W[i];
-      return { r0, c0, dr, dc, len: W.length };
     }
-    return null;
+    if (!best) return null;
+    const { r0, c0, dr, dc } = best, idx = placed.length;
+    for (let i = 0; i < len; i++) {
+      grid[r0 + dr * i][c0 + dc * i] = W[i];
+      own[r0 + dr * i][c0 + dc * i].push(idx);
+    }
+    return { r0, c0, dr, dc, len };
+  }
+
+  // Counts letters that sit right next to another word running the same way (a visible stripe).
+  function stripeScore(own, placed, size) {
+    let n = 0;
+    placed.forEach((p, i) => {
+      const axis = axisOf(p.dr, p.dc);
+      for (let k = 0; k < p.len; k++) {
+        const r = p.r0 + p.dr * k, c = p.c0 + p.dc * k;
+        for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) {
+          const R = r + a, C = c + b;
+          if ((!a && !b) || R < 0 || C < 0 || R >= size || C >= size) continue;
+          for (const j of own[R][C]) if (j !== i && !own[r][c].includes(j) && axisOf(placed[j].dr, placed[j].dc) === axis) n++;
+        }
+      }
+    });
+    return n;
   }
 
   function generate(levelKey) {
@@ -101,21 +140,24 @@
     const fresh = shuffle(pool.filter(w => !learned[w.word]));
     const old = shuffle(pool.filter(w => learned[w.word]));
     let best = null;
-    for (let attempt = 0; attempt < 15; attempt++) {
+    for (let attempt = 0; attempt < 20; attempt++) {
       const order = attempt === 0 ? fresh.concat(old) : shuffle(fresh).concat(shuffle(old));
       const first = order.slice(0, L.count).sort((a, b) => b.word.length - a.word.length);
       const queue = first.concat(order.slice(L.count));
       const grid = Array.from({ length: size }, () => Array(size).fill(''));
+      const own = Array.from({ length: size }, () => Array.from({ length: size }, () => []));
       const placed = [];
       for (const w of queue) {
         if (placed.length >= L.count) break;
         const W = w.word.toUpperCase();
         if (placed.some(p => p.word.includes(W) || W.includes(p.word))) continue;
-        const pos = tryPlace(grid, W, size);
+        const pos = tryPlace(grid, own, placed, W, size);
         if (pos) placed.push(Object.assign({ word: W, def: w.def, rare: !!w.rare, mine: !!w.mine }, pos));
       }
-      if (!best || placed.length > best.placed.length) best = { grid, placed };
-      if (placed.length >= L.count) break;
+      const score = stripeScore(own, placed, size);
+      if (!best || placed.length > best.placed.length || (placed.length === best.placed.length && score < best.score)) best = { grid, placed, score };
+      // Build at least 6 full puzzles and keep the one with the fewest side-by-side words.
+      if (attempt >= 5 && best.placed.length >= L.count) break;
     }
     const grid = best.grid.map(row => row.map(ch => ch || FILL[rand(FILL.length)]).join(''));
     return {

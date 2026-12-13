@@ -37,6 +37,43 @@
     MINE_WORDS.forEach(w => map.set(w.word, w));
     return [...map.values()];
   })();
+  // Example sentences: word -> [s1..s5]. Shown one per popup open, cycling so none repeats until all have been seen.
+  const USE = (() => {
+    const map = new Map();
+    String(window.LEXICON_USE || '').split('\n').forEach(line => {
+      const p = line.split('|');
+      if (p.length > 1 && p[0].trim()) map.set(p[0].trim().toUpperCase(), p.slice(1).map(x => x.trim()).filter(Boolean));
+    });
+    return map;
+  })();
+  let useIdx = store.get('useIdx', {});     // word -> index of the next sentence to show
+  function nextUse(word) {
+    const list = USE.get(word.toUpperCase());
+    if (!list || !list.length) return null;
+    const key = word.toUpperCase();
+    let i = useIdx[key];
+    if (typeof i !== 'number' || i < 0) i = Math.floor(Math.random() * list.length);
+    i = i % list.length;
+    useIdx[key] = (i + 1) % list.length;
+    store.set('useIdx', useIdx);
+    return list[i];
+  }
+  function renderUse(el, sentence, word) {
+    el.textContent = '';
+    if (!sentence) { el.hidden = true; return; }
+    const re = new RegExp('\\b' + word.replace(/[^a-z]/gi, '') + '\\b', 'i');
+    const m = re.exec(sentence);
+    if (m) {
+      el.appendChild(document.createTextNode(sentence.slice(0, m.index)));
+      const b = document.createElement('b');
+      b.textContent = m[0];
+      el.appendChild(b);
+      el.appendChild(document.createTextNode(sentence.slice(m.index + m[0].length)));
+    } else {
+      el.textContent = sentence;
+    }
+    el.hidden = false;
+  }
   let settings = Object.assign({ level: 'medium', scheme: 'smoke' }, store.get('settings', {}));
   if (!LEVELS[settings.level]) settings.level = 'medium';
   if (!SCHEMES[settings.scheme]) settings.scheme = 'smoke';
@@ -399,6 +436,7 @@
     $('defWord').textContent = w.word.toLowerCase();
     $('defWord').style.background = rgba(colorFor(w.ci), ALPHA);
     $('defText').textContent = w.def;
+    renderUse($('defUse'), nextUse(w.word), w.word);
     const tag = $('defTag');
     tag.hidden = !(w.rare || w.mine);
     tag.textContent = w.mine ? 'My word' : 'Rare literary';

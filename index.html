@@ -150,6 +150,9 @@
   .modal-card .tag.mine { color: #2f5d5a; background: #e3efec; }
   .modal-card .word { display: inline-block; color: #fff; border-radius: 10px; padding: 4px 14px; font-weight: 600; font-size: 22px; letter-spacing: .03em; }
   .modal-card p { font-family: var(--serif); font-size: 20px; line-height: 1.45; margin: 16px 0 22px; }
+  .modal-card p#defText { margin-bottom: 12px; }
+  .modal-card p.use { font-style: italic; font-size: 18px; margin-top: 0; padding-top: 12px; border-top: 1px solid rgba(128,128,128,.35); opacity: .92; }
+  .modal-card p.use b { font-style: normal; font-weight: 700; }
   .modal-card .btn { width: 100%; }
 
   .done { margin-top: 16px; background: var(--surface); border-radius: var(--radius); padding: 22px 18px; text-align: center; display: none; }
@@ -308,6 +311,7 @@
   <div class="modal-card">
     <div class="modal-top"><span class="word" id="defWord"></span><span class="tag" id="defTag" hidden>Rare literary</span></div>
     <p id="defText"></p>
+    <p id="defUse" class="use" hidden></p>
     <button class="btn" id="defClose">Learned</button>
   </div>
 </div>
@@ -317,6 +321,7 @@
 <script src="words.js"></script>
 <script src="words-rare.js"></script>
 <script src="words-mine.js"></script>
+<script src="words-use.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

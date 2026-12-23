@@ -1,7 +1,7 @@
 // Caches the app so it opens offline. Topics and progress are in localStorage, not here.
-const CACHE = 'curriculum-263a147b';
+const CACHE = 'curriculum-48db8c70';
 const IMG = 'curimg-v1';
-const SHELL = ['./', 'index.html', 'curriculum.js', 'curriculum.css', 'curriculum.webmanifest', 'curriculum-icon-180.png', 'curriculum-icon-192.png', 'curriculum-icon-512.png'];
+const SHELL = ['./', 'index.html', 'curriculum.js', 'curriculum.css', 'curriculum.webmanifest', 'curriculum-icon-180.png', 'curriculum-icon-192.png', 'curriculum-icon-512.png', 'fonts/nunito-sans-latin-400-normal.woff2', 'fonts/nunito-sans-latin-400-italic.woff2', 'fonts/nunito-sans-latin-600-normal.woff2', 'fonts/nunito-sans-latin-700-normal.woff2', 'fonts/nunito-sans-latin-800-normal.woff2'];
 const MAX_IMG = 300;
 
 self.addEventListener('install', (e) => {

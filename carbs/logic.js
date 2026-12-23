@@ -38,7 +38,7 @@
   function parseDayKey(k) { const p = k.split('-').map(Number); return new Date(p[0], p[1] - 1, p[2], 12); }
   function addDays(k, n) { const d = parseDayKey(k); d.setDate(d.getDate() + n); return dayKey(d); }
   function oldestKept(today) { return addDays(today, -(KEEP_DAYS - 1)); }
-  function weekStart(k) { const d = parseDayKey(k); d.setDate(d.getDate() - d.getDay()); return dayKey(d); } // Sunday
+  function weekStart(k, first) { const d = parseDayKey(k); d.setDate(d.getDate() - ((d.getDay() - (first || 0) + 7) % 7)); return dayKey(d); } // first: 0 Sunday (default), 1 Monday
 
   // Breakfast 12:00 AM to 10:59 AM, Lunch 11:00 AM to 2:59 PM, Dinner 3:00 PM to 7:59 PM,
   // Snack 1 8:00 PM to 9:59 PM, Snack 2 10:00 PM to 11:59 PM.
@@ -322,14 +322,14 @@
     for (let i = KEEP_DAYS - 1; i >= 0; i--) { const d = addDays(today, -i); out.push({ day: d, total: t[d] || 0, logged: d in t }); }
     return out;
   }
-  // Calendar weeks (Sunday to Saturday). Average of daily totals over days that have entries.
-  function weeklyAverages(entries, today) {
+  // Calendar weeks (Sunday to Saturday, or Monday to Sunday when first is 1). Average of daily totals over days that have entries.
+  function weeklyAverages(entries, today, first) {
     const oldest = oldestKept(today);
     const t = dayTotals(entries);
     const weeks = {};
     for (const d of Object.keys(t)) {
       if (d < oldest || d > today) continue;
-      const w = weekStart(d);
+      const w = weekStart(d, first);
       (weeks[w] = weeks[w] || []).push(t[d]);
     }
     return Object.keys(weeks).sort().reverse().map(w => ({
